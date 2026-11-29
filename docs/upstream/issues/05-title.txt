@@ -1,0 +1,1 @@
+ePhoto Scan crashes on start with libadwaita 1.5 (Ubuntu 24.04): `Adw.Spinner` / `Adw.ButtonRow` need 1.6

@@ -59,3 +59,14 @@ sudo rm /usr/lib/x86_64-linux-gnu/sane/libsane-ephoto.so.1 /usr/lib/x86_64-linux
   widgets used exist in 1.5). Verified: the app starts, and `--selftest runs/upstream_B.png` renders
   the window with auto-crop working. Possible upstream contribution (support for Ubuntu 24.04 LTS).
 - The resolution menu defaults to **600 dpi**; use 300 dpi first (600 dpi untested with this backend).
+- **Local feature: automatic straightening** (2026-11-29), like ePhoto's AutoDeskew under Windows.
+  New switch "Straighten automatically" (Geometry, default on; off in the "No processing" style).
+  `filters.find_skew()` finds the photo outline on the dark background (brighter than the border
+  median), takes the minimum-area rectangle of its convex hull and returns the tilt (0.1°–10°,
+  otherwise 0). It is measured once on the preview and cached in `stats` like the auto-crop, and is
+  added to the manual "Straighten" slider. Checked offline on six scans: tilts of −2.05°, +2.13°,
+  +4.10°, −0.30° and 0° were all corrected to 0.00°; the app self-test shows the 2.1° tilted scan
+  straight and cropped to 1202 × 1764 px. Possible upstream contribution.
+- **Self-tests must not use the user's settings**: `~/.config/ephoto-scan/settings.json` may select
+  automatic mode, and then the app reads the paper sensor (and would scan an inserted photo).
+  Run tests with a temporary config, e.g. `XDG_CONFIG_HOME=$(mktemp -d) .venv/bin/python ephoto_scan.py --selftest …`.
