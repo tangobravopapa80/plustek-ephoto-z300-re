@@ -70,3 +70,18 @@ sudo rm /usr/lib/x86_64-linux-gnu/sane/libsane-ephoto.so.1 /usr/lib/x86_64-linux
 - **Self-tests must not use the user's settings**: `~/.config/ephoto-scan/settings.json` may select
   automatic mode, and then the app reads the paper sensor (and would scan an inserted photo).
   Run tests with a temporary config, e.g. `XDG_CONFIG_HOME=$(mktemp -d) .venv/bin/python ephoto_scan.py --selftest …`.
+- **Straightening, version 2** (2026-11-29, after "almost straight, a small tilt remains"):
+  the first version used the minimum-area rectangle of the photo outline, with a global
+  brightness threshold. That threshold missed dark photo areas along an edge and, in linear raw
+  scans, counted the slightly brighter right-hand scanner background as photo (the background
+  brightness varies across the width), leaving tilts of a few tenths of a degree — and the first
+  check used the same method, so it did not notice. Version 2 (`find_skew` in `filters.py`):
+  each edge is found by scanning inwards per row/column against that row's own background
+  (rise sustained over a few pixels; threshold from the noise of the quietest border strip);
+  straight lines are fitted to the middle 75 % of each edge; edges at the image border
+  (trimmed scans), with poor fits, or disagreeing with the others by > 0.5° are dropped; the rest
+  are averaged by length. Fallback: minimum-area rectangle.
+  Tests: synthetic scans with known tilts (−4.2…+3.9°, with dark edges, background gradient,
+  trimmed) — worst error 0.08° (old method: up to 0.09° on the easy cases and failing on the hard
+  ones); real scans straightened and cropped show no black wedges (tilts −1.95, +2.20, +4.08,
+  −0.34°; the last one was missed by version 1).
