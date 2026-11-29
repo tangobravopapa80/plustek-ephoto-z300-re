@@ -1,6 +1,6 @@
 # Plan: event-driven image readout (300 and 600 dpi)
 
-Status: **awaiting Torben's approval**.
+Status: approved by Torben 2026-11-29.
 
 Goal: scan photos of any length. Instead of replaying the captured number of image blocks and
 stopping at the captured time, the prototype decides the image length like the vendor driver
@@ -54,3 +54,8 @@ byte-identical OUT transfers, including the last block header:
 3. 600 dpi with the other photo.
 
 ## Run log
+- 2026-11-29: approved by Torben (all three proposed tests).
+- 2026-11-29 22:29, test 1 (300 dpi, familiar photo): **success**. SCANCNT at F3 = 1806 -> 2306 lines (fixed replay: 2270); 67 full blocks + last block 214 200 bytes (28 lines); 0x100 30 -> 33 -> F3 -> F1; stop + idle restore, no warnings. Photo complete (rows 280-1964 of 2294 after alignment, 329 lines margin below). Output runs/ed_300.png, raw runs/ed_300.raw, log runs/20261129_ed300.log.
+- 2026-11-29 22:3x, test 2 (300 dpi, same photo rotated 90 deg, 4" in feed direction): **success**. SCANCNT at F3 = 1194 (test 1: 1806; difference 612 lines = 2.04") -> 1694 lines; 49 full blocks + last block 214 200 bytes; stop + idle restore, no warnings. Photo measures 4.00 x 5.94 in (1201 x 1782 px), complete, 242 lines margin below. Observation: thin red vertical line in the black lead-in above the photo (single column, outside the photo). Output runs/ed_300_rot.png, raw runs/ed_300_rot.raw, log runs/20261129_ed300_rot.log.
+- 2026-11-29, test 3 (600 dpi, rotated photo): **success**. SCANCNT at F3 = 2347 -> 3347 lines (+1000); 98 full blocks + last block 0x3807C = 229 500 bytes (15 lines); 0x100 30 -> 33 -> F3 (10.2 s after 33) -> F1; stop + idle restore, no warnings. Photo measures 4.02 x 5.94 in, complete, 416 lines margin below. Output runs/ed_600_rot.png, raw runs/ed_600_rot.raw, log runs/20261129_ed600_rot.log.
+- **All three tests passed. The event-driven readout works at 300 and 600 dpi for documents of different length.**

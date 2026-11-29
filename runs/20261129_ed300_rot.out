@@ -1,0 +1,11 @@
+opened scanner on bus 1 address 11
+segment init: 365 steps
+insert the photo (waiting up to 120 s)
+paper detected
+segment scan_300:setup: 788 steps
+end of document after 1194 lines; image = 1694 lines (12959100 bytes)
+segment stop_300: 53 steps
+released scanner
+received 12959100 image bytes
+saved runs/ed_300_rot.png (2550 x 1682)
+exit code 0

@@ -307,6 +307,9 @@ Captures A (scan 1, 300 dpi), S (300 dpi) and S6 (600 dpi). All rows **confirmed
 | S, 300 dpi | 1734 | 1738 (frame 3355) | 2238 | 500 |
 | S6, 600 dpi | 3570 | 3571 (frame 7433) | 4571 | 1000 |
 
+- **Confirmed on hardware with the prototype's event-driven readout** (2026-11-29,
+  `docs/plans/hardware_run_event_driven.md`): 300 dpi 6" (SCANCNT 1806 → 2306 lines), 300 dpi 4"
+  (1194 → 1694) and 600 dpi 4" (2347 → 3347); each photo complete, measured 4.00–4.02 × 5.94".
 - The vendor driver reads 0x10B, 0x10C, 0x10D once, directly after it first sees 0x100 = F3
   (end of document). **confirmed**. The value is the number of lines scanned up to the end of
   the document; the driver then reads exactly **500 more lines at 300 dpi, 1000 at 600 dpi**
@@ -353,7 +356,6 @@ Details and evidence: `docs/upstream/comparison.md`.
   periods (5500)? **hypothesis**.
 
 ## 9. Open questions
-- Event-driven scan length (read until end of document instead of the captured block count).
 - Exact ASIC (GL124/125/126/128); the upstream driver argues for CGL126 (`docs/upstream/comparison.md`): look for a chip-ID register or compare register map with
   sane `gl124.cpp`.
 - Remaining bits of 0x32/0x100/0x101 (see 8a); button: needs a capture with a button press.
