@@ -1,0 +1,53 @@
+# Local installation of the upstream SANE backend (with this unit's AFE values)
+
+Installed on Torben's system on request (2026-11-29) so the scanner works with SANE software
+(GNOME Document Scanner `simple-scan`, XSane, GIMP, `scanimage`).
+
+## What it is
+- Upstream: https://github.com/bosstschopp-star/plustek-ephoto-z300, commit `23846c4`, GPL-2.0.
+- Built from `build/upstream-ephoto/` (git-ignored). The only change: the AFE gain/offset values in
+  `sane/ephoto_sequence.h` are replaced by this unit's values from its flash header (12 bytes):
+  300 dpi 0x10A/0x10A/0x10E/0x28/0x10/0x0B, 600 dpi 0x109/0x108/0x10C/0x22/0x06/0x00.
+  See upstream issue #5 and `docs/upstream/comparison.md` (B1). These values belong to **this
+  scanner only**.
+- Tested on this unit: 300 dpi (runs A/B, `docs/plans/upstream_driver_test.md`). **600 dpi with the
+  upstream backend has not been tested on this unit** (upstream uses a different motor timing at
+  600 dpi than the Windows driver).
+
+## Install (three files)
+```bash
+cd ~/Projekter/Plustek\ Driver
+sudo install -m644 build/upstream-ephoto/sane/libsane-ephoto.so.1 /usr/lib/x86_64-linux-gnu/sane/
+sudo ln -sf libsane-ephoto.so.1 /usr/lib/x86_64-linux-gnu/sane/libsane-ephoto.so
+echo ephoto | sudo tee /etc/sane.d/dll.d/ephoto
+scanimage -L        # should list: device `ephoto:ephoto:z300' is a Plustek ePhoto Z300 sheetfed scanner
+```
+Device access uses the existing udev rule `/etc/udev/rules.d/60-plustek-z300.rules` (group plugdev).
+
+## Uninstall
+```bash
+sudo rm /usr/lib/x86_64-linux-gnu/sane/libsane-ephoto.so.1 /usr/lib/x86_64-linux-gnu/sane/libsane-ephoto.so /etc/sane.d/dll.d/ephoto
+```
+
+## Using it
+- **Insert the photo before pressing Scan** (push it gently to the rollers); otherwise the backend
+  reports "no documents". It is pulled in when the scan starts.
+- Options: resolution 300 / 600, `enhance` (tone curve + sharpening; off = linear data), `trim`
+  (cut the dark lead-in/run-out).
+- **Do not cancel a running scan** (no cleanup inside the backend). If something goes wrong, switch
+  the scanner off with its power button.
+- The VirtualBox VM must be shut down (it would otherwise grab the scanner via its USB filter).
+- When upstream fixes issue #5, replace this build with the official version.
+
+## The upstream app "ePhoto Scan" (installed 2026-11-29)
+- Installed with the upstream script `bash app/install_app.sh` (no sudo) from `build/upstream-ephoto/`:
+  a Python venv in `build/upstream-ephoto/app/.venv` (numpy, opencv-python-headless, pyusb from PyPI,
+  GTK from the system) and the menu entry
+  `~/.local/share/applications/io.github.bosstschopp_star.EphotoScan.desktop`.
+- It scans through `scanimage` with the installed backend above, so it uses this unit's AFE values.
+- **Continuous scanning:** Scan button dropdown → "Automatically when inserted". A background thread
+  then reads reg 0x101 every 0.15 s (read-only, like the Windows driver); a photo that lies still at
+  the rollers for 0.8 s starts a scan; the next scan is armed once the photo has left. The default is
+  manual; the choice is remembered in `~/.config/ephoto-scan/settings.json`.
+- Uninstall: `rm ~/.local/share/applications/io.github.bosstschopp_star.EphotoScan.desktop` and
+  `rm -r build/upstream-ephoto/app/.venv` (settings: `rm -r ~/.config/ephoto-scan`).
