@@ -1,0 +1,1944 @@
+
+## init: segment `init` from /home/torbenbp/Projekter/Plustek Driver/captures/20261129_plugin_init.pcapng
+#  365 steps {'ctrl_in': 340, 'ctrl_out': 23, 'poll': 2}; 1032 flash requests dropped
+  6607    0.000  CTRL IN  rt=c0 rq=0c v=008a i=26fe l=1     
+  6609    0.001  CTRL OUT rt=40 rq=0c v=008b i=26fe l=1     00
+  6611    0.003  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6613    0.012  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  6615    0.013  POLL reg 0x100 until 0xf0 (vendor: 2 reads, 0.00 s)
+  6643    0.134  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    0122027803200402054806180700080009000a480b6c0c000d00110012041308140115801601170c181419021a001b001c001d001e101f00200c2100221a2300
+  6645    0.135  CTRL IN  rt=c0 rq=04 v=008e i=3722 l=2     
+  6649    0.136  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6651    0.136  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    241a2500260027002b202c122dc0306f31003202330c3480350f360c370038c039003a003bff3cff3d003e003f014f0352075309540b5501560357055a125b00
+  6653    0.138  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6655    0.138  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    5c005e1f5f05600061006320677f687f690170067109720873097400750076007700780079007a007b007c007d007e2e7fe08000812282008301841885008600
+  6657    0.139  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6659    0.140  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=42    87009300940095009d08a009a400a520a6ffa7ffa8ffa9ffaa00ab30b800b938ba00bd00be00bf0099c0
+  6661    0.141  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6663    0.142  CTRL OUT rt=40 rq=0c v=008c i=0010 l=1     0d
+  6665    0.143  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6669    0.144  CTRL OUT rt=40 rq=0c v=008c i=0013 l=1     0d
+  6671    0.145  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6673    0.145  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0b64
+  6675    0.146  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6677    0.147  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     130f
+  6679    0.148  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6681    0.148  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0b6c
+  6683    0.149  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6685    0.150  CTRL OUT rt=40 rq=0c v=008b i=0007 l=1     01
+  6687    0.151  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6703    0.157  POLL reg 0x101 until 0xd8 (vendor: 2 reads, 0.00 s)
+  6707    0.158  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0310
+  6709    0.159  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6713    0.160  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0300
+  6715    0.161  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6717    0.161  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51005d005e68
+  6719    0.162  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6721    0.163  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51015d005e80
+  6723    0.164  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6725    0.164  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51025d005e00
+  6727    0.165  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6729    0.166  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51035d005e00
+  6733    0.167  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6735    0.168  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51045d005e00
+  6737    0.169  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6739    0.169  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51055d005e00
+  6741    0.170  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6743    0.171  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51065d005e00
+  6745    0.172  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6747    0.172  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51075d005e00
+  6749    0.173  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6751    0.174  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  6753    0.175  CTRL IN  rt=c0 rq=04 v=008e i=0122 l=2     
+  6757    0.176  CTRL IN  rt=c0 rq=04 v=008e i=0222 l=2     
+  6759    0.176  CTRL IN  rt=c0 rq=04 v=008e i=0322 l=2     
+  6761    0.177  CTRL IN  rt=c0 rq=04 v=008e i=0422 l=2     
+  6763    0.178  CTRL IN  rt=c0 rq=04 v=008e i=0522 l=2     
+  6765    0.178  CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     
+  6767    0.179  CTRL IN  rt=c0 rq=04 v=008e i=0722 l=2     
+  6769    0.180  CTRL IN  rt=c0 rq=04 v=008e i=0822 l=2     
+  6771    0.180  CTRL IN  rt=c0 rq=04 v=008e i=0922 l=2     
+  6773    0.181  CTRL IN  rt=c0 rq=04 v=008e i=0a22 l=2     
+  6775    0.181  CTRL IN  rt=c0 rq=04 v=008e i=0b22 l=2     
+  6777    0.182  CTRL IN  rt=c0 rq=04 v=008e i=0c22 l=2     
+  6779    0.183  CTRL IN  rt=c0 rq=04 v=008e i=0d22 l=2     
+  6783    0.183  CTRL IN  rt=c0 rq=04 v=008e i=0e22 l=2     
+  6785    0.184  CTRL IN  rt=c0 rq=04 v=008e i=0f22 l=2     
+  6787    0.185  CTRL IN  rt=c0 rq=04 v=008e i=1022 l=2     
+  6789    0.185  CTRL IN  rt=c0 rq=04 v=008e i=1122 l=2     
+  6791    0.186  CTRL IN  rt=c0 rq=04 v=008e i=1222 l=2     
+  6793    0.187  CTRL IN  rt=c0 rq=04 v=008e i=1322 l=2     
+  6795    0.187  CTRL IN  rt=c0 rq=04 v=008e i=1422 l=2     
+  6797    0.188  CTRL IN  rt=c0 rq=04 v=008e i=1522 l=2     
+  6799    0.188  CTRL IN  rt=c0 rq=04 v=008e i=1622 l=2     
+  6801    0.189  CTRL IN  rt=c0 rq=04 v=008e i=1722 l=2     
+  6803    0.190  CTRL IN  rt=c0 rq=04 v=008e i=1822 l=2     
+  6805    0.190  CTRL IN  rt=c0 rq=04 v=008e i=1922 l=2     
+  6807    0.191  CTRL IN  rt=c0 rq=04 v=008e i=1a22 l=2     
+  6811    0.192  CTRL IN  rt=c0 rq=04 v=008e i=1b22 l=2     
+  6813    0.192  CTRL IN  rt=c0 rq=04 v=008e i=1c22 l=2     
+  6815    0.193  CTRL IN  rt=c0 rq=04 v=008e i=1d22 l=2     
+  6817    0.194  CTRL IN  rt=c0 rq=04 v=008e i=1e22 l=2     
+  6819    0.194  CTRL IN  rt=c0 rq=04 v=008e i=1f22 l=2     
+  6821    0.195  CTRL IN  rt=c0 rq=04 v=008e i=2022 l=2     
+  6823    0.196  CTRL IN  rt=c0 rq=04 v=008e i=2122 l=2     
+  6825    0.196  CTRL IN  rt=c0 rq=04 v=008e i=2222 l=2     
+  6827    0.197  CTRL IN  rt=c0 rq=04 v=008e i=2322 l=2     
+  6829    0.198  CTRL IN  rt=c0 rq=04 v=008e i=2422 l=2     
+  6831    0.198  CTRL IN  rt=c0 rq=04 v=008e i=2522 l=2     
+  6833    0.199  CTRL IN  rt=c0 rq=04 v=008e i=2622 l=2     
+  6837    0.199  CTRL IN  rt=c0 rq=04 v=008e i=2722 l=2     
+  6839    0.200  CTRL IN  rt=c0 rq=04 v=008e i=2822 l=2     
+  6841    0.201  CTRL IN  rt=c0 rq=04 v=008e i=2922 l=2     
+  6843    0.201  CTRL IN  rt=c0 rq=04 v=008e i=2a22 l=2     
+  6845    0.203  CTRL IN  rt=c0 rq=04 v=008e i=2b22 l=2     
+  6847    0.203  CTRL IN  rt=c0 rq=04 v=008e i=2c22 l=2     
+  6849    0.204  CTRL IN  rt=c0 rq=04 v=008e i=2d22 l=2     
+  6851    0.205  CTRL IN  rt=c0 rq=04 v=008e i=2e22 l=2     
+  6853    0.205  CTRL IN  rt=c0 rq=04 v=008e i=2f22 l=2     
+  6855    0.206  CTRL IN  rt=c0 rq=04 v=008e i=3022 l=2     
+  6857    0.207  CTRL IN  rt=c0 rq=04 v=008e i=3122 l=2     
+  6861    0.207  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  6863    0.208  CTRL IN  rt=c0 rq=04 v=008e i=3322 l=2     
+  6865    0.209  CTRL IN  rt=c0 rq=04 v=008e i=3422 l=2     
+  6867    0.209  CTRL IN  rt=c0 rq=04 v=008e i=3522 l=2     
+  6869    0.210  CTRL IN  rt=c0 rq=04 v=008e i=3622 l=2     
+  6871    0.211  CTRL IN  rt=c0 rq=04 v=008e i=3722 l=2     
+  6873    0.211  CTRL IN  rt=c0 rq=04 v=008e i=3822 l=2     
+  6875    0.212  CTRL IN  rt=c0 rq=04 v=008e i=3922 l=2     
+  6877    0.213  CTRL IN  rt=c0 rq=04 v=008e i=3a22 l=2     
+  6879    0.213  CTRL IN  rt=c0 rq=04 v=008e i=3b22 l=2     
+  6881    0.214  CTRL IN  rt=c0 rq=04 v=008e i=3c22 l=2     
+  6883    0.215  CTRL IN  rt=c0 rq=04 v=008e i=3d22 l=2     
+  6887    0.215  CTRL IN  rt=c0 rq=04 v=008e i=3e22 l=2     
+  6889    0.216  CTRL IN  rt=c0 rq=04 v=008e i=3f22 l=2     
+  6891    0.217  CTRL IN  rt=c0 rq=04 v=008e i=4022 l=2     
+  6893    0.217  CTRL IN  rt=c0 rq=04 v=008e i=4122 l=2     
+  6895    0.218  CTRL IN  rt=c0 rq=04 v=008e i=4222 l=2     
+  6897    0.219  CTRL IN  rt=c0 rq=04 v=008e i=4322 l=2     
+  6899    0.219  CTRL IN  rt=c0 rq=04 v=008e i=4422 l=2     
+  6901    0.220  CTRL IN  rt=c0 rq=04 v=008e i=4522 l=2     
+  6903    0.221  CTRL IN  rt=c0 rq=04 v=008e i=4622 l=2     
+  6905    0.221  CTRL IN  rt=c0 rq=04 v=008e i=4722 l=2     
+  6907    0.222  CTRL IN  rt=c0 rq=04 v=008e i=4822 l=2     
+  6909    0.223  CTRL IN  rt=c0 rq=04 v=008e i=4922 l=2     
+  6913    0.223  CTRL IN  rt=c0 rq=04 v=008e i=4a22 l=2     
+  6915    0.224  CTRL IN  rt=c0 rq=04 v=008e i=4b22 l=2     
+  6917    0.225  CTRL IN  rt=c0 rq=04 v=008e i=4c22 l=2     
+  6919    0.225  CTRL IN  rt=c0 rq=04 v=008e i=4d22 l=2     
+  6921    0.226  CTRL IN  rt=c0 rq=04 v=008e i=4e22 l=2     
+  6923    0.227  CTRL IN  rt=c0 rq=04 v=008e i=4f22 l=2     
+  6925    0.228  CTRL IN  rt=c0 rq=04 v=008e i=5022 l=2     
+  6927    0.228  CTRL IN  rt=c0 rq=04 v=008e i=5122 l=2     
+  6929    0.229  CTRL IN  rt=c0 rq=04 v=008e i=5222 l=2     
+  6931    0.230  CTRL IN  rt=c0 rq=04 v=008e i=5322 l=2     
+  6933    0.231  CTRL IN  rt=c0 rq=04 v=008e i=5422 l=2     
+  6937    0.232  CTRL IN  rt=c0 rq=04 v=008e i=5522 l=2     
+  6939    0.232  CTRL IN  rt=c0 rq=04 v=008e i=5622 l=2     
+  6941    0.233  CTRL IN  rt=c0 rq=04 v=008e i=5722 l=2     
+  6943    0.234  CTRL IN  rt=c0 rq=04 v=008e i=5822 l=2     
+  6945    0.234  CTRL IN  rt=c0 rq=04 v=008e i=5922 l=2     
+  6947    0.235  CTRL IN  rt=c0 rq=04 v=008e i=5a22 l=2     
+  6949    0.236  CTRL IN  rt=c0 rq=04 v=008e i=5b22 l=2     
+  6951    0.236  CTRL IN  rt=c0 rq=04 v=008e i=5c22 l=2     
+  6953    0.237  CTRL IN  rt=c0 rq=04 v=008e i=5d22 l=2     
+  6955    0.238  CTRL IN  rt=c0 rq=04 v=008e i=5e22 l=2     
+  6957    0.238  CTRL IN  rt=c0 rq=04 v=008e i=5f22 l=2     
+  6959    0.239  CTRL IN  rt=c0 rq=04 v=008e i=6022 l=2     
+  6963    0.240  CTRL IN  rt=c0 rq=04 v=008e i=6122 l=2     
+  6965    0.241  CTRL IN  rt=c0 rq=04 v=008e i=6222 l=2     
+  6967    0.241  CTRL IN  rt=c0 rq=04 v=008e i=6322 l=2     
+  6969    0.242  CTRL IN  rt=c0 rq=04 v=008e i=6422 l=2     
+  6971    0.242  CTRL IN  rt=c0 rq=04 v=008e i=6522 l=2     
+  6973    0.243  CTRL IN  rt=c0 rq=04 v=008e i=6622 l=2     
+  6975    0.244  CTRL IN  rt=c0 rq=04 v=008e i=6722 l=2     
+  6977    0.244  CTRL IN  rt=c0 rq=04 v=008e i=6822 l=2     
+  6979    0.245  CTRL IN  rt=c0 rq=04 v=008e i=6922 l=2     
+  6981    0.246  CTRL IN  rt=c0 rq=04 v=008e i=6a22 l=2     
+  6983    0.246  CTRL IN  rt=c0 rq=04 v=008e i=6b22 l=2     
+  6985    0.247  CTRL IN  rt=c0 rq=04 v=008e i=6c22 l=2     
+  6989    0.248  CTRL IN  rt=c0 rq=04 v=008e i=6d22 l=2     
+  6991    0.248  CTRL IN  rt=c0 rq=04 v=008e i=6e22 l=2     
+  6993    0.249  CTRL IN  rt=c0 rq=04 v=008e i=6f22 l=2     
+  6995    0.250  CTRL IN  rt=c0 rq=04 v=008e i=7022 l=2     
+  6997    0.250  CTRL IN  rt=c0 rq=04 v=008e i=7122 l=2     
+  6999    0.251  CTRL IN  rt=c0 rq=04 v=008e i=7222 l=2     
+  7001    0.252  CTRL IN  rt=c0 rq=04 v=008e i=7322 l=2     
+  7003    0.252  CTRL IN  rt=c0 rq=04 v=008e i=7422 l=2     
+  7005    0.253  CTRL IN  rt=c0 rq=04 v=008e i=7522 l=2     
+  7007    0.254  CTRL IN  rt=c0 rq=04 v=008e i=7622 l=2     
+  7009    0.254  CTRL IN  rt=c0 rq=04 v=008e i=7722 l=2     
+  7011    0.255  CTRL IN  rt=c0 rq=04 v=008e i=7822 l=2     
+  7015    0.256  CTRL IN  rt=c0 rq=04 v=008e i=7922 l=2     
+  7017    0.256  CTRL IN  rt=c0 rq=04 v=008e i=7a22 l=2     
+  7019    0.257  CTRL IN  rt=c0 rq=04 v=008e i=7b22 l=2     
+  7021    0.258  CTRL IN  rt=c0 rq=04 v=008e i=7c22 l=2     
+  7023    0.258  CTRL IN  rt=c0 rq=04 v=008e i=7d22 l=2     
+  7025    0.259  CTRL IN  rt=c0 rq=04 v=008e i=7e22 l=2     
+  7027    0.260  CTRL IN  rt=c0 rq=04 v=008e i=7f22 l=2     
+  7029    0.260  CTRL IN  rt=c0 rq=04 v=008e i=8022 l=2     
+  7031    0.261  CTRL IN  rt=c0 rq=04 v=008e i=8122 l=2     
+  7033    0.261  CTRL IN  rt=c0 rq=04 v=008e i=8222 l=2     
+  7035    0.262  CTRL IN  rt=c0 rq=04 v=008e i=8322 l=2     
+  7037    0.263  CTRL IN  rt=c0 rq=04 v=008e i=8422 l=2     
+  7041    0.263  CTRL IN  rt=c0 rq=04 v=008e i=8522 l=2     
+  7043    0.264  CTRL IN  rt=c0 rq=04 v=008e i=8622 l=2     
+  7045    0.265  CTRL IN  rt=c0 rq=04 v=008e i=8722 l=2     
+  7047    0.265  CTRL IN  rt=c0 rq=04 v=008e i=8822 l=2     
+  7049    0.266  CTRL IN  rt=c0 rq=04 v=008e i=8922 l=2     
+  7051    0.267  CTRL IN  rt=c0 rq=04 v=008e i=8a22 l=2     
+  7053    0.267  CTRL IN  rt=c0 rq=04 v=008e i=8b22 l=2     
+  7055    0.268  CTRL IN  rt=c0 rq=04 v=008e i=8c22 l=2     
+  7057    0.269  CTRL IN  rt=c0 rq=04 v=008e i=8d22 l=2     
+  7059    0.269  CTRL IN  rt=c0 rq=04 v=008e i=8e22 l=2     
+  7061    0.270  CTRL IN  rt=c0 rq=04 v=008e i=8f22 l=2     
+  7063    0.270  CTRL IN  rt=c0 rq=04 v=008e i=9022 l=2     
+  7067    0.271  CTRL IN  rt=c0 rq=04 v=008e i=9122 l=2     
+  7069    0.272  CTRL IN  rt=c0 rq=04 v=008e i=9222 l=2     
+  7071    0.272  CTRL IN  rt=c0 rq=04 v=008e i=9322 l=2     
+  7073    0.273  CTRL IN  rt=c0 rq=04 v=008e i=9422 l=2     
+  7075    0.274  CTRL IN  rt=c0 rq=04 v=008e i=9522 l=2     
+  7077    0.274  CTRL IN  rt=c0 rq=04 v=008e i=9622 l=2     
+  7079    0.275  CTRL IN  rt=c0 rq=04 v=008e i=9722 l=2     
+  7081    0.276  CTRL IN  rt=c0 rq=04 v=008e i=9822 l=2     
+  7083    0.276  CTRL IN  rt=c0 rq=04 v=008e i=9922 l=2     
+  7085    0.277  CTRL IN  rt=c0 rq=04 v=008e i=9a22 l=2     
+  7087    0.277  CTRL IN  rt=c0 rq=04 v=008e i=9b22 l=2     
+  7089    0.278  CTRL IN  rt=c0 rq=04 v=008e i=9c22 l=2     
+  7091    0.279  CTRL IN  rt=c0 rq=04 v=008e i=9d22 l=2     
+  7095    0.279  CTRL IN  rt=c0 rq=04 v=008e i=9e22 l=2     
+  7097    0.280  CTRL IN  rt=c0 rq=04 v=008e i=9f22 l=2     
+  7099    0.281  CTRL IN  rt=c0 rq=04 v=008e i=a022 l=2     
+  7101    0.281  CTRL IN  rt=c0 rq=04 v=008e i=a122 l=2     
+  7103    0.282  CTRL IN  rt=c0 rq=04 v=008e i=a222 l=2     
+  7105    0.283  CTRL IN  rt=c0 rq=04 v=008e i=a322 l=2     
+  7107    0.283  CTRL IN  rt=c0 rq=04 v=008e i=a422 l=2     
+  7109    0.284  CTRL IN  rt=c0 rq=04 v=008e i=a522 l=2     
+  7111    0.284  CTRL IN  rt=c0 rq=04 v=008e i=a622 l=2     
+  7113    0.285  CTRL IN  rt=c0 rq=04 v=008e i=a722 l=2     
+  7115    0.286  CTRL IN  rt=c0 rq=04 v=008e i=a822 l=2     
+  7117    0.286  CTRL IN  rt=c0 rq=04 v=008e i=a922 l=2     
+  7119    0.287  CTRL IN  rt=c0 rq=04 v=008e i=aa22 l=2     
+  7123    0.288  CTRL IN  rt=c0 rq=04 v=008e i=ab22 l=2     
+  7125    0.288  CTRL IN  rt=c0 rq=04 v=008e i=ac22 l=2     
+  7127    0.289  CTRL IN  rt=c0 rq=04 v=008e i=ad22 l=2     
+  7129    0.289  CTRL IN  rt=c0 rq=04 v=008e i=ae22 l=2     
+  7131    0.290  CTRL IN  rt=c0 rq=04 v=008e i=af22 l=2     
+  7133    0.291  CTRL IN  rt=c0 rq=04 v=008e i=b022 l=2     
+  7135    0.291  CTRL IN  rt=c0 rq=04 v=008e i=b122 l=2     
+  7137    0.292  CTRL IN  rt=c0 rq=04 v=008e i=b222 l=2     
+  7139    0.293  CTRL IN  rt=c0 rq=04 v=008e i=b322 l=2     
+  7141    0.293  CTRL IN  rt=c0 rq=04 v=008e i=b422 l=2     
+  7143    0.294  CTRL IN  rt=c0 rq=04 v=008e i=b522 l=2     
+  7145    0.295  CTRL IN  rt=c0 rq=04 v=008e i=b622 l=2     
+  7149    0.295  CTRL IN  rt=c0 rq=04 v=008e i=b722 l=2     
+  7151    0.296  CTRL IN  rt=c0 rq=04 v=008e i=b822 l=2     
+  7153    0.297  CTRL IN  rt=c0 rq=04 v=008e i=b922 l=2     
+  7155    0.297  CTRL IN  rt=c0 rq=04 v=008e i=ba22 l=2     
+  7157    0.298  CTRL IN  rt=c0 rq=04 v=008e i=bb22 l=2     
+  7159    0.299  CTRL IN  rt=c0 rq=04 v=008e i=bc22 l=2     
+  7161    0.299  CTRL IN  rt=c0 rq=04 v=008e i=bd22 l=2     
+  7163    0.300  CTRL IN  rt=c0 rq=04 v=008e i=be22 l=2     
+  7165    0.300  CTRL IN  rt=c0 rq=04 v=008e i=bf22 l=2     
+  7167    0.301  CTRL IN  rt=c0 rq=04 v=008e i=c022 l=2     
+  7169    0.302  CTRL IN  rt=c0 rq=04 v=008e i=c122 l=2     
+  7173    0.303  CTRL IN  rt=c0 rq=04 v=008e i=c222 l=2     
+  7175    0.304  CTRL IN  rt=c0 rq=04 v=008e i=c322 l=2     
+  7177    0.305  CTRL IN  rt=c0 rq=04 v=008e i=c422 l=2     
+  7179    0.306  CTRL IN  rt=c0 rq=04 v=008e i=c522 l=2     
+  7181    0.306  CTRL IN  rt=c0 rq=04 v=008e i=c622 l=2     
+  7183    0.307  CTRL IN  rt=c0 rq=04 v=008e i=c722 l=2     
+  7185    0.308  CTRL IN  rt=c0 rq=04 v=008e i=c822 l=2     
+  7187    0.308  CTRL IN  rt=c0 rq=04 v=008e i=c922 l=2     
+  7189    0.309  CTRL IN  rt=c0 rq=04 v=008e i=ca22 l=2     
+  7191    0.310  CTRL IN  rt=c0 rq=04 v=008e i=cb22 l=2     
+  7193    0.310  CTRL IN  rt=c0 rq=04 v=008e i=cc22 l=2     
+  7195    0.311  CTRL IN  rt=c0 rq=04 v=008e i=cd22 l=2     
+  7199    0.312  CTRL IN  rt=c0 rq=04 v=008e i=ce22 l=2     
+  7201    0.312  CTRL IN  rt=c0 rq=04 v=008e i=cf22 l=2     
+  7203    0.313  CTRL IN  rt=c0 rq=04 v=008e i=d022 l=2     
+  7205    0.314  CTRL IN  rt=c0 rq=04 v=008e i=d122 l=2     
+  7207    0.314  CTRL IN  rt=c0 rq=04 v=008e i=d222 l=2     
+  7209    0.315  CTRL IN  rt=c0 rq=04 v=008e i=d322 l=2     
+  7211    0.316  CTRL IN  rt=c0 rq=04 v=008e i=d422 l=2     
+  7213    0.316  CTRL IN  rt=c0 rq=04 v=008e i=d522 l=2     
+  7215    0.317  CTRL IN  rt=c0 rq=04 v=008e i=d622 l=2     
+  7217    0.318  CTRL IN  rt=c0 rq=04 v=008e i=d722 l=2     
+  7219    0.318  CTRL IN  rt=c0 rq=04 v=008e i=d822 l=2     
+  7221    0.319  CTRL IN  rt=c0 rq=04 v=008e i=d922 l=2     
+  7225    0.320  CTRL IN  rt=c0 rq=04 v=008e i=da22 l=2     
+  7227    0.320  CTRL IN  rt=c0 rq=04 v=008e i=db22 l=2     
+  7229    0.321  CTRL IN  rt=c0 rq=04 v=008e i=dc22 l=2     
+  7231    0.322  CTRL IN  rt=c0 rq=04 v=008e i=dd22 l=2     
+  7233    0.322  CTRL IN  rt=c0 rq=04 v=008e i=de22 l=2     
+  7235    0.323  CTRL IN  rt=c0 rq=04 v=008e i=df22 l=2     
+  7237    0.324  CTRL IN  rt=c0 rq=04 v=008e i=e022 l=2     
+  7239    0.324  CTRL IN  rt=c0 rq=04 v=008e i=e122 l=2     
+  7241    0.325  CTRL IN  rt=c0 rq=04 v=008e i=e222 l=2     
+  7243    0.325  CTRL IN  rt=c0 rq=04 v=008e i=e322 l=2     
+  7245    0.326  CTRL IN  rt=c0 rq=04 v=008e i=e422 l=2     
+  7247    0.327  CTRL IN  rt=c0 rq=04 v=008e i=e522 l=2     
+  7251    0.327  CTRL IN  rt=c0 rq=04 v=008e i=e622 l=2     
+  7253    0.328  CTRL IN  rt=c0 rq=04 v=008e i=e722 l=2     
+  7255    0.329  CTRL IN  rt=c0 rq=04 v=008e i=e822 l=2     
+  7257    0.329  CTRL IN  rt=c0 rq=04 v=008e i=e922 l=2     
+  7259    0.330  CTRL IN  rt=c0 rq=04 v=008e i=ea22 l=2     
+  7261    0.330  CTRL IN  rt=c0 rq=04 v=008e i=eb22 l=2     
+  7263    0.331  CTRL IN  rt=c0 rq=04 v=008e i=ec22 l=2     
+  7265    0.332  CTRL IN  rt=c0 rq=04 v=008e i=ed22 l=2     
+  7267    0.332  CTRL IN  rt=c0 rq=04 v=008e i=ee22 l=2     
+  7269    0.333  CTRL IN  rt=c0 rq=04 v=008e i=ef22 l=2     
+  7271    0.334  CTRL IN  rt=c0 rq=04 v=008e i=f022 l=2     
+  7273    0.334  CTRL IN  rt=c0 rq=04 v=008e i=f122 l=2     
+  7275    0.335  CTRL IN  rt=c0 rq=04 v=008e i=f222 l=2     
+  7279    0.336  CTRL IN  rt=c0 rq=04 v=008e i=f322 l=2     
+  7281    0.336  CTRL IN  rt=c0 rq=04 v=008e i=f422 l=2     
+  7283    0.337  CTRL IN  rt=c0 rq=04 v=008e i=f522 l=2     
+  7285    0.338  CTRL IN  rt=c0 rq=04 v=008e i=f622 l=2     
+  7287    0.338  CTRL IN  rt=c0 rq=04 v=008e i=f722 l=2     
+  7289    0.339  CTRL IN  rt=c0 rq=04 v=008e i=f822 l=2     
+  7291    0.339  CTRL IN  rt=c0 rq=04 v=008e i=f922 l=2     
+  7293    0.340  CTRL IN  rt=c0 rq=04 v=008e i=fa22 l=2     
+  7295    0.341  CTRL IN  rt=c0 rq=04 v=008e i=fb22 l=2     
+  7297    0.341  CTRL IN  rt=c0 rq=04 v=008e i=fc22 l=2     
+  7299    0.342  CTRL IN  rt=c0 rq=04 v=008e i=fd22 l=2     
+  7301    0.343  CTRL IN  rt=c0 rq=04 v=008e i=fe22 l=2     
+  7305    0.343  CTRL IN  rt=c0 rq=04 v=008e i=ff22 l=2     
+  7307    0.344  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7309    0.345  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  7311    0.345  CTRL IN  rt=c0 rq=04 v=018e i=0222 l=2     
+  7313    0.346  CTRL IN  rt=c0 rq=04 v=018e i=0322 l=2     
+  7315    0.347  CTRL IN  rt=c0 rq=04 v=018e i=0422 l=2     
+  7317    0.347  CTRL IN  rt=c0 rq=04 v=018e i=0522 l=2     
+  7319    0.348  CTRL IN  rt=c0 rq=04 v=018e i=0622 l=2     
+  7321    0.348  CTRL IN  rt=c0 rq=04 v=018e i=0722 l=2     
+  7323    0.349  CTRL IN  rt=c0 rq=04 v=018e i=0822 l=2     
+  7325    0.350  CTRL IN  rt=c0 rq=04 v=018e i=0922 l=2     
+  7327    0.350  CTRL IN  rt=c0 rq=04 v=018e i=0a22 l=2     
+  7329    0.351  CTRL IN  rt=c0 rq=04 v=018e i=0b22 l=2     
+  7331    0.352  CTRL IN  rt=c0 rq=04 v=018e i=0c22 l=2     
+  7333    0.352  CTRL IN  rt=c0 rq=04 v=018e i=0d22 l=2     
+  7335    0.353  CTRL IN  rt=c0 rq=04 v=018e i=0e22 l=2     
+  7337    0.353  CTRL IN  rt=c0 rq=04 v=018e i=0f22 l=2     
+  7339    0.354  CTRL IN  rt=c0 rq=04 v=018e i=1022 l=2     
+  7341    0.355  CTRL IN  rt=c0 rq=04 v=018e i=1122 l=2     
+  7343    0.355  CTRL IN  rt=c0 rq=04 v=018e i=1222 l=2     
+  7345    0.356  CTRL IN  rt=c0 rq=04 v=018e i=1322 l=2     
+  7347    0.357  CTRL IN  rt=c0 rq=04 v=018e i=1422 l=2     
+  7349    0.357  CTRL IN  rt=c0 rq=04 v=018e i=1522 l=2     
+  7351    0.358  CTRL IN  rt=c0 rq=04 v=018e i=1622 l=2     
+  7353    0.359  CTRL IN  rt=c0 rq=04 v=018e i=1722 l=2     
+  7355    0.359  CTRL IN  rt=c0 rq=04 v=018e i=1822 l=2     
+  7357    0.360  CTRL IN  rt=c0 rq=04 v=018e i=1922 l=2     
+  7359    0.360  CTRL IN  rt=c0 rq=04 v=018e i=1a22 l=2     
+  7361    0.361  CTRL IN  rt=c0 rq=04 v=018e i=1b22 l=2     
+  7363    0.362  CTRL IN  rt=c0 rq=04 v=018e i=1c22 l=2     
+  7365    0.362  CTRL IN  rt=c0 rq=04 v=018e i=1d22 l=2     
+  7367    0.363  CTRL IN  rt=c0 rq=04 v=018e i=1e22 l=2     
+  7369    0.364  CTRL IN  rt=c0 rq=04 v=018e i=1f22 l=2     
+  7371    0.364  CTRL IN  rt=c0 rq=04 v=018e i=2022 l=2     
+  7373    0.366  CTRL IN  rt=c0 rq=0c v=008e i=0000 l=1     
+  7375    0.366  CTRL IN  rt=c0 rq=04 v=008e i=3322 l=2     
+  7377    0.367  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     3316
+  7379    0.368  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7381    0.398  CTRL IN  rt=c0 rq=04 v=008e i=3322 l=2     
+  7383    0.399  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     331e
+  7385    0.400  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7387    0.400  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  7389    0.401  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  7585    0.509  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  7589    0.510  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  7827    0.617  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  7831    0.619  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  8089    0.727  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  8095    0.729  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  8347    0.837  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  8351    0.838  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  8613    0.945  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  8617    0.947  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  8829    1.055  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  8833    1.057  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  9075    1.180  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  9079    1.182  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  9317    1.305  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  9321    1.306  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  9589    1.430  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  9591    1.431  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  9597    1.539  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  9599    1.540  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+
+## wait for paper: read reg 0x101 every 110 ms until bit 0x08 is clear (max 120 s)
+
+## scan: segment `scan_600` from /home/torbenbp/Projekter/Plustek Driver/captures/20261129_scan_600_colour_6x4.pcapng
+#  1515 steps {'ctrl_out': 239, 'ctrl_in': 890, 'bulk_out': 8, 'bulk_in': 270, 'poll': 108}; 1026 flash requests dropped
+  2553    0.000  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     5f05
+  2555    0.001  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2557    0.002  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     350f
+  2559    0.003  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2561    0.003  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     3a04
+  2563    0.004  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2565    0.060  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  2567    0.061  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  2569    0.062  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     5f05
+  2571    0.063  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2573    0.064  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     350f
+  2575    0.065  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2577    0.065  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     3a04
+  2579    0.066  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2581    0.067  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  2583    0.068  CTRL IN  rt=c0 rq=0c v=008e i=0000 l=1     
+  2585    0.069  CTRL OUT rt=40 rq=0c v=008c i=0010 l=1     0d
+  2587    0.070  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2589    0.071  CTRL OUT rt=40 rq=0c v=008c i=0013 l=1     0d
+  2591    0.072  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2593    0.073  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  2595    0.073  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0300
+  2597    0.074  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2599    0.075  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0310
+  2601    0.076  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2603    0.077  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0300
+  2605    0.077  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2607    0.078  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0310
+  2609    0.079  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2611    0.082  CTRL IN  rt=c0 rq=04 v=008e i=3322 l=2     
+  2613    0.083  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     331e
+  2615    0.084  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2617    0.153  CTRL OUT rt=40 rq=0c v=008c i=0010 l=1     0e
+  2619    0.153  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2621    0.154  CTRL OUT rt=40 rq=0c v=008c i=0013 l=1     0e
+  2623    0.155  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2625    0.156  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    012202780402054806180700080009000a480b8c0c000d00110012041308140115801633170c180019021a001b001c001d001e101f002019210022052300241a
+  2627    0.157  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2629    0.158  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    2500260027002b202c122dc0306f318032023480360c370038c039003bff3cff3d003e003f014f035208530a54005502560457065a225b525c005e1f60006100
+  2631    0.159  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2633    0.160  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    6320677f687f690170067107720773087400750076007700780079007a007b007c007d007e157f7c800081228200830184188500860087009300940095009d08
+  2635    0.161  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2637    0.162  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=46    a009a400a520a6ffa7ffa8ffa9ffaa00ab30b800b938ba00bd00be00bf0099c0350f3a045f050320330c88008905
+  2639    0.163  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2641    0.164  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51005d005e78
+  2643    0.165  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2645    0.166  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51015d005e80
+  2647    0.167  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2649    0.167  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51025d005e1c
+  2651    0.168  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2653    0.169  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51035d005e1c
+  2655    0.170  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2657    0.171  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51045d005e1c
+  2659    0.172  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2661    0.172  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51055d005e80
+  2663    0.173  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2665    0.174  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51065d005e80
+  2667    0.175  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2669    0.176  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51075d005e80
+  2671    0.177  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  2673    0.178  CTRL IN  rt=c0 rq=04 v=008e i=0122 l=2     
+  2675    0.179  CTRL IN  rt=c0 rq=04 v=008e i=0222 l=2     
+  2677    0.180  CTRL IN  rt=c0 rq=04 v=008e i=0322 l=2     
+  2679    0.180  CTRL IN  rt=c0 rq=04 v=008e i=0422 l=2     
+  2681    0.181  CTRL IN  rt=c0 rq=04 v=008e i=0522 l=2     
+  2683    0.182  CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     
+  2685    0.183  CTRL IN  rt=c0 rq=04 v=008e i=0722 l=2     
+  2687    0.183  CTRL IN  rt=c0 rq=04 v=008e i=0822 l=2     
+  2689    0.184  CTRL IN  rt=c0 rq=04 v=008e i=0922 l=2     
+  2691    0.185  CTRL IN  rt=c0 rq=04 v=008e i=0a22 l=2     
+  2693    0.186  CTRL IN  rt=c0 rq=04 v=008e i=0b22 l=2     
+  2695    0.187  CTRL IN  rt=c0 rq=04 v=008e i=0c22 l=2     
+  2697    0.188  CTRL IN  rt=c0 rq=04 v=008e i=0d22 l=2     
+  2699    0.189  CTRL IN  rt=c0 rq=04 v=008e i=0e22 l=2     
+  2701    0.189  CTRL IN  rt=c0 rq=04 v=008e i=0f22 l=2     
+  2703    0.190  CTRL IN  rt=c0 rq=04 v=008e i=1022 l=2     
+  2705    0.191  CTRL IN  rt=c0 rq=04 v=008e i=1122 l=2     
+  2707    0.192  CTRL IN  rt=c0 rq=04 v=008e i=1222 l=2     
+  2709    0.192  CTRL IN  rt=c0 rq=04 v=008e i=1322 l=2     
+  2711    0.193  CTRL IN  rt=c0 rq=04 v=008e i=1422 l=2     
+  2713    0.194  CTRL IN  rt=c0 rq=04 v=008e i=1522 l=2     
+  2715    0.194  CTRL IN  rt=c0 rq=04 v=008e i=1622 l=2     
+  2717    0.195  CTRL IN  rt=c0 rq=04 v=008e i=1722 l=2     
+  2719    0.196  CTRL IN  rt=c0 rq=04 v=008e i=1822 l=2     
+  2721    0.197  CTRL IN  rt=c0 rq=04 v=008e i=1922 l=2     
+  2723    0.197  CTRL IN  rt=c0 rq=04 v=008e i=1a22 l=2     
+  2725    0.198  CTRL IN  rt=c0 rq=04 v=008e i=1b22 l=2     
+  2727    0.199  CTRL IN  rt=c0 rq=04 v=008e i=1c22 l=2     
+  2729    0.200  CTRL IN  rt=c0 rq=04 v=008e i=1d22 l=2     
+  2731    0.200  CTRL IN  rt=c0 rq=04 v=008e i=1e22 l=2     
+  2733    0.201  CTRL IN  rt=c0 rq=04 v=008e i=1f22 l=2     
+  2735    0.202  CTRL IN  rt=c0 rq=04 v=008e i=2022 l=2     
+  2737    0.202  CTRL IN  rt=c0 rq=04 v=008e i=2122 l=2     
+  2739    0.203  CTRL IN  rt=c0 rq=04 v=008e i=2222 l=2     
+  2741    0.204  CTRL IN  rt=c0 rq=04 v=008e i=2322 l=2     
+  2743    0.205  CTRL IN  rt=c0 rq=04 v=008e i=2422 l=2     
+  2745    0.205  CTRL IN  rt=c0 rq=04 v=008e i=2522 l=2     
+  2747    0.206  CTRL IN  rt=c0 rq=04 v=008e i=2622 l=2     
+  2749    0.207  CTRL IN  rt=c0 rq=04 v=008e i=2722 l=2     
+  2751    0.208  CTRL IN  rt=c0 rq=04 v=008e i=2822 l=2     
+  2753    0.208  CTRL IN  rt=c0 rq=04 v=008e i=2922 l=2     
+  2755    0.209  CTRL IN  rt=c0 rq=04 v=008e i=2a22 l=2     
+  2757    0.210  CTRL IN  rt=c0 rq=04 v=008e i=2b22 l=2     
+  2759    0.211  CTRL IN  rt=c0 rq=04 v=008e i=2c22 l=2     
+  2761    0.211  CTRL IN  rt=c0 rq=04 v=008e i=2d22 l=2     
+  2763    0.212  CTRL IN  rt=c0 rq=04 v=008e i=2e22 l=2     
+  2765    0.213  CTRL IN  rt=c0 rq=04 v=008e i=2f22 l=2     
+  2767    0.214  CTRL IN  rt=c0 rq=04 v=008e i=3022 l=2     
+  2769    0.214  CTRL IN  rt=c0 rq=04 v=008e i=3122 l=2     
+  2771    0.215  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  2773    0.216  CTRL IN  rt=c0 rq=04 v=008e i=3322 l=2     
+  2775    0.217  CTRL IN  rt=c0 rq=04 v=008e i=3422 l=2     
+  2777    0.217  CTRL IN  rt=c0 rq=04 v=008e i=3522 l=2     
+  2779    0.218  CTRL IN  rt=c0 rq=04 v=008e i=3622 l=2     
+  2781    0.219  CTRL IN  rt=c0 rq=04 v=008e i=3722 l=2     
+  2783    0.220  CTRL IN  rt=c0 rq=04 v=008e i=3822 l=2     
+  2785    0.220  CTRL IN  rt=c0 rq=04 v=008e i=3922 l=2     
+  2787    0.221  CTRL IN  rt=c0 rq=04 v=008e i=3a22 l=2     
+  2789    0.222  CTRL IN  rt=c0 rq=04 v=008e i=3b22 l=2     
+  2791    0.223  CTRL IN  rt=c0 rq=04 v=008e i=3c22 l=2     
+  2793    0.223  CTRL IN  rt=c0 rq=04 v=008e i=3d22 l=2     
+  2795    0.224  CTRL IN  rt=c0 rq=04 v=008e i=3e22 l=2     
+  2797    0.225  CTRL IN  rt=c0 rq=04 v=008e i=3f22 l=2     
+  2799    0.226  CTRL IN  rt=c0 rq=04 v=008e i=4022 l=2     
+  2801    0.226  CTRL IN  rt=c0 rq=04 v=008e i=4122 l=2     
+  2803    0.227  CTRL IN  rt=c0 rq=04 v=008e i=4222 l=2     
+  2805    0.228  CTRL IN  rt=c0 rq=04 v=008e i=4322 l=2     
+  2807    0.229  CTRL IN  rt=c0 rq=04 v=008e i=4422 l=2     
+  2809    0.229  CTRL IN  rt=c0 rq=04 v=008e i=4522 l=2     
+  2811    0.230  CTRL IN  rt=c0 rq=04 v=008e i=4622 l=2     
+  2813    0.231  CTRL IN  rt=c0 rq=04 v=008e i=4722 l=2     
+  2815    0.232  CTRL IN  rt=c0 rq=04 v=008e i=4822 l=2     
+  2817    0.232  CTRL IN  rt=c0 rq=04 v=008e i=4922 l=2     
+  2819    0.233  CTRL IN  rt=c0 rq=04 v=008e i=4a22 l=2     
+  2821    0.234  CTRL IN  rt=c0 rq=04 v=008e i=4b22 l=2     
+  2823    0.235  CTRL IN  rt=c0 rq=04 v=008e i=4c22 l=2     
+  2825    0.235  CTRL IN  rt=c0 rq=04 v=008e i=4d22 l=2     
+  2827    0.236  CTRL IN  rt=c0 rq=04 v=008e i=4e22 l=2     
+  2829    0.237  CTRL IN  rt=c0 rq=04 v=008e i=4f22 l=2     
+  2831    0.238  CTRL IN  rt=c0 rq=04 v=008e i=5022 l=2     
+  2833    0.238  CTRL IN  rt=c0 rq=04 v=008e i=5122 l=2     
+  2835    0.239  CTRL IN  rt=c0 rq=04 v=008e i=5222 l=2     
+  2837    0.240  CTRL IN  rt=c0 rq=04 v=008e i=5322 l=2     
+  2839    0.241  CTRL IN  rt=c0 rq=04 v=008e i=5422 l=2     
+  2841    0.241  CTRL IN  rt=c0 rq=04 v=008e i=5522 l=2     
+  2843    0.242  CTRL IN  rt=c0 rq=04 v=008e i=5622 l=2     
+  2845    0.243  CTRL IN  rt=c0 rq=04 v=008e i=5722 l=2     
+  2847    0.244  CTRL IN  rt=c0 rq=04 v=008e i=5822 l=2     
+  2849    0.244  CTRL IN  rt=c0 rq=04 v=008e i=5922 l=2     
+  2851    0.245  CTRL IN  rt=c0 rq=04 v=008e i=5a22 l=2     
+  2853    0.246  CTRL IN  rt=c0 rq=04 v=008e i=5b22 l=2     
+  2855    0.247  CTRL IN  rt=c0 rq=04 v=008e i=5c22 l=2     
+  2857    0.248  CTRL IN  rt=c0 rq=04 v=008e i=5d22 l=2     
+  2859    0.248  CTRL IN  rt=c0 rq=04 v=008e i=5e22 l=2     
+  2861    0.249  CTRL IN  rt=c0 rq=04 v=008e i=5f22 l=2     
+  2863    0.250  CTRL IN  rt=c0 rq=04 v=008e i=6022 l=2     
+  2865    0.250  CTRL IN  rt=c0 rq=04 v=008e i=6122 l=2     
+  2867    0.251  CTRL IN  rt=c0 rq=04 v=008e i=6222 l=2     
+  2869    0.252  CTRL IN  rt=c0 rq=04 v=008e i=6322 l=2     
+  2871    0.253  CTRL IN  rt=c0 rq=04 v=008e i=6422 l=2     
+  2873    0.253  CTRL IN  rt=c0 rq=04 v=008e i=6522 l=2     
+  2875    0.254  CTRL IN  rt=c0 rq=04 v=008e i=6622 l=2     
+  2877    0.255  CTRL IN  rt=c0 rq=04 v=008e i=6722 l=2     
+  2879    0.256  CTRL IN  rt=c0 rq=04 v=008e i=6822 l=2     
+  2881    0.256  CTRL IN  rt=c0 rq=04 v=008e i=6922 l=2     
+  2883    0.257  CTRL IN  rt=c0 rq=04 v=008e i=6a22 l=2     
+  2885    0.258  CTRL IN  rt=c0 rq=04 v=008e i=6b22 l=2     
+  2887    0.259  CTRL IN  rt=c0 rq=04 v=008e i=6c22 l=2     
+  2889    0.259  CTRL IN  rt=c0 rq=04 v=008e i=6d22 l=2     
+  2891    0.260  CTRL IN  rt=c0 rq=04 v=008e i=6e22 l=2     
+  2893    0.261  CTRL IN  rt=c0 rq=04 v=008e i=6f22 l=2     
+  2895    0.262  CTRL IN  rt=c0 rq=04 v=008e i=7022 l=2     
+  2897    0.263  CTRL IN  rt=c0 rq=04 v=008e i=7122 l=2     
+  2899    0.264  CTRL IN  rt=c0 rq=04 v=008e i=7222 l=2     
+  2901    0.264  CTRL IN  rt=c0 rq=04 v=008e i=7322 l=2     
+  2903    0.265  CTRL IN  rt=c0 rq=04 v=008e i=7422 l=2     
+  2905    0.266  CTRL IN  rt=c0 rq=04 v=008e i=7522 l=2     
+  2907    0.267  CTRL IN  rt=c0 rq=04 v=008e i=7622 l=2     
+  2909    0.267  CTRL IN  rt=c0 rq=04 v=008e i=7722 l=2     
+  2911    0.268  CTRL IN  rt=c0 rq=04 v=008e i=7822 l=2     
+  2913    0.269  CTRL IN  rt=c0 rq=04 v=008e i=7922 l=2     
+  2915    0.270  CTRL IN  rt=c0 rq=04 v=008e i=7a22 l=2     
+  2917    0.270  CTRL IN  rt=c0 rq=04 v=008e i=7b22 l=2     
+  2919    0.271  CTRL IN  rt=c0 rq=04 v=008e i=7c22 l=2     
+  2921    0.272  CTRL IN  rt=c0 rq=04 v=008e i=7d22 l=2     
+  2923    0.273  CTRL IN  rt=c0 rq=04 v=008e i=7e22 l=2     
+  2925    0.273  CTRL IN  rt=c0 rq=04 v=008e i=7f22 l=2     
+  2927    0.274  CTRL IN  rt=c0 rq=04 v=008e i=8022 l=2     
+  2929    0.275  CTRL IN  rt=c0 rq=04 v=008e i=8122 l=2     
+  2931    0.276  CTRL IN  rt=c0 rq=04 v=008e i=8222 l=2     
+  2933    0.276  CTRL IN  rt=c0 rq=04 v=008e i=8322 l=2     
+  2935    0.277  CTRL IN  rt=c0 rq=04 v=008e i=8422 l=2     
+  2937    0.278  CTRL IN  rt=c0 rq=04 v=008e i=8522 l=2     
+  2939    0.279  CTRL IN  rt=c0 rq=04 v=008e i=8622 l=2     
+  2941    0.279  CTRL IN  rt=c0 rq=04 v=008e i=8722 l=2     
+  2943    0.280  CTRL IN  rt=c0 rq=04 v=008e i=8822 l=2     
+  2945    0.281  CTRL IN  rt=c0 rq=04 v=008e i=8922 l=2     
+  2947    0.282  CTRL IN  rt=c0 rq=04 v=008e i=8a22 l=2     
+  2949    0.282  CTRL IN  rt=c0 rq=04 v=008e i=8b22 l=2     
+  2951    0.283  CTRL IN  rt=c0 rq=04 v=008e i=8c22 l=2     
+  2953    0.284  CTRL IN  rt=c0 rq=04 v=008e i=8d22 l=2     
+  2955    0.285  CTRL IN  rt=c0 rq=04 v=008e i=8e22 l=2     
+  2957    0.285  CTRL IN  rt=c0 rq=04 v=008e i=8f22 l=2     
+  2959    0.286  CTRL IN  rt=c0 rq=04 v=008e i=9022 l=2     
+  2961    0.287  CTRL IN  rt=c0 rq=04 v=008e i=9122 l=2     
+  2963    0.288  CTRL IN  rt=c0 rq=04 v=008e i=9222 l=2     
+  2965    0.288  CTRL IN  rt=c0 rq=04 v=008e i=9322 l=2     
+  2967    0.289  CTRL IN  rt=c0 rq=04 v=008e i=9422 l=2     
+  2969    0.290  CTRL IN  rt=c0 rq=04 v=008e i=9522 l=2     
+  2971    0.291  CTRL IN  rt=c0 rq=04 v=008e i=9622 l=2     
+  2973    0.291  CTRL IN  rt=c0 rq=04 v=008e i=9722 l=2     
+  2975    0.292  CTRL IN  rt=c0 rq=04 v=008e i=9822 l=2     
+  2977    0.293  CTRL IN  rt=c0 rq=04 v=008e i=9922 l=2     
+  2979    0.294  CTRL IN  rt=c0 rq=04 v=008e i=9a22 l=2     
+  2981    0.294  CTRL IN  rt=c0 rq=04 v=008e i=9b22 l=2     
+  2983    0.295  CTRL IN  rt=c0 rq=04 v=008e i=9c22 l=2     
+  2985    0.296  CTRL IN  rt=c0 rq=04 v=008e i=9d22 l=2     
+  2987    0.297  CTRL IN  rt=c0 rq=04 v=008e i=9e22 l=2     
+  2989    0.297  CTRL IN  rt=c0 rq=04 v=008e i=9f22 l=2     
+  2991    0.298  CTRL IN  rt=c0 rq=04 v=008e i=a022 l=2     
+  2993    0.299  CTRL IN  rt=c0 rq=04 v=008e i=a122 l=2     
+  2995    0.300  CTRL IN  rt=c0 rq=04 v=008e i=a222 l=2     
+  2997    0.301  CTRL IN  rt=c0 rq=04 v=008e i=a322 l=2     
+  2999    0.302  CTRL IN  rt=c0 rq=04 v=008e i=a422 l=2     
+  3001    0.303  CTRL IN  rt=c0 rq=04 v=008e i=a522 l=2     
+  3003    0.304  CTRL IN  rt=c0 rq=04 v=008e i=a622 l=2     
+  3005    0.304  CTRL IN  rt=c0 rq=04 v=008e i=a722 l=2     
+  3007    0.305  CTRL IN  rt=c0 rq=04 v=008e i=a822 l=2     
+  3009    0.306  CTRL IN  rt=c0 rq=04 v=008e i=a922 l=2     
+  3011    0.307  CTRL IN  rt=c0 rq=04 v=008e i=aa22 l=2     
+  3013    0.307  CTRL IN  rt=c0 rq=04 v=008e i=ab22 l=2     
+  3015    0.308  CTRL IN  rt=c0 rq=04 v=008e i=ac22 l=2     
+  3017    0.309  CTRL IN  rt=c0 rq=04 v=008e i=ad22 l=2     
+  3019    0.310  CTRL IN  rt=c0 rq=04 v=008e i=ae22 l=2     
+  3021    0.310  CTRL IN  rt=c0 rq=04 v=008e i=af22 l=2     
+  3023    0.311  CTRL IN  rt=c0 rq=04 v=008e i=b022 l=2     
+  3025    0.312  CTRL IN  rt=c0 rq=04 v=008e i=b122 l=2     
+  3027    0.313  CTRL IN  rt=c0 rq=04 v=008e i=b222 l=2     
+  3029    0.313  CTRL IN  rt=c0 rq=04 v=008e i=b322 l=2     
+  3031    0.314  CTRL IN  rt=c0 rq=04 v=008e i=b422 l=2     
+  3033    0.315  CTRL IN  rt=c0 rq=04 v=008e i=b522 l=2     
+  3035    0.316  CTRL IN  rt=c0 rq=04 v=008e i=b622 l=2     
+  3037    0.317  CTRL IN  rt=c0 rq=04 v=008e i=b722 l=2     
+  3039    0.317  CTRL IN  rt=c0 rq=04 v=008e i=b822 l=2     
+  3041    0.318  CTRL IN  rt=c0 rq=04 v=008e i=b922 l=2     
+  3043    0.319  CTRL IN  rt=c0 rq=04 v=008e i=ba22 l=2     
+  3045    0.320  CTRL IN  rt=c0 rq=04 v=008e i=bb22 l=2     
+  3047    0.320  CTRL IN  rt=c0 rq=04 v=008e i=bc22 l=2     
+  3049    0.321  CTRL IN  rt=c0 rq=04 v=008e i=bd22 l=2     
+  3051    0.322  CTRL IN  rt=c0 rq=04 v=008e i=be22 l=2     
+  3053    0.323  CTRL IN  rt=c0 rq=04 v=008e i=bf22 l=2     
+  3055    0.323  CTRL IN  rt=c0 rq=04 v=008e i=c022 l=2     
+  3057    0.324  CTRL IN  rt=c0 rq=04 v=008e i=c122 l=2     
+  3059    0.325  CTRL IN  rt=c0 rq=04 v=008e i=c222 l=2     
+  3061    0.326  CTRL IN  rt=c0 rq=04 v=008e i=c322 l=2     
+  3063    0.326  CTRL IN  rt=c0 rq=04 v=008e i=c422 l=2     
+  3065    0.327  CTRL IN  rt=c0 rq=04 v=008e i=c522 l=2     
+  3067    0.328  CTRL IN  rt=c0 rq=04 v=008e i=c622 l=2     
+  3069    0.329  CTRL IN  rt=c0 rq=04 v=008e i=c722 l=2     
+  3071    0.329  CTRL IN  rt=c0 rq=04 v=008e i=c822 l=2     
+  3073    0.330  CTRL IN  rt=c0 rq=04 v=008e i=c922 l=2     
+  3075    0.331  CTRL IN  rt=c0 rq=04 v=008e i=ca22 l=2     
+  3077    0.332  CTRL IN  rt=c0 rq=04 v=008e i=cb22 l=2     
+  3079    0.332  CTRL IN  rt=c0 rq=04 v=008e i=cc22 l=2     
+  3081    0.333  CTRL IN  rt=c0 rq=04 v=008e i=cd22 l=2     
+  3083    0.334  CTRL IN  rt=c0 rq=04 v=008e i=ce22 l=2     
+  3085    0.335  CTRL IN  rt=c0 rq=04 v=008e i=cf22 l=2     
+  3087    0.336  CTRL IN  rt=c0 rq=04 v=008e i=d022 l=2     
+  3089    0.336  CTRL IN  rt=c0 rq=04 v=008e i=d122 l=2     
+  3091    0.337  CTRL IN  rt=c0 rq=04 v=008e i=d222 l=2     
+  3093    0.338  CTRL IN  rt=c0 rq=04 v=008e i=d322 l=2     
+  3095    0.339  CTRL IN  rt=c0 rq=04 v=008e i=d422 l=2     
+  3097    0.340  CTRL IN  rt=c0 rq=04 v=008e i=d522 l=2     
+  3099    0.341  CTRL IN  rt=c0 rq=04 v=008e i=d622 l=2     
+  3101    0.341  CTRL IN  rt=c0 rq=04 v=008e i=d722 l=2     
+  3103    0.342  CTRL IN  rt=c0 rq=04 v=008e i=d822 l=2     
+  3105    0.343  CTRL IN  rt=c0 rq=04 v=008e i=d922 l=2     
+  3107    0.344  CTRL IN  rt=c0 rq=04 v=008e i=da22 l=2     
+  3109    0.344  CTRL IN  rt=c0 rq=04 v=008e i=db22 l=2     
+  3111    0.345  CTRL IN  rt=c0 rq=04 v=008e i=dc22 l=2     
+  3113    0.346  CTRL IN  rt=c0 rq=04 v=008e i=dd22 l=2     
+  3115    0.346  CTRL IN  rt=c0 rq=04 v=008e i=de22 l=2     
+  3117    0.347  CTRL IN  rt=c0 rq=04 v=008e i=df22 l=2     
+  3119    0.348  CTRL IN  rt=c0 rq=04 v=008e i=e022 l=2     
+  3121    0.349  CTRL IN  rt=c0 rq=04 v=008e i=e122 l=2     
+  3123    0.349  CTRL IN  rt=c0 rq=04 v=008e i=e222 l=2     
+  3125    0.350  CTRL IN  rt=c0 rq=04 v=008e i=e322 l=2     
+  3127    0.351  CTRL IN  rt=c0 rq=04 v=008e i=e422 l=2     
+  3129    0.352  CTRL IN  rt=c0 rq=04 v=008e i=e522 l=2     
+  3131    0.352  CTRL IN  rt=c0 rq=04 v=008e i=e622 l=2     
+  3133    0.353  CTRL IN  rt=c0 rq=04 v=008e i=e722 l=2     
+  3135    0.354  CTRL IN  rt=c0 rq=04 v=008e i=e822 l=2     
+  3137    0.355  CTRL IN  rt=c0 rq=04 v=008e i=e922 l=2     
+  3139    0.355  CTRL IN  rt=c0 rq=04 v=008e i=ea22 l=2     
+  3141    0.356  CTRL IN  rt=c0 rq=04 v=008e i=eb22 l=2     
+  3143    0.357  CTRL IN  rt=c0 rq=04 v=008e i=ec22 l=2     
+  3145    0.358  CTRL IN  rt=c0 rq=04 v=008e i=ed22 l=2     
+  3147    0.359  CTRL IN  rt=c0 rq=04 v=008e i=ee22 l=2     
+  3149    0.359  CTRL IN  rt=c0 rq=04 v=008e i=ef22 l=2     
+  3151    0.360  CTRL IN  rt=c0 rq=04 v=008e i=f022 l=2     
+  3153    0.361  CTRL IN  rt=c0 rq=04 v=008e i=f122 l=2     
+  3155    0.362  CTRL IN  rt=c0 rq=04 v=008e i=f222 l=2     
+  3157    0.362  CTRL IN  rt=c0 rq=04 v=008e i=f322 l=2     
+  3159    0.363  CTRL IN  rt=c0 rq=04 v=008e i=f422 l=2     
+  3161    0.364  CTRL IN  rt=c0 rq=04 v=008e i=f522 l=2     
+  3163    0.365  CTRL IN  rt=c0 rq=04 v=008e i=f622 l=2     
+  3165    0.365  CTRL IN  rt=c0 rq=04 v=008e i=f722 l=2     
+  3167    0.366  CTRL IN  rt=c0 rq=04 v=008e i=f822 l=2     
+  3169    0.367  CTRL IN  rt=c0 rq=04 v=008e i=f922 l=2     
+  3171    0.367  CTRL IN  rt=c0 rq=04 v=008e i=fa22 l=2     
+  3173    0.368  CTRL IN  rt=c0 rq=04 v=008e i=fb22 l=2     
+  3175    0.369  CTRL IN  rt=c0 rq=04 v=008e i=fc22 l=2     
+  3177    0.370  CTRL IN  rt=c0 rq=04 v=008e i=fd22 l=2     
+  3179    0.371  CTRL IN  rt=c0 rq=04 v=008e i=fe22 l=2     
+  3181    0.371  CTRL IN  rt=c0 rq=04 v=008e i=ff22 l=2     
+  3183    0.372  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  3185    0.373  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  3187    0.374  CTRL IN  rt=c0 rq=04 v=018e i=0222 l=2     
+  3189    0.374  CTRL IN  rt=c0 rq=04 v=018e i=0322 l=2     
+  3191    0.375  CTRL IN  rt=c0 rq=04 v=018e i=0422 l=2     
+  3193    0.376  CTRL IN  rt=c0 rq=04 v=018e i=0522 l=2     
+  3195    0.377  CTRL IN  rt=c0 rq=04 v=018e i=0622 l=2     
+  3197    0.377  CTRL IN  rt=c0 rq=04 v=018e i=0722 l=2     
+  3199    0.378  CTRL IN  rt=c0 rq=04 v=018e i=0822 l=2     
+  3201    0.379  CTRL IN  rt=c0 rq=04 v=018e i=0922 l=2     
+  3203    0.380  CTRL IN  rt=c0 rq=04 v=018e i=0a22 l=2     
+  3205    0.380  CTRL IN  rt=c0 rq=04 v=018e i=0b22 l=2     
+  3207    0.381  CTRL IN  rt=c0 rq=04 v=018e i=0c22 l=2     
+  3209    0.382  CTRL IN  rt=c0 rq=04 v=018e i=0d22 l=2     
+  3211    0.383  CTRL IN  rt=c0 rq=04 v=018e i=0e22 l=2     
+  3213    0.383  CTRL IN  rt=c0 rq=04 v=018e i=0f22 l=2     
+  3215    0.384  CTRL IN  rt=c0 rq=04 v=018e i=1022 l=2     
+  3217    0.385  CTRL IN  rt=c0 rq=04 v=018e i=1122 l=2     
+  3219    0.386  CTRL IN  rt=c0 rq=04 v=018e i=1222 l=2     
+  3221    0.387  CTRL IN  rt=c0 rq=04 v=018e i=1322 l=2     
+  3223    0.387  CTRL IN  rt=c0 rq=04 v=018e i=1422 l=2     
+  3225    0.388  CTRL IN  rt=c0 rq=04 v=018e i=1522 l=2     
+  3227    0.389  CTRL IN  rt=c0 rq=04 v=018e i=1622 l=2     
+  3229    0.390  CTRL IN  rt=c0 rq=04 v=018e i=1722 l=2     
+  3231    0.390  CTRL IN  rt=c0 rq=04 v=018e i=1822 l=2     
+  3233    0.391  CTRL IN  rt=c0 rq=04 v=018e i=1922 l=2     
+  3235    0.392  CTRL IN  rt=c0 rq=04 v=018e i=1a22 l=2     
+  3237    0.393  CTRL IN  rt=c0 rq=04 v=018e i=1b22 l=2     
+  3239    0.393  CTRL IN  rt=c0 rq=04 v=018e i=1c22 l=2     
+  3241    0.394  CTRL IN  rt=c0 rq=04 v=018e i=1d22 l=2     
+  3243    0.395  CTRL IN  rt=c0 rq=04 v=018e i=1e22 l=2     
+  3245    0.396  CTRL IN  rt=c0 rq=04 v=018e i=1f22 l=2     
+  3247    0.396  CTRL IN  rt=c0 rq=04 v=018e i=2022 l=2     
+  3249    0.398  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  3251    0.399  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0300
+  3253    0.401  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3255    0.401  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0310
+  3257    0.402  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3259    0.403  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0300
+  3261    0.404  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3263    0.405  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0310
+  3265    0.406  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3267    0.495  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  3269    0.496  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     d00a
+  3271    0.497  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3273    0.498  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     d10a
+  3275    0.499  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3277    0.500  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     d20a
+  3279    0.501  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3281    0.502  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     e000e148
+  3283    0.503  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3285    0.503  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     e20ae3e5
+  3287    0.504  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3289    0.505  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     e40ae5e6
+  3291    0.506  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3293    0.507  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     e615e783
+  3295    0.508  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3297    0.508  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     e815e984
+  3299    0.509  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3301    0.510  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     ea20eb21
+  3303    0.511  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3305    0.512  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     ec20ed22
+  3307    0.513  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3309    0.514  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     ee2aefbf
+  3311    0.515  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3313    0.515  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     f02af1c0
+  3315    0.516  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3317    0.517  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     f235f35d
+  3319    0.518  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3321    0.519  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     f435f55e
+  3323    0.520  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3325    0.521  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     f63ff7fb
+  3327    0.521  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  3329    0.522  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     f805
+  3331    0.523  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5385    1.592  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51055d015e09
+  5387    1.593  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5389    1.594  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51065d015e08
+  5391    1.594  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5393    1.595  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51075d015e0c
+  5395    1.596  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5397    1.597  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51025d005e22
+  5399    1.598  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5401    1.599  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51035d005e06
+  5403    1.600  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5405    1.601  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51045d005e00
+  5407    1.602  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5409    1.603  CTRL OUT rt=40 rq=04 v=0082 i=0001 l=8     00400110d8f20000
+  5411    1.604  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5413    1.605  BULK OUT ep02 n=61952 6c003996b700129a760064926600bf95…
+  5415    1.617  BULK OUT ep02 n=512 51007a9e9100249a8700ee9a9700719e…
+  5417    1.618  CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     expect 02
+  5419    1.619  CTRL IN  rt=c0 rq=04 v=008e i=3322 l=2     
+  5421    1.623  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     d00a
+  5423    1.624  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5425    1.625  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     d10a
+  5427    1.626  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5429    1.627  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     d20a
+  5431    1.628  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5433    1.629  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     e000e148
+  5435    1.630  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5437    1.631  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     e20ae3e5
+  5439    1.631  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5441    1.632  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     e40ae5e6
+  5443    1.633  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5445    1.634  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     e615e783
+  5447    1.635  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5449    1.636  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     e815e984
+  5451    1.636  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5453    1.637  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     ea20eb21
+  5455    1.638  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5457    1.639  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     ec20ed22
+  5459    1.640  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5461    1.641  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     ee2aefbf
+  5463    1.642  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5465    1.642  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     f02af1c0
+  5467    1.643  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5469    1.644  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     f235f35d
+  5471    1.645  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5473    1.646  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     f435f55e
+  5475    1.647  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5477    1.647  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     f63ff7fb
+  5479    1.648  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5481    1.649  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     f805
+  5483    1.650  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5485    1.664  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  5487    1.665  CTRL OUT rt=40 rq=04 v=0082 i=0001 l=8     0000001000020000
+  5489    1.666  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5491    1.666  BULK OUT ep02 n=512 3d96f055f055f055f055f055f055f055…
+  5493    1.667  CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     expect 02
+  5495    1.667  CTRL OUT rt=40 rq=04 v=0082 i=0001 l=8     0040001000020000
+  5497    1.668  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5499    1.669  BULK OUT ep02 n=512 3d96f055f055f055f055f055f055f055…
+  5501    1.669  CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     expect 02
+  5503    1.670  CTRL OUT rt=40 rq=04 v=0082 i=0001 l=8     0080001000020000
+  5505    1.671  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5507    1.671  BULK OUT ep02 n=512 3d96f055f055f055f055f055f055f055…
+  5509    1.672  CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     expect 02
+  5511    1.698  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0310
+  5513    1.699  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5515    1.702  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    7d007e157f7c800081238200830084d78500861487c32c042db004021d031c00a400a502aa00ab02ae00afff0250ac00ad010d072800292c2af42b8f25002654
+  5517    1.704  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5519    1.704  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=18    2779c500c600c700c800c900ca00bd00be07
+  5521    1.706  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5523    1.707  CTRL OUT rt=40 rq=04 v=0082 i=0001 l=8     0000000100020000
+  5525    1.707  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5527    1.708  BULK OUT ep02 n=512 ff00ff01ff02ff03ff04ff05ff06ff07…
+  5529    1.709  CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     expect 02
+  5531    1.710  CTRL OUT rt=40 rq=04 v=0082 i=0001 l=8     0002000100020000
+  5533    1.710  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5535    1.711  BULK OUT ep02 n=512 ff00ff01ff02ff03ff04ff05ff06ff07…
+  5537    1.711  CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     expect 02
+  5539    1.712  CTRL OUT rt=40 rq=04 v=0082 i=0001 l=8     0004000100020000
+  5541    1.713  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5543    1.714  BULK OUT ep02 n=512 ff00ff01ff02ff03ff04ff05ff06ff07…
+  5545    1.714  CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     expect 02
+  5547    1.715  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0123
+  5549    1.716  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  5551    1.717  CTRL IN  rt=c0 rq=04 v=008e i=0122 l=2     
+  5553    1.718  CTRL IN  rt=c0 rq=04 v=008e i=0222 l=2     
+  5555    1.718  CTRL IN  rt=c0 rq=04 v=008e i=0322 l=2     
+  5557    1.719  CTRL IN  rt=c0 rq=04 v=008e i=0422 l=2     
+  5559    1.720  CTRL IN  rt=c0 rq=04 v=008e i=0522 l=2     
+  5561    1.721  CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     
+  5563    1.722  CTRL IN  rt=c0 rq=04 v=008e i=0722 l=2     
+  5565    1.722  CTRL IN  rt=c0 rq=04 v=008e i=0822 l=2     
+  5567    1.723  CTRL IN  rt=c0 rq=04 v=008e i=0922 l=2     
+  5569    1.724  CTRL IN  rt=c0 rq=04 v=008e i=0a22 l=2     
+  5571    1.725  CTRL IN  rt=c0 rq=04 v=008e i=0b22 l=2     
+  5573    1.725  CTRL IN  rt=c0 rq=04 v=008e i=0c22 l=2     
+  5575    1.726  CTRL IN  rt=c0 rq=04 v=008e i=0d22 l=2     
+  5577    1.727  CTRL IN  rt=c0 rq=04 v=008e i=0e22 l=2     
+  5579    1.728  CTRL IN  rt=c0 rq=04 v=008e i=0f22 l=2     
+  5581    1.729  CTRL IN  rt=c0 rq=04 v=008e i=1022 l=2     
+  5583    1.729  CTRL IN  rt=c0 rq=04 v=008e i=1122 l=2     
+  5585    1.730  CTRL IN  rt=c0 rq=04 v=008e i=1222 l=2     
+  5587    1.731  CTRL IN  rt=c0 rq=04 v=008e i=1322 l=2     
+  5589    1.732  CTRL IN  rt=c0 rq=04 v=008e i=1422 l=2     
+  5591    1.733  CTRL IN  rt=c0 rq=04 v=008e i=1522 l=2     
+  5593    1.734  CTRL IN  rt=c0 rq=04 v=008e i=1622 l=2     
+  5595    1.734  CTRL IN  rt=c0 rq=04 v=008e i=1722 l=2     
+  5597    1.735  CTRL IN  rt=c0 rq=04 v=008e i=1822 l=2     
+  5599    1.736  CTRL IN  rt=c0 rq=04 v=008e i=1922 l=2     
+  5601    1.737  CTRL IN  rt=c0 rq=04 v=008e i=1a22 l=2     
+  5603    1.737  CTRL IN  rt=c0 rq=04 v=008e i=1b22 l=2     
+  5605    1.738  CTRL IN  rt=c0 rq=04 v=008e i=1c22 l=2     
+  5607    1.739  CTRL IN  rt=c0 rq=04 v=008e i=1d22 l=2     
+  5609    1.740  CTRL IN  rt=c0 rq=04 v=008e i=1e22 l=2     
+  5611    1.740  CTRL IN  rt=c0 rq=04 v=008e i=1f22 l=2     
+  5613    1.741  CTRL IN  rt=c0 rq=04 v=008e i=2022 l=2     
+  5615    1.742  CTRL IN  rt=c0 rq=04 v=008e i=2122 l=2     
+  5617    1.743  CTRL IN  rt=c0 rq=04 v=008e i=2222 l=2     
+  5619    1.743  CTRL IN  rt=c0 rq=04 v=008e i=2322 l=2     
+  5621    1.744  CTRL IN  rt=c0 rq=04 v=008e i=2422 l=2     
+  5623    1.745  CTRL IN  rt=c0 rq=04 v=008e i=2522 l=2     
+  5625    1.746  CTRL IN  rt=c0 rq=04 v=008e i=2622 l=2     
+  5627    1.747  CTRL IN  rt=c0 rq=04 v=008e i=2722 l=2     
+  5629    1.748  CTRL IN  rt=c0 rq=04 v=008e i=2822 l=2     
+  5631    1.749  CTRL IN  rt=c0 rq=04 v=008e i=2922 l=2     
+  5633    1.749  CTRL IN  rt=c0 rq=04 v=008e i=2a22 l=2     
+  5635    1.750  CTRL IN  rt=c0 rq=04 v=008e i=2b22 l=2     
+  5637    1.751  CTRL IN  rt=c0 rq=04 v=008e i=2c22 l=2     
+  5639    1.752  CTRL IN  rt=c0 rq=04 v=008e i=2d22 l=2     
+  5641    1.752  CTRL IN  rt=c0 rq=04 v=008e i=2e22 l=2     
+  5643    1.753  CTRL IN  rt=c0 rq=04 v=008e i=2f22 l=2     
+  5645    1.754  CTRL IN  rt=c0 rq=04 v=008e i=3022 l=2     
+  5647    1.755  CTRL IN  rt=c0 rq=04 v=008e i=3122 l=2     
+  5649    1.755  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+  5651    1.756  CTRL IN  rt=c0 rq=04 v=008e i=3322 l=2     
+  5653    1.757  CTRL IN  rt=c0 rq=04 v=008e i=3422 l=2     
+  5655    1.758  CTRL IN  rt=c0 rq=04 v=008e i=3522 l=2     
+  5657    1.758  CTRL IN  rt=c0 rq=04 v=008e i=3622 l=2     
+  5659    1.759  CTRL IN  rt=c0 rq=04 v=008e i=3722 l=2     
+  5661    1.760  CTRL IN  rt=c0 rq=04 v=008e i=3822 l=2     
+  5663    1.761  CTRL IN  rt=c0 rq=04 v=008e i=3922 l=2     
+  5665    1.761  CTRL IN  rt=c0 rq=04 v=008e i=3a22 l=2     
+  5667    1.762  CTRL IN  rt=c0 rq=04 v=008e i=3b22 l=2     
+  5669    1.763  CTRL IN  rt=c0 rq=04 v=008e i=3c22 l=2     
+  5671    1.764  CTRL IN  rt=c0 rq=04 v=008e i=3d22 l=2     
+  5673    1.764  CTRL IN  rt=c0 rq=04 v=008e i=3e22 l=2     
+  5675    1.765  CTRL IN  rt=c0 rq=04 v=008e i=3f22 l=2     
+  5677    1.766  CTRL IN  rt=c0 rq=04 v=008e i=4022 l=2     
+  5679    1.767  CTRL IN  rt=c0 rq=04 v=008e i=4122 l=2     
+  5681    1.767  CTRL IN  rt=c0 rq=04 v=008e i=4222 l=2     
+  5683    1.768  CTRL IN  rt=c0 rq=04 v=008e i=4322 l=2     
+  5685    1.769  CTRL IN  rt=c0 rq=04 v=008e i=4422 l=2     
+  5687    1.770  CTRL IN  rt=c0 rq=04 v=008e i=4522 l=2     
+  5689    1.770  CTRL IN  rt=c0 rq=04 v=008e i=4622 l=2     
+  5691    1.771  CTRL IN  rt=c0 rq=04 v=008e i=4722 l=2     
+  5693    1.772  CTRL IN  rt=c0 rq=04 v=008e i=4822 l=2     
+  5695    1.773  CTRL IN  rt=c0 rq=04 v=008e i=4922 l=2     
+  5697    1.774  CTRL IN  rt=c0 rq=04 v=008e i=4a22 l=2     
+  5699    1.774  CTRL IN  rt=c0 rq=04 v=008e i=4b22 l=2     
+  5701    1.775  CTRL IN  rt=c0 rq=04 v=008e i=4c22 l=2     
+  5703    1.776  CTRL IN  rt=c0 rq=04 v=008e i=4d22 l=2     
+  5705    1.777  CTRL IN  rt=c0 rq=04 v=008e i=4e22 l=2     
+  5707    1.777  CTRL IN  rt=c0 rq=04 v=008e i=4f22 l=2     
+  5709    1.778  CTRL IN  rt=c0 rq=04 v=008e i=5022 l=2     
+  5711    1.779  CTRL IN  rt=c0 rq=04 v=008e i=5122 l=2     
+  5713    1.780  CTRL IN  rt=c0 rq=04 v=008e i=5222 l=2     
+  5715    1.780  CTRL IN  rt=c0 rq=04 v=008e i=5322 l=2     
+  5717    1.781  CTRL IN  rt=c0 rq=04 v=008e i=5422 l=2     
+  5719    1.782  CTRL IN  rt=c0 rq=04 v=008e i=5522 l=2     
+  5721    1.783  CTRL IN  rt=c0 rq=04 v=008e i=5622 l=2     
+  5723    1.783  CTRL IN  rt=c0 rq=04 v=008e i=5722 l=2     
+  5725    1.784  CTRL IN  rt=c0 rq=04 v=008e i=5822 l=2     
+  5727    1.785  CTRL IN  rt=c0 rq=04 v=008e i=5922 l=2     
+  5729    1.786  CTRL IN  rt=c0 rq=04 v=008e i=5a22 l=2     
+  5731    1.786  CTRL IN  rt=c0 rq=04 v=008e i=5b22 l=2     
+  5733    1.787  CTRL IN  rt=c0 rq=04 v=008e i=5c22 l=2     
+  5735    1.788  CTRL IN  rt=c0 rq=04 v=008e i=5d22 l=2     
+  5737    1.789  CTRL IN  rt=c0 rq=04 v=008e i=5e22 l=2     
+  5739    1.789  CTRL IN  rt=c0 rq=04 v=008e i=5f22 l=2     
+  5741    1.790  CTRL IN  rt=c0 rq=04 v=008e i=6022 l=2     
+  5743    1.791  CTRL IN  rt=c0 rq=04 v=008e i=6122 l=2     
+  5745    1.792  CTRL IN  rt=c0 rq=04 v=008e i=6222 l=2     
+  5747    1.792  CTRL IN  rt=c0 rq=04 v=008e i=6322 l=2     
+  5749    1.793  CTRL IN  rt=c0 rq=04 v=008e i=6422 l=2     
+  5751    1.794  CTRL IN  rt=c0 rq=04 v=008e i=6522 l=2     
+  5753    1.795  CTRL IN  rt=c0 rq=04 v=008e i=6622 l=2     
+  5755    1.795  CTRL IN  rt=c0 rq=04 v=008e i=6722 l=2     
+  5757    1.796  CTRL IN  rt=c0 rq=04 v=008e i=6822 l=2     
+  5759    1.797  CTRL IN  rt=c0 rq=04 v=008e i=6922 l=2     
+  5761    1.798  CTRL IN  rt=c0 rq=04 v=008e i=6a22 l=2     
+  5763    1.798  CTRL IN  rt=c0 rq=04 v=008e i=6b22 l=2     
+  5765    1.799  CTRL IN  rt=c0 rq=04 v=008e i=6c22 l=2     
+  5767    1.800  CTRL IN  rt=c0 rq=04 v=008e i=6d22 l=2     
+  5769    1.801  CTRL IN  rt=c0 rq=04 v=008e i=6e22 l=2     
+  5771    1.802  CTRL IN  rt=c0 rq=04 v=008e i=6f22 l=2     
+  5773    1.802  CTRL IN  rt=c0 rq=04 v=008e i=7022 l=2     
+  5775    1.803  CTRL IN  rt=c0 rq=04 v=008e i=7122 l=2     
+  5777    1.804  CTRL IN  rt=c0 rq=04 v=008e i=7222 l=2     
+  5779    1.805  CTRL IN  rt=c0 rq=04 v=008e i=7322 l=2     
+  5781    1.805  CTRL IN  rt=c0 rq=04 v=008e i=7422 l=2     
+  5783    1.806  CTRL IN  rt=c0 rq=04 v=008e i=7522 l=2     
+  5785    1.807  CTRL IN  rt=c0 rq=04 v=008e i=7622 l=2     
+  5787    1.808  CTRL IN  rt=c0 rq=04 v=008e i=7722 l=2     
+  5789    1.808  CTRL IN  rt=c0 rq=04 v=008e i=7822 l=2     
+  5791    1.809  CTRL IN  rt=c0 rq=04 v=008e i=7922 l=2     
+  5793    1.810  CTRL IN  rt=c0 rq=04 v=008e i=7a22 l=2     
+  5795    1.811  CTRL IN  rt=c0 rq=04 v=008e i=7b22 l=2     
+  5797    1.811  CTRL IN  rt=c0 rq=04 v=008e i=7c22 l=2     
+  5799    1.812  CTRL IN  rt=c0 rq=04 v=008e i=7d22 l=2     
+  5801    1.813  CTRL IN  rt=c0 rq=04 v=008e i=7e22 l=2     
+  5803    1.814  CTRL IN  rt=c0 rq=04 v=008e i=7f22 l=2     
+  5805    1.814  CTRL IN  rt=c0 rq=04 v=008e i=8022 l=2     
+  5807    1.815  CTRL IN  rt=c0 rq=04 v=008e i=8122 l=2     
+  5809    1.816  CTRL IN  rt=c0 rq=04 v=008e i=8222 l=2     
+  5811    1.817  CTRL IN  rt=c0 rq=04 v=008e i=8322 l=2     
+  5813    1.817  CTRL IN  rt=c0 rq=04 v=008e i=8422 l=2     
+  5815    1.818  CTRL IN  rt=c0 rq=04 v=008e i=8522 l=2     
+  5817    1.819  CTRL IN  rt=c0 rq=04 v=008e i=8622 l=2     
+  5819    1.820  CTRL IN  rt=c0 rq=04 v=008e i=8722 l=2     
+  5821    1.820  CTRL IN  rt=c0 rq=04 v=008e i=8822 l=2     
+  5823    1.821  CTRL IN  rt=c0 rq=04 v=008e i=8922 l=2     
+  5825    1.822  CTRL IN  rt=c0 rq=04 v=008e i=8a22 l=2     
+  5827    1.823  CTRL IN  rt=c0 rq=04 v=008e i=8b22 l=2     
+  5829    1.823  CTRL IN  rt=c0 rq=04 v=008e i=8c22 l=2     
+  5831    1.824  CTRL IN  rt=c0 rq=04 v=008e i=8d22 l=2     
+  5833    1.825  CTRL IN  rt=c0 rq=04 v=008e i=8e22 l=2     
+  5835    1.826  CTRL IN  rt=c0 rq=04 v=008e i=8f22 l=2     
+  5837    1.826  CTRL IN  rt=c0 rq=04 v=008e i=9022 l=2     
+  5839    1.827  CTRL IN  rt=c0 rq=04 v=008e i=9122 l=2     
+  5841    1.828  CTRL IN  rt=c0 rq=04 v=008e i=9222 l=2     
+  5843    1.829  CTRL IN  rt=c0 rq=04 v=008e i=9322 l=2     
+  5845    1.829  CTRL IN  rt=c0 rq=04 v=008e i=9422 l=2     
+  5847    1.830  CTRL IN  rt=c0 rq=04 v=008e i=9522 l=2     
+  5849    1.831  CTRL IN  rt=c0 rq=04 v=008e i=9622 l=2     
+  5851    1.832  CTRL IN  rt=c0 rq=04 v=008e i=9722 l=2     
+  5853    1.832  CTRL IN  rt=c0 rq=04 v=008e i=9822 l=2     
+  5855    1.833  CTRL IN  rt=c0 rq=04 v=008e i=9922 l=2     
+  5857    1.834  CTRL IN  rt=c0 rq=04 v=008e i=9a22 l=2     
+  5859    1.835  CTRL IN  rt=c0 rq=04 v=008e i=9b22 l=2     
+  5861    1.835  CTRL IN  rt=c0 rq=04 v=008e i=9c22 l=2     
+  5863    1.836  CTRL IN  rt=c0 rq=04 v=008e i=9d22 l=2     
+  5865    1.837  CTRL IN  rt=c0 rq=04 v=008e i=9e22 l=2     
+  5867    1.838  CTRL IN  rt=c0 rq=04 v=008e i=9f22 l=2     
+  5869    1.838  CTRL IN  rt=c0 rq=04 v=008e i=a022 l=2     
+  5871    1.839  CTRL IN  rt=c0 rq=04 v=008e i=a122 l=2     
+  5873    1.840  CTRL IN  rt=c0 rq=04 v=008e i=a222 l=2     
+  5875    1.841  CTRL IN  rt=c0 rq=04 v=008e i=a322 l=2     
+  5877    1.841  CTRL IN  rt=c0 rq=04 v=008e i=a422 l=2     
+  5879    1.842  CTRL IN  rt=c0 rq=04 v=008e i=a522 l=2     
+  5881    1.843  CTRL IN  rt=c0 rq=04 v=008e i=a622 l=2     
+  5883    1.844  CTRL IN  rt=c0 rq=04 v=008e i=a722 l=2     
+  5885    1.845  CTRL IN  rt=c0 rq=04 v=008e i=a822 l=2     
+  5887    1.847  CTRL IN  rt=c0 rq=04 v=008e i=a922 l=2     
+  5889    1.848  CTRL IN  rt=c0 rq=04 v=008e i=aa22 l=2     
+  5891    1.848  CTRL IN  rt=c0 rq=04 v=008e i=ab22 l=2     
+  5893    1.849  CTRL IN  rt=c0 rq=04 v=008e i=ac22 l=2     
+  5895    1.850  CTRL IN  rt=c0 rq=04 v=008e i=ad22 l=2     
+  5897    1.851  CTRL IN  rt=c0 rq=04 v=008e i=ae22 l=2     
+  5899    1.852  CTRL IN  rt=c0 rq=04 v=008e i=af22 l=2     
+  5901    1.853  CTRL IN  rt=c0 rq=04 v=008e i=b022 l=2     
+  5903    1.854  CTRL IN  rt=c0 rq=04 v=008e i=b122 l=2     
+  5905    1.855  CTRL IN  rt=c0 rq=04 v=008e i=b222 l=2     
+  5907    1.856  CTRL IN  rt=c0 rq=04 v=008e i=b322 l=2     
+  5909    1.856  CTRL IN  rt=c0 rq=04 v=008e i=b422 l=2     
+  5911    1.857  CTRL IN  rt=c0 rq=04 v=008e i=b522 l=2     
+  5913    1.858  CTRL IN  rt=c0 rq=04 v=008e i=b622 l=2     
+  5915    1.859  CTRL IN  rt=c0 rq=04 v=008e i=b722 l=2     
+  5917    1.859  CTRL IN  rt=c0 rq=04 v=008e i=b822 l=2     
+  5919    1.860  CTRL IN  rt=c0 rq=04 v=008e i=b922 l=2     
+  5921    1.861  CTRL IN  rt=c0 rq=04 v=008e i=ba22 l=2     
+  5923    1.862  CTRL IN  rt=c0 rq=04 v=008e i=bb22 l=2     
+  5925    1.862  CTRL IN  rt=c0 rq=04 v=008e i=bc22 l=2     
+  5927    1.863  CTRL IN  rt=c0 rq=04 v=008e i=bd22 l=2     
+  5929    1.864  CTRL IN  rt=c0 rq=04 v=008e i=be22 l=2     
+  5931    1.865  CTRL IN  rt=c0 rq=04 v=008e i=bf22 l=2     
+  5933    1.865  CTRL IN  rt=c0 rq=04 v=008e i=c022 l=2     
+  5935    1.866  CTRL IN  rt=c0 rq=04 v=008e i=c122 l=2     
+  5937    1.867  CTRL IN  rt=c0 rq=04 v=008e i=c222 l=2     
+  5939    1.868  CTRL IN  rt=c0 rq=04 v=008e i=c322 l=2     
+  5941    1.868  CTRL IN  rt=c0 rq=04 v=008e i=c422 l=2     
+  5943    1.869  CTRL IN  rt=c0 rq=04 v=008e i=c522 l=2     
+  5945    1.870  CTRL IN  rt=c0 rq=04 v=008e i=c622 l=2     
+  5947    1.871  CTRL IN  rt=c0 rq=04 v=008e i=c722 l=2     
+  5949    1.871  CTRL IN  rt=c0 rq=04 v=008e i=c822 l=2     
+  5951    1.872  CTRL IN  rt=c0 rq=04 v=008e i=c922 l=2     
+  5953    1.873  CTRL IN  rt=c0 rq=04 v=008e i=ca22 l=2     
+  5955    1.874  CTRL IN  rt=c0 rq=04 v=008e i=cb22 l=2     
+  5957    1.874  CTRL IN  rt=c0 rq=04 v=008e i=cc22 l=2     
+  5959    1.875  CTRL IN  rt=c0 rq=04 v=008e i=cd22 l=2     
+  5961    1.876  CTRL IN  rt=c0 rq=04 v=008e i=ce22 l=2     
+  5963    1.877  CTRL IN  rt=c0 rq=04 v=008e i=cf22 l=2     
+  5965    1.877  CTRL IN  rt=c0 rq=04 v=008e i=d022 l=2     
+  5967    1.878  CTRL IN  rt=c0 rq=04 v=008e i=d122 l=2     
+  5969    1.879  CTRL IN  rt=c0 rq=04 v=008e i=d222 l=2     
+  5971    1.880  CTRL IN  rt=c0 rq=04 v=008e i=d322 l=2     
+  5973    1.880  CTRL IN  rt=c0 rq=04 v=008e i=d422 l=2     
+  5975    1.881  CTRL IN  rt=c0 rq=04 v=008e i=d522 l=2     
+  5977    1.882  CTRL IN  rt=c0 rq=04 v=008e i=d622 l=2     
+  5979    1.883  CTRL IN  rt=c0 rq=04 v=008e i=d722 l=2     
+  5981    1.884  CTRL IN  rt=c0 rq=04 v=008e i=d822 l=2     
+  5983    1.884  CTRL IN  rt=c0 rq=04 v=008e i=d922 l=2     
+  5985    1.885  CTRL IN  rt=c0 rq=04 v=008e i=da22 l=2     
+  5987    1.886  CTRL IN  rt=c0 rq=04 v=008e i=db22 l=2     
+  5989    1.887  CTRL IN  rt=c0 rq=04 v=008e i=dc22 l=2     
+  5991    1.887  CTRL IN  rt=c0 rq=04 v=008e i=dd22 l=2     
+  5993    1.888  CTRL IN  rt=c0 rq=04 v=008e i=de22 l=2     
+  5995    1.889  CTRL IN  rt=c0 rq=04 v=008e i=df22 l=2     
+  5997    1.890  CTRL IN  rt=c0 rq=04 v=008e i=e022 l=2     
+  5999    1.890  CTRL IN  rt=c0 rq=04 v=008e i=e122 l=2     
+  6001    1.891  CTRL IN  rt=c0 rq=04 v=008e i=e222 l=2     
+  6003    1.892  CTRL IN  rt=c0 rq=04 v=008e i=e322 l=2     
+  6005    1.893  CTRL IN  rt=c0 rq=04 v=008e i=e422 l=2     
+  6007    1.893  CTRL IN  rt=c0 rq=04 v=008e i=e522 l=2     
+  6009    1.894  CTRL IN  rt=c0 rq=04 v=008e i=e622 l=2     
+  6011    1.895  CTRL IN  rt=c0 rq=04 v=008e i=e722 l=2     
+  6013    1.896  CTRL IN  rt=c0 rq=04 v=008e i=e822 l=2     
+  6015    1.896  CTRL IN  rt=c0 rq=04 v=008e i=e922 l=2     
+  6017    1.897  CTRL IN  rt=c0 rq=04 v=008e i=ea22 l=2     
+  6019    1.898  CTRL IN  rt=c0 rq=04 v=008e i=eb22 l=2     
+  6021    1.899  CTRL IN  rt=c0 rq=04 v=008e i=ec22 l=2     
+  6023    1.900  CTRL IN  rt=c0 rq=04 v=008e i=ed22 l=2     
+  6025    1.900  CTRL IN  rt=c0 rq=04 v=008e i=ee22 l=2     
+  6027    1.901  CTRL IN  rt=c0 rq=04 v=008e i=ef22 l=2     
+  6029    1.902  CTRL IN  rt=c0 rq=04 v=008e i=f022 l=2     
+  6031    1.904  CTRL IN  rt=c0 rq=04 v=008e i=f122 l=2     
+  6033    1.904  CTRL IN  rt=c0 rq=04 v=008e i=f222 l=2     
+  6035    1.905  CTRL IN  rt=c0 rq=04 v=008e i=f322 l=2     
+  6037    1.906  CTRL IN  rt=c0 rq=04 v=008e i=f422 l=2     
+  6039    1.907  CTRL IN  rt=c0 rq=04 v=008e i=f522 l=2     
+  6041    1.907  CTRL IN  rt=c0 rq=04 v=008e i=f622 l=2     
+  6043    1.908  CTRL IN  rt=c0 rq=04 v=008e i=f722 l=2     
+  6045    1.909  CTRL IN  rt=c0 rq=04 v=008e i=f822 l=2     
+  6047    1.910  CTRL IN  rt=c0 rq=04 v=008e i=f922 l=2     
+  6049    1.910  CTRL IN  rt=c0 rq=04 v=008e i=fa22 l=2     
+  6051    1.911  CTRL IN  rt=c0 rq=04 v=008e i=fb22 l=2     
+  6053    1.912  CTRL IN  rt=c0 rq=04 v=008e i=fc22 l=2     
+  6055    1.913  CTRL IN  rt=c0 rq=04 v=008e i=fd22 l=2     
+  6057    1.913  CTRL IN  rt=c0 rq=04 v=008e i=fe22 l=2     
+  6059    1.914  CTRL IN  rt=c0 rq=04 v=008e i=ff22 l=2     
+  6061    1.915  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  6063    1.916  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  6065    1.916  CTRL IN  rt=c0 rq=04 v=018e i=0222 l=2     
+  6067    1.917  CTRL IN  rt=c0 rq=04 v=018e i=0322 l=2     
+  6069    1.918  CTRL IN  rt=c0 rq=04 v=018e i=0422 l=2     
+  6071    1.919  CTRL IN  rt=c0 rq=04 v=018e i=0522 l=2     
+  6073    1.919  CTRL IN  rt=c0 rq=04 v=018e i=0622 l=2     
+  6075    1.920  CTRL IN  rt=c0 rq=04 v=018e i=0722 l=2     
+  6077    1.921  CTRL IN  rt=c0 rq=04 v=018e i=0822 l=2     
+  6079    1.922  CTRL IN  rt=c0 rq=04 v=018e i=0922 l=2     
+  6081    1.923  CTRL IN  rt=c0 rq=04 v=018e i=0a22 l=2     
+  6083    1.923  CTRL IN  rt=c0 rq=04 v=018e i=0b22 l=2     
+  6085    1.924  CTRL IN  rt=c0 rq=04 v=018e i=0c22 l=2     
+  6087    1.925  CTRL IN  rt=c0 rq=04 v=018e i=0d22 l=2     
+  6089    1.926  CTRL IN  rt=c0 rq=04 v=018e i=0e22 l=2     
+  6091    1.927  CTRL IN  rt=c0 rq=04 v=018e i=0f22 l=2     
+  6093    1.927  CTRL IN  rt=c0 rq=04 v=018e i=1022 l=2     
+  6095    1.928  CTRL IN  rt=c0 rq=04 v=018e i=1122 l=2     
+  6097    1.929  CTRL IN  rt=c0 rq=04 v=018e i=1222 l=2     
+  6099    1.930  CTRL IN  rt=c0 rq=04 v=018e i=1322 l=2     
+  6101    1.931  CTRL IN  rt=c0 rq=04 v=018e i=1422 l=2     
+  6103    1.932  CTRL IN  rt=c0 rq=04 v=018e i=1522 l=2     
+  6105    1.932  CTRL IN  rt=c0 rq=04 v=018e i=1622 l=2     
+  6107    1.933  CTRL IN  rt=c0 rq=04 v=018e i=1722 l=2     
+  6109    1.934  CTRL IN  rt=c0 rq=04 v=018e i=1822 l=2     
+  6111    1.935  CTRL IN  rt=c0 rq=04 v=018e i=1922 l=2     
+  6113    1.936  CTRL IN  rt=c0 rq=04 v=018e i=1a22 l=2     
+  6115    1.936  CTRL IN  rt=c0 rq=04 v=018e i=1b22 l=2     
+  6117    1.937  CTRL IN  rt=c0 rq=04 v=018e i=1c22 l=2     
+  6119    1.938  CTRL IN  rt=c0 rq=04 v=018e i=1d22 l=2     
+  6121    1.939  CTRL IN  rt=c0 rq=04 v=018e i=1e22 l=2     
+  6123    1.939  CTRL IN  rt=c0 rq=04 v=018e i=1f22 l=2     
+  6125    1.940  CTRL IN  rt=c0 rq=04 v=018e i=2022 l=2     
+  6127    1.944  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0f01
+  6129    1.945  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6131    1.948  CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     
+  6133    1.949  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  6135    1.950  CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     
+  6137    1.951  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  6139    1.952  CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     
+  6141    1.953  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  6143    1.953  CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     
+  6145    1.954  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  6147    1.955  CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     
+  6149    1.956  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  6151    1.956  CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     
+  6153    1.957  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  6155    1.958  CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     
+  6157    1.959  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  6159    1.959  CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     
+  6161    1.960  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  6163    1.961  CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     
+  6165    1.962  CTRL IN  rt=c0 rq=04 v=018e i=0222 l=2     
+  6167    1.962  CTRL IN  rt=c0 rq=04 v=018e i=0322 l=2     
+  6169    1.963  CTRL IN  rt=c0 rq=04 v=018e i=0422 l=2     
+  6171    1.964  CTRL IN  rt=c0 rq=04 v=018e i=0522 l=2     
+  6173    1.965  CTRL OUT rt=40 rq=04 v=0082 i=0008 l=8     0000001008f00700
+  6175    1.966  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6177    1.967  BULK IN  ep81 n=520192
+  6179    2.112  BULK IN  ep81 n=8
+  6181    2.113  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6185    2.115  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6187    2.116  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6189    2.117  BULK IN  ep81 n=520192
+  6191    2.260  BULK IN  ep81 n=8
+  6193    2.261  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6197    2.263  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6199    2.264  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6201    2.265  BULK IN  ep81 n=520192
+  6203    2.407  BULK IN  ep81 n=8
+  6205    2.409  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6209    2.411  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6211    2.411  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6213    2.412  BULK IN  ep81 n=520192
+  6215    2.560  BULK IN  ep81 n=8
+  6217    2.561  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6221    2.563  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6223    2.564  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6225    2.565  BULK IN  ep81 n=520192
+  6227    2.709  BULK IN  ep81 n=8
+  6229    2.710  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6233    2.712  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6235    2.713  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6237    2.714  BULK IN  ep81 n=520192
+  6239    2.856  BULK IN  ep81 n=8
+  6241    2.857  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6245    2.859  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6247    2.860  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6249    2.861  BULK IN  ep81 n=520192
+  6251    3.009  BULK IN  ep81 n=8
+  6253    3.010  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6257    3.012  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6259    3.012  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6261    3.013  BULK IN  ep81 n=520192
+  6263    3.159  BULK IN  ep81 n=8
+  6265    3.160  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6269    3.162  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6271    3.162  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6273    3.163  BULK IN  ep81 n=520192
+  6275    3.305  BULK IN  ep81 n=8
+  6277    3.306  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6281    3.308  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6283    3.309  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6285    3.310  BULK IN  ep81 n=520192
+  6287    3.458  BULK IN  ep81 n=8
+  6289    3.458  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6293    3.460  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6295    3.461  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6297    3.462  BULK IN  ep81 n=520192
+  6299    3.607  BULK IN  ep81 n=8
+  6301    3.608  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6305    3.609  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6307    3.610  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6309    3.611  BULK IN  ep81 n=520192
+  6311    3.754  BULK IN  ep81 n=8
+  6313    3.755  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6317    3.757  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6319    3.758  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6321    3.759  BULK IN  ep81 n=520192
+  6323    3.906  BULK IN  ep81 n=8
+  6325    3.906  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6329    3.908  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6331    3.909  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6333    3.910  BULK IN  ep81 n=520192
+  6335    4.056  BULK IN  ep81 n=8
+  6337    4.056  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6341    4.058  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6343    4.059  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6345    4.060  BULK IN  ep81 n=520192
+  6347    4.202  BULK IN  ep81 n=8
+  6349    4.203  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6353    4.205  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6355    4.206  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6357    4.207  BULK IN  ep81 n=520192
+  6359    4.355  BULK IN  ep81 n=8
+  6361    4.355  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6365    4.357  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6367    4.358  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6369    4.359  BULK IN  ep81 n=520192
+  6371    4.504  BULK IN  ep81 n=8
+  6373    4.505  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6377    4.507  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6379    4.507  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6381    4.508  BULK IN  ep81 n=520192
+  6383    4.651  BULK IN  ep81 n=8
+  6385    4.652  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6389    4.654  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6391    4.655  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6393    4.656  BULK IN  ep81 n=520192
+  6395    4.804  BULK IN  ep81 n=8
+  6397    4.804  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6401    4.806  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6403    4.807  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6405    4.808  BULK IN  ep81 n=520192
+  6407    4.954  BULK IN  ep81 n=8
+  6409    4.954  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6413    4.956  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6415    4.957  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6417    4.958  BULK IN  ep81 n=520192
+  6419    5.100  BULK IN  ep81 n=8
+  6421    5.101  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6425    5.103  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6427    5.104  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6429    5.105  BULK IN  ep81 n=520192
+  6431    5.252  BULK IN  ep81 n=8
+  6433    5.253  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6437    5.255  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6439    5.256  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6441    5.257  BULK IN  ep81 n=520192
+  6443    5.402  BULK IN  ep81 n=8
+  6445    5.403  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6449    5.405  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6451    5.406  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6453    5.407  BULK IN  ep81 n=520192
+  6455    5.549  BULK IN  ep81 n=8
+  6457    5.550  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6461    5.552  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6463    5.553  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6465    5.554  BULK IN  ep81 n=520192
+  6467    5.702  BULK IN  ep81 n=8
+  6469    5.703  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6473    5.705  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6475    5.706  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6477    5.707  BULK IN  ep81 n=520192
+  6479    5.851  BULK IN  ep81 n=8
+  6481    5.852  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6485    5.853  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6487    5.854  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6489    5.855  BULK IN  ep81 n=520192
+  6491    5.997  BULK IN  ep81 n=8
+  6493    5.999  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6497    6.001  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6499    6.002  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6501    6.003  BULK IN  ep81 n=520192
+  6503    6.150  BULK IN  ep81 n=8
+  6505    6.150  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6509    6.152  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6511    6.153  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6513    6.154  BULK IN  ep81 n=520192
+  6515    6.300  BULK IN  ep81 n=8
+  6517    6.300  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6521    6.302  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6523    6.303  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6525    6.303  BULK IN  ep81 n=520192
+  6527    6.446  BULK IN  ep81 n=8
+  6529    6.448  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6533    6.450  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6535    6.451  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6537    6.452  BULK IN  ep81 n=520192
+  6539    6.599  BULK IN  ep81 n=8
+  6541    6.599  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6545    6.601  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6547    6.602  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6549    6.603  BULK IN  ep81 n=520192
+  6551    6.749  BULK IN  ep81 n=8
+  6553    6.750  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6557    6.752  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6559    6.753  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6561    6.754  BULK IN  ep81 n=520192
+  6563    6.895  BULK IN  ep81 n=8
+  6565    6.896  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6569    6.899  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6571    6.899  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6573    6.900  BULK IN  ep81 n=520192
+  6575    7.047  BULK IN  ep81 n=8
+  6577    7.048  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6581    7.049  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6583    7.050  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6585    7.051  BULK IN  ep81 n=520192
+  6587    7.197  BULK IN  ep81 n=8
+  6589    7.198  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6593    7.199  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6595    7.200  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6597    7.201  BULK IN  ep81 n=520192
+  6599    7.343  BULK IN  ep81 n=8
+  6601    7.345  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6605    7.347  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6607    7.348  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6609    7.349  BULK IN  ep81 n=520192
+  6611    7.496  BULK IN  ep81 n=8
+  6613    7.496  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6617    7.498  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6619    7.499  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6621    7.500  BULK IN  ep81 n=520192
+  6623    7.647  BULK IN  ep81 n=8
+  6625    7.648  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6629    7.649  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6631    7.650  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6633    7.651  BULK IN  ep81 n=520192
+  6635    7.792  BULK IN  ep81 n=8
+  6637    7.794  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6641    7.795  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6643    7.796  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6645    7.797  BULK IN  ep81 n=520192
+  6647    7.946  BULK IN  ep81 n=8
+  6649    7.947  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6653    7.949  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6655    7.950  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6657    7.951  BULK IN  ep81 n=520192
+  6659    8.095  BULK IN  ep81 n=8
+  6661    8.095  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6665    8.097  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6667    8.097  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6669    8.098  BULK IN  ep81 n=520192
+  6671    8.241  BULK IN  ep81 n=8
+  6673    8.242  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6677    8.244  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6679    8.245  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6681    8.246  BULK IN  ep81 n=520192
+  6683    8.394  BULK IN  ep81 n=8
+  6685    8.394  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6689    8.395  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6691    8.396  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6693    8.397  BULK IN  ep81 n=520192
+  6695    8.543  BULK IN  ep81 n=8
+  6697    8.544  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6701    8.545  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6703    8.546  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6705    8.547  BULK IN  ep81 n=520192
+  6707    8.690  BULK IN  ep81 n=8
+  6709    8.691  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6713    8.693  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6715    8.694  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6717    8.695  BULK IN  ep81 n=520192
+  6719    8.843  BULK IN  ep81 n=8
+  6721    8.843  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6725    8.846  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6727    8.847  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6729    8.848  BULK IN  ep81 n=520192
+  6731    8.993  BULK IN  ep81 n=8
+  6733    8.993  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6737    8.995  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6739    8.995  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6741    8.996  BULK IN  ep81 n=520192
+  6743    9.138  BULK IN  ep81 n=8
+  6745    9.140  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6749    9.142  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6751    9.142  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6753    9.143  BULK IN  ep81 n=520192
+  6755    9.291  BULK IN  ep81 n=8
+  6757    9.292  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6761    9.293  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6763    9.294  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6765    9.295  BULK IN  ep81 n=520192
+  6767    9.441  BULK IN  ep81 n=8
+  6769    9.441  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6773    9.443  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6775    9.444  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6777    9.445  BULK IN  ep81 n=520192
+  6779    9.587  BULK IN  ep81 n=8
+  6781    9.589  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6785    9.590  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6787    9.591  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6789    9.592  BULK IN  ep81 n=520192
+  6791    9.740  BULK IN  ep81 n=8
+  6793    9.741  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6797    9.742  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6799    9.743  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6801    9.744  BULK IN  ep81 n=520192
+  6803    9.890  BULK IN  ep81 n=8
+  6805    9.890  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6809    9.892  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6811    9.893  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6813    9.894  BULK IN  ep81 n=520192
+  6815   10.036  BULK IN  ep81 n=8
+  6817   10.038  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6821   10.039  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6823   10.040  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6825   10.041  BULK IN  ep81 n=520192
+  6827   10.189  BULK IN  ep81 n=8
+  6829   10.189  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6833   10.192  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6835   10.193  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6837   10.194  BULK IN  ep81 n=520192
+  6839   10.339  BULK IN  ep81 n=8
+  6841   10.339  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6845   10.340  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6847   10.341  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6849   10.342  BULK IN  ep81 n=520192
+  6851   10.485  BULK IN  ep81 n=8
+  6853   10.486  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6857   10.488  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6859   10.489  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6861   10.490  BULK IN  ep81 n=520192
+  6863   10.638  BULK IN  ep81 n=8
+  6865   10.638  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6869   10.640  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6871   10.641  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6873   10.642  BULK IN  ep81 n=520192
+  6875   10.787  BULK IN  ep81 n=8
+  6877   10.788  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6881   10.790  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6883   10.791  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6885   10.791  BULK IN  ep81 n=520192
+  6887   10.934  BULK IN  ep81 n=8
+  6889   10.935  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6893   10.937  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6895   10.938  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6897   10.939  BULK IN  ep81 n=520192
+  6899   11.087  BULK IN  ep81 n=8
+  6901   11.087  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6905   11.089  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6907   11.090  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6909   11.091  BULK IN  ep81 n=520192
+  6911   11.237  BULK IN  ep81 n=8
+  6913   11.237  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6917   11.239  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6919   11.240  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6921   11.242  BULK IN  ep81 n=520192
+  6923   11.383  BULK IN  ep81 n=8
+  6925   11.384  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6929   11.386  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6931   11.387  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6933   11.388  BULK IN  ep81 n=520192
+  6935   11.535  BULK IN  ep81 n=8
+  6937   11.535  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6941   11.537  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6943   11.538  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6945   11.539  BULK IN  ep81 n=520192
+  6947   11.685  BULK IN  ep81 n=8
+  6949   11.685  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6953   11.687  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6955   11.687  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6957   11.688  BULK IN  ep81 n=520192
+  6959   11.831  BULK IN  ep81 n=8
+  6961   11.833  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6965   11.834  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6967   11.835  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6969   11.836  BULK IN  ep81 n=520192
+  6971   11.984  BULK IN  ep81 n=8
+  6973   11.984  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6977   11.986  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6979   11.987  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6981   11.988  BULK IN  ep81 n=520192
+  6983   12.134  BULK IN  ep81 n=8
+  6985   12.135  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  6989   12.137  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  6991   12.138  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  6993   12.139  BULK IN  ep81 n=520192
+  6995   12.281  BULK IN  ep81 n=8
+  6997   12.282  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7001   12.284  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7003   12.285  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7005   12.286  BULK IN  ep81 n=520192
+  7007   12.433  BULK IN  ep81 n=8
+  7009   12.434  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7013   12.435  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7015   12.436  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7017   12.437  BULK IN  ep81 n=520192
+  7019   12.583  BULK IN  ep81 n=8
+  7021   12.583  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7025   12.584  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7027   12.585  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7029   12.586  BULK IN  ep81 n=520192
+  7031   12.729  BULK IN  ep81 n=8
+  7033   12.730  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7037   12.732  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7039   12.733  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7041   12.734  BULK IN  ep81 n=520192
+  7043   12.882  BULK IN  ep81 n=8
+  7045   12.882  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7049   12.884  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7051   12.885  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7053   12.886  BULK IN  ep81 n=520192
+  7055   13.031  BULK IN  ep81 n=8
+  7057   13.032  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7061   13.034  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7063   13.034  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7065   13.035  BULK IN  ep81 n=520192
+  7067   13.178  BULK IN  ep81 n=8
+  7069   13.179  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7073   13.181  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7075   13.182  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7077   13.183  BULK IN  ep81 n=520192
+  7079   13.330  BULK IN  ep81 n=8
+  7081   13.331  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7085   13.333  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7087   13.334  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7089   13.335  BULK IN  ep81 n=520192
+  7091   13.480  BULK IN  ep81 n=8
+  7093   13.480  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7097   13.482  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7099   13.483  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7101   13.484  BULK IN  ep81 n=520192
+  7103   13.626  BULK IN  ep81 n=8
+  7105   13.628  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7109   13.630  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7111   13.631  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7113   13.632  BULK IN  ep81 n=520192
+  7115   13.780  BULK IN  ep81 n=8
+  7117   13.780  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7121   13.782  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7123   13.782  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7125   13.783  BULK IN  ep81 n=520192
+  7127   13.929  BULK IN  ep81 n=8
+  7129   13.929  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7133   13.931  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7135   13.932  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7137   13.932  BULK IN  ep81 n=520192
+  7139   14.075  BULK IN  ep81 n=8
+  7141   14.077  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7145   14.078  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7147   14.079  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7149   14.080  BULK IN  ep81 n=520192
+  7151   14.228  BULK IN  ep81 n=8
+  7153   14.229  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7157   14.230  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7159   14.231  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7161   14.232  BULK IN  ep81 n=520192
+  7163   14.378  BULK IN  ep81 n=8
+  7165   14.378  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7169   14.380  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7171   14.381  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7173   14.382  BULK IN  ep81 n=520192
+  7175   14.524  BULK IN  ep81 n=8
+  7177   14.525  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7181   14.527  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7183   14.528  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7185   14.529  BULK IN  ep81 n=520192
+  7187   14.677  BULK IN  ep81 n=8
+  7189   14.677  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7193   14.679  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7195   14.680  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7197   14.681  BULK IN  ep81 n=520192
+  7199   14.826  BULK IN  ep81 n=8
+  7201   14.827  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7205   14.829  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7207   14.829  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7209   14.830  BULK IN  ep81 n=520192
+  7211   14.972  BULK IN  ep81 n=8
+  7213   14.974  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7217   14.976  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7219   14.977  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7221   14.978  BULK IN  ep81 n=520192
+  7223   15.126  BULK IN  ep81 n=8
+  7225   15.126  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7229   15.128  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7231   15.129  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7233   15.130  BULK IN  ep81 n=520192
+  7235   15.275  BULK IN  ep81 n=8
+  7237   15.276  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7241   15.277  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7243   15.278  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7245   15.279  BULK IN  ep81 n=520192
+  7247   15.421  BULK IN  ep81 n=8
+  7249   15.423  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7253   15.425  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7255   15.426  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7257   15.426  BULK IN  ep81 n=520192
+  7259   15.575  BULK IN  ep81 n=8
+  7261   15.575  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7265   15.577  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7267   15.577  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7269   15.578  BULK IN  ep81 n=520192
+  7271   15.724  BULK IN  ep81 n=8
+  7273   15.724  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7277   15.726  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7279   15.727  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7281   15.728  BULK IN  ep81 n=520192
+  7283   15.870  BULK IN  ep81 n=8
+  7285   15.872  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7289   15.874  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7291   15.874  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7293   15.875  BULK IN  ep81 n=520192
+  7295   16.023  BULK IN  ep81 n=8
+  7297   16.024  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7301   16.025  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7303   16.026  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7305   16.027  BULK IN  ep81 n=520192
+  7307   16.173  BULK IN  ep81 n=8
+  7309   16.173  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7313   16.174  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7315   16.175  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7317   16.176  BULK IN  ep81 n=520192
+  7319   16.319  BULK IN  ep81 n=8
+  7321   16.321  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7325   16.322  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7327   16.323  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7329   16.324  BULK IN  ep81 n=520192
+  7331   16.472  BULK IN  ep81 n=8
+  7333   16.472  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7337   16.474  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7339   16.475  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7341   16.476  BULK IN  ep81 n=520192
+  7343   16.621  BULK IN  ep81 n=8
+  7345   16.622  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7349   16.623  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7351   16.624  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7353   16.625  BULK IN  ep81 n=520192
+  7355   16.768  BULK IN  ep81 n=8
+  7357   16.769  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7361   16.771  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7363   16.772  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7365   16.773  BULK IN  ep81 n=520192
+  7367   16.921  BULK IN  ep81 n=8
+  7369   16.921  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7373   16.923  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7375   16.923  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7377   16.924  BULK IN  ep81 n=520192
+  7379   17.070  BULK IN  ep81 n=8
+  7381   17.070  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7385   17.072  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7387   17.073  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7389   17.074  BULK IN  ep81 n=520192
+  7391   17.216  BULK IN  ep81 n=8
+  7393   17.218  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7397   17.220  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7399   17.222  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7401   17.223  BULK IN  ep81 n=520192
+  7403   17.370  BULK IN  ep81 n=8
+  7405   17.370  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7409   17.372  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7411   17.373  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7413   17.373  BULK IN  ep81 n=520192
+  7415   17.519  BULK IN  ep81 n=8
+  7417   17.520  POLL reg 0x100 until 0x33 (vendor: 2 reads, 0.00 s)
+  7421   17.521  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7423   17.522  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7425   17.523  BULK IN  ep81 n=520192
+  7427   17.666  BULK IN  ep81 n=8
+  7429   17.667  POLL reg 0x100 until 0xf3 (vendor: 2 reads, 0.00 s)
+  7433   17.669  CTRL IN  rt=c0 rq=04 v=018e i=0b22 l=2     
+  7435   17.669  CTRL IN  rt=c0 rq=04 v=018e i=0c22 l=2     
+  7437   17.670  CTRL IN  rt=c0 rq=04 v=018e i=0d22 l=2     
+  7439   17.671  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7441   17.672  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7443   17.673  BULK IN  ep81 n=520192
+  7445   17.818  BULK IN  ep81 n=8
+  7447   17.819  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7449   17.820  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7451   17.821  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7453   17.822  BULK IN  ep81 n=520192
+  7455   17.968  BULK IN  ep81 n=8
+  7457   17.968  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7459   17.969  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7461   17.970  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7463   17.971  BULK IN  ep81 n=520192
+  7465   18.114  BULK IN  ep81 n=8
+  7467   18.116  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7469   18.117  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7471   18.117  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7473   18.118  BULK IN  ep81 n=520192
+  7475   18.267  BULK IN  ep81 n=8
+  7477   18.268  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7479   18.269  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7481   18.270  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7483   18.270  BULK IN  ep81 n=520192
+  7485   18.417  BULK IN  ep81 n=8
+  7487   18.417  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7489   18.418  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7491   18.419  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7493   18.420  BULK IN  ep81 n=520192
+  7495   18.563  BULK IN  ep81 n=8
+  7497   18.565  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7499   18.566  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7501   18.566  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7503   18.568  BULK IN  ep81 n=520192
+  7505   18.716  BULK IN  ep81 n=8
+  7507   18.716  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7509   18.718  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7511   18.718  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7513   18.719  BULK IN  ep81 n=520192
+  7515   18.865  BULK IN  ep81 n=8
+  7517   18.866  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7519   18.867  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7521   18.867  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7523   18.869  BULK IN  ep81 n=520192
+  7525   19.012  BULK IN  ep81 n=8
+  7527   19.013  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7529   19.014  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7531   19.015  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7533   19.016  BULK IN  ep81 n=520192
+  7535   19.165  BULK IN  ep81 n=8
+  7537   19.165  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7539   19.166  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7541   19.167  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7543   19.168  BULK IN  ep81 n=520192
+  7545   19.315  BULK IN  ep81 n=8
+  7547   19.316  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7549   19.317  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7551   19.318  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7553   19.319  BULK IN  ep81 n=520192
+  7555   19.460  BULK IN  ep81 n=8
+  7557   19.462  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7559   19.463  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7561   19.464  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7563   19.465  BULK IN  ep81 n=520192
+  7565   19.613  BULK IN  ep81 n=8
+  7567   19.614  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7569   19.614  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7571   19.615  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7573   19.616  BULK IN  ep81 n=520192
+  7575   19.763  BULK IN  ep81 n=8
+  7577   19.763  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7579   19.764  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7581   19.765  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7583   19.766  BULK IN  ep81 n=520192
+  7585   19.909  BULK IN  ep81 n=8
+  7587   19.911  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7589   19.912  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7591   19.913  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7593   19.914  BULK IN  ep81 n=520192
+  7595   20.062  BULK IN  ep81 n=8
+  7597   20.062  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7599   20.063  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7601   20.064  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7603   20.065  BULK IN  ep81 n=520192
+  7605   20.212  BULK IN  ep81 n=8
+  7607   20.212  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7609   20.213  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7611   20.214  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7613   20.215  BULK IN  ep81 n=520192
+  7615   20.358  BULK IN  ep81 n=8
+  7617   20.360  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7619   20.361  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7621   20.361  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7623   20.362  BULK IN  ep81 n=520192
+  7625   20.511  BULK IN  ep81 n=8
+  7627   20.511  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7629   20.512  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7631   20.513  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7633   20.514  BULK IN  ep81 n=520192
+  7635   20.661  BULK IN  ep81 n=8
+  7637   20.661  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7639   20.662  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7641   20.663  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7643   20.664  BULK IN  ep81 n=520192
+  7645   20.807  BULK IN  ep81 n=8
+  7647   20.808  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7649   20.809  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7651   20.810  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7653   20.811  BULK IN  ep81 n=520192
+  7655   20.960  BULK IN  ep81 n=8
+  7657   20.961  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7659   20.961  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7661   20.962  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7663   20.963  BULK IN  ep81 n=520192
+  7665   21.109  BULK IN  ep81 n=8
+  7667   21.110  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7669   21.111  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7671   21.111  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7673   21.112  BULK IN  ep81 n=520192
+  7675   21.256  BULK IN  ep81 n=8
+  7677   21.257  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7679   21.258  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7681   21.259  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7683   21.260  BULK IN  ep81 n=520192
+  7685   21.408  BULK IN  ep81 n=8
+  7687   21.409  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7689   21.411  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7691   21.411  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7693   21.412  BULK IN  ep81 n=520192
+  7695   21.558  BULK IN  ep81 n=8
+  7697   21.559  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7699   21.560  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7701   21.560  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7703   21.561  BULK IN  ep81 n=520192
+  7705   21.704  BULK IN  ep81 n=8
+  7707   21.706  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7709   21.707  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7711   21.708  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7713   21.708  BULK IN  ep81 n=520192
+  7715   21.857  BULK IN  ep81 n=8
+  7717   21.858  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7719   21.859  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     0000001008f00700
+  7721   21.859  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7723   21.860  BULK IN  ep81 n=520192
+  7725   22.007  BULK IN  ep81 n=8
+  7727   22.007  CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     
+  7729   22.008  CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     000000107c800300
+  7731   22.009  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7733   22.009  BULK IN  ep81 n=229376
+  7735   22.069  BULK IN  ep81 n=124
+  7737   22.071  POLL reg 0x100 until 0xf3 (vendor: 15 reads, 0.01 s)
+  7767   22.083  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0240
+  7769   22.083  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7771   22.084  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     250026002700
+  7773   22.085  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7775   22.086  POLL reg 0x100 until 0xf1 (vendor: 686 reads, 0.52 s)
+  9147   22.627  CTRL OUT rt=40 rq=0c v=008d i=0000 l=1     00
+  9149   22.628  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9151   22.629  CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     expect 02
+  9153   22.630  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0122
+  9155   22.631  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9157   22.634  CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     
+  9159   22.643  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0250
+  9161   22.644  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9163   22.644  CTRL IN  rt=c0 rq=04 v=008e i=3122 l=2     
+  9165   22.645  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  9167   22.647  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     350f
+  9169   22.647  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9171   22.648  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     3a00
+  9173   22.649  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9175   22.650  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     350f
+  9177   22.651  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9179   22.651  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     350f
+  9181   22.652  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9183   22.653  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    2500260027000122027803200402054806180700080009000a480b6c0c000d00110012041308140115801601170c181419021a001b001c001d001e101f00200c
+  9185   22.654  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9187   22.655  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    2100221a2300241a2b202c122dc0306f3100320233083480360c370038c039003bff3cff3d003e003f014f0352075309540b5501560357055a125b005c005e1f
+  9189   22.656  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9191   22.657  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    5f05600061006320677f687f690170067109720873097400750076007700780079007a007b007c007d007e2e7fe0800081228200830184188500860087009300
+  9193   22.658  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9195   22.659  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=38    940095009d08a009a400a520a6ffa7ffa8ffa9ffaa00ab30b800b938ba00bd00be00bf0099c0
+  9197   22.660  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9199   22.661  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51005d005e68
+  9201   22.662  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9203   22.663  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51015d005e80
+  9205   22.664  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9207   22.664  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51025d005e00
+  9209   22.665  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9211   22.666  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51035d005e00
+  9213   22.667  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9215   22.668  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51045d005e00
+  9217   22.669  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9219   22.669  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51055d005e00
+  9221   22.670  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9223   22.671  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51065d005e00
+  9225   22.672  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9227   22.673  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51075d005e00
+  9229   22.674  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9231   22.675  POLL reg 0x101 until 0xd8 (vendor: 2 reads, 0.00 s)
+  9235   22.676  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0310
+  9237   22.677  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9239   22.678  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0300
+  9241   22.679  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9243   22.679  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     
+
+## cleanup: segment `stop_600` from /home/torbenbp/Projekter/Plustek Driver/captures/20261129_scan_600_colour_6x4.pcapng
+#  53 steps {'ctrl_out': 23, 'ctrl_in': 28, 'poll': 2}; 0 flash requests dropped
+  7767    0.000  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0240
+  7769    0.001  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7771    0.002  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     250026002700
+  7773    0.002  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  7775    0.003  POLL reg 0x100 until 0xf1 (vendor: 686 reads, 0.52 s)
+  9147    0.544  CTRL OUT rt=40 rq=0c v=008d i=0000 l=1     00
+  9149    0.545  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9151    0.546  CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     expect 02
+  9153    0.547  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0122
+  9155    0.548  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9157    0.552  CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     
+  9159    0.560  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0250
+  9161    0.561  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9163    0.562  CTRL IN  rt=c0 rq=04 v=008e i=3122 l=2     
+  9165    0.562  CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     
+  9167    0.564  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     350f
+  9169    0.565  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9171    0.566  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     3a00
+  9173    0.566  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9175    0.567  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     350f
+  9177    0.568  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9179    0.569  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     350f
+  9181    0.570  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9183    0.571  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    2500260027000122027803200402054806180700080009000a480b6c0c000d00110012041308140115801601170c181419021a001b001c001d001e101f00200c
+  9185    0.572  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9187    0.572  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    2100221a2300241a2b202c122dc0306f3100320233083480360c370038c039003bff3cff3d003e003f014f0352075309540b5501560357055a125b005c005e1f
+  9189    0.574  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9191    0.575  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    5f05600061006320677f687f690170067109720873097400750076007700780079007a007b007c007d007e2e7fe0800081228200830184188500860087009300
+  9193    0.576  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9195    0.577  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=38    940095009d08a009a400a520a6ffa7ffa8ffa9ffaa00ab30b800b938ba00bd00be00bf0099c0
+  9197    0.578  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9199    0.579  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51005d005e68
+  9201    0.579  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9203    0.580  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51015d005e80
+  9205    0.581  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9207    0.582  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51025d005e00
+  9209    0.583  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9211    0.584  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51035d005e00
+  9213    0.584  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9215    0.585  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51045d005e00
+  9217    0.586  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9219    0.587  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51055d005e00
+  9221    0.588  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9223    0.588  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51065d005e00
+  9225    0.589  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9227    0.590  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     51075d005e00
+  9229    0.591  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9231    0.592  POLL reg 0x101 until 0xd8 (vendor: 2 reads, 0.00 s)
+  9235    0.594  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0310
+  9237    0.594  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9239    0.595  CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     0300
+  9241    0.596  CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     expect 55
+  9243    0.597  CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     

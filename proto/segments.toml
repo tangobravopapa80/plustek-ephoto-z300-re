@@ -1,0 +1,73 @@
+# Command sequences the prototype replays, cut from captures of the vendor driver.
+# Frame numbers are submit frames as printed by `python3 analysis/decode.py <capture>`.
+# Only usbmon captures are used as sources: their control traffic is complete
+# (VirtualBox captures cut control OUT data at 8 bytes). See docs/PROTOCOL.md.
+#
+# Requests that access the SPI flash (PROTOCOL.md 5) are always dropped from every segment.
+
+[init]
+# Driver initialisation on attach: register table, AFE setup, register read-back.
+# PROTOCOL.md 3, 4; capture note captures/20261129_plugin_init.md
+capture = "captures/20261129_plugin_init.pcapng"
+first_frame = 6607
+last_frame = 9600
+
+[scan_300]
+# One 300 dpi colour scan, from the driver's reaction to the paper sensor (0x101 bit 0x08
+# cleared at frame 199) to the restored idle register table. PROTOCOL.md 7, 8, 8a.
+# Capture note captures/20261129_autoscan_insert_x2.md (scan 1, ePhoto post-processing off).
+capture = "captures/20261129_autoscan_insert_x2.pcapng"
+first_frame = 205
+last_frame = 5043
+dpi = 300
+
+[scan_600]
+# One 600 dpi colour scan (ePhoto post-processing off), from the driver's reaction to the paper
+# sensor (0x101 D8 -> D0 at frame 2547) to the restored idle table (0x32 read at 9243).
+# PROTOCOL.md 7.2, 7.4, 7.5. Capture note captures/20261129_scan_600_colour_6x4.md.
+# Timing: 0F=01 at 23.29 s, end of document (0x100 = F3) at 39.01 s, stop (02=40) at 43.43 s.
+capture = "captures/20261129_scan_600_colour_6x4.pcapng"
+first_frame = 2553
+last_frame = 9243
+dpi = 600
+
+[stop_300]
+# Stop and restore idle, as the vendor does after the end of the document (PROTOCOL.md 8a):
+# 02=40, 25..27=00, wait for 0x100, end request, idle register table and AFE.
+# Used as the cleanup path when a scan is aborted.
+capture = "captures/20261129_autoscan_insert_x2.pcapng"
+first_frame = 3637
+last_frame = 5043
+
+[stop_600]
+# Stop and idle restore of the 600 dpi scan (02=40 at frame 7767 to the end of the idle restore).
+# Cleanup path for an aborted 600 dpi scan. PROTOCOL.md 8a.
+capture = "captures/20261129_scan_600_colour_6x4.pcapng"
+first_frame = 7767
+last_frame = 9243
+
+# ---- validation only (offline simulation of the event-driven readout on other scans) ----
+[scan_300_b]
+# Scan 2 of the autoscan capture (0x101 D8 -> D0 at frame 5545). PROTOCOL.md 8a, 8c.
+capture = "captures/20261129_autoscan_insert_x2.pcapng"
+first_frame = 5551
+last_frame = 10405
+dpi = 300
+
+[stop_300_b]
+capture = "captures/20261129_autoscan_insert_x2.pcapng"
+first_frame = 9003
+last_frame = 10405
+
+[scan_300_c]
+# The 300 dpi usbmon scan (second version of the file, taken with iommu=pt; ePhoto
+# post-processing on). 0x101 D8 -> D0 at frame 139; idle restore ends at 5099.
+capture = "captures/20261129_scan_300_colour_6x4.pcapng"
+first_frame = 145
+last_frame = 5099
+dpi = 300
+
+[stop_300_c]
+capture = "captures/20261129_scan_300_colour_6x4.pcapng"
+first_frame = 3565
+last_frame = 5099

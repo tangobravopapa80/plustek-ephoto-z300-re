@@ -1,0 +1,31 @@
+    1934.1 z300.usb opened scanner on bus 1 address 11
+    1934.3 z300 segment init: 368 steps
+    1935.0 z300.usb CTRL IN  rt=c0 rq=0c v=008a i=26fe l=1     n=1      00
+    1935.1 z300.usb CTRL OUT rt=40 rq=0c v=008b i=26fe l=1     n=1      00
+    1938.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    1947.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    1948.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f055
+    2069.2 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    n=64     0122027803200402054806180700080009000a480b6c0c000d00110012041308140115801601170c181419021a001b00
+    2071.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3722 l=2     n=2      3455
+    2071.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2072.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    n=64     241a2500260027002b202c122dc0306f31003202330c3480350f360c370038c039003a003bff3cff3d003e003f014f03
+    2073.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2074.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    n=64     5c005e1f5f05600061006320677f687f690170067109720873097400750076007700780079007a007b007c007d007e2e
+    2075.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2076.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=42    n=42     87009300940095009d08a009a400a520a6ffa7ffa8ffa9ffaa00ab30b800b938ba00bd00be00bf0099c0
+    2077.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2077.9 z300.usb CTRL OUT rt=40 rq=0c v=008c i=0010 l=1     n=1      0d
+    2079.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2079.6 z300.usb CTRL OUT rt=40 rq=0c v=008c i=0013 l=1     n=1      0d
+    2081.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2081.1 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0b64
+    2082.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2082.8 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      130f
+    2084.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2084.4 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0b6c
+    2085.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2086.0 z300.usb CTRL OUT rt=40 rq=0c v=008b i=0007 l=1     n=1      01
+    2087.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2089.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      aa
+    2089.1 z300.usb released scanner
+    2089.1 z300 aborted: frame 6693: expected 55, got aa

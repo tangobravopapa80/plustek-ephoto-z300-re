@@ -1,0 +1,17 @@
+# Vendor drivers: never committed (CLAUDE.md, "Vendor files and legal")
+vendor/
+
+# USB captures and scan outputs: large, and they contain the scanned photos.
+# The .md note next to each capture and the run logs are committed instead.
+captures/*.pcapng
+captures/*.jpg
+captures/*.png
+runs/*.png
+runs/*.raw
+runs/*.ppm
+runs/*.partial
+
+# Python / local tool state
+__pycache__/
+*.pyc
+.claude/settings.local.json

@@ -1,0 +1,5 @@
+opened scanner on bus 1 address 11
+segment init: 368 steps
+released scanner
+aborted: frame 6693: expected 55, got aa
+exit code 2

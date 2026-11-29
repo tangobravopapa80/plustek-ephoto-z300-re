@@ -1,0 +1,1942 @@
+    1881.5 z300.usb opened scanner on bus 1 address 11
+    1881.7 z300 segment init: 365 steps
+    1882.4 z300.usb CTRL IN  rt=c0 rq=0c v=008a i=26fe l=1     n=1      00
+    1882.6 z300.usb CTRL OUT rt=40 rq=0c v=008b i=26fe l=1     n=1      00
+    1884.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    1894.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    1895.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f055
+    2015.8 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    n=64     0122027803200402054806180700080009000a480b6c0c000d00110012041308140115801601170c181419021a001b00
+    2018.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3722 l=2     n=2      3455
+    2018.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2019.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    n=64     241a2500260027002b202c122dc0306f31003202330c3480350f360c370038c039003a003bff3cff3d003e003f014f03
+    2021.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2021.5 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    n=64     5c005e1f5f05600061006320677f687f690170067109720873097400750076007700780079007a007b007c007d007e2e
+    2023.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2023.5 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=42    n=42     87009300940095009d08a009a400a520a6ffa7ffa8ffa9ffaa00ab30b800b938ba00bd00be00bf0099c0
+    2025.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2025.8 z300.usb CTRL OUT rt=40 rq=0c v=008c i=0010 l=1     n=1      0d
+    2027.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2027.6 z300.usb CTRL OUT rt=40 rq=0c v=008c i=0013 l=1     n=1      0d
+    2029.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2029.3 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0b64
+    2032.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2032.3 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      130f
+    2033.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2033.9 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0b6c
+    2036.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2036.3 z300.usb CTRL OUT rt=40 rq=0c v=008b i=0007 l=1     n=1      01
+    2038.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2044.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    2045.2 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0310
+    2046.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2046.8 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0300
+    2049.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2049.2 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51005d005e68
+    2051.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2051.5 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51015d005e80
+    2053.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2053.3 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51025d005e00
+    2056.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2056.2 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51035d005e00
+    2058.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2058.1 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51045d005e00
+    2060.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2060.5 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51055d005e00
+    2062.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2062.9 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51065d005e00
+    2064.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2064.5 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51075d005e00
+    2066.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2067.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    2068.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0122 l=2     n=2      2255
+    2069.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0222 l=2     n=2      7855
+    2069.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0322 l=2     n=2      0055
+    2070.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0422 l=2     n=2      0255
+    2071.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0522 l=2     n=2      4855
+    2072.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     n=2      1855
+    2073.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0722 l=2     n=2      0055
+    2074.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0822 l=2     n=2      0055
+    2075.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0922 l=2     n=2      0055
+    2075.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0a22 l=2     n=2      4855
+    2076.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0b22 l=2     n=2      6c55
+    2077.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0c22 l=2     n=2      0055
+    2077.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0d22 l=2     n=2      0055
+    2078.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0e22 l=2     n=2      0055
+    2079.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0f22 l=2     n=2      0055
+    2079.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1022 l=2     n=2      0055
+    2080.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1122 l=2     n=2      0055
+    2081.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1222 l=2     n=2      0455
+    2081.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1322 l=2     n=2      0f55
+    2082.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1422 l=2     n=2      0155
+    2083.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1522 l=2     n=2      8055
+    2083.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1622 l=2     n=2      0155
+    2084.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1722 l=2     n=2      0c55
+    2085.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1822 l=2     n=2      1455
+    2085.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1922 l=2     n=2      0255
+    2086.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1a22 l=2     n=2      0055
+    2087.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1b22 l=2     n=2      0055
+    2087.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1c22 l=2     n=2      0055
+    2088.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1d22 l=2     n=2      0055
+    2089.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1e22 l=2     n=2      1055
+    2089.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1f22 l=2     n=2      0055
+    2090.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2022 l=2     n=2      0c55
+    2091.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2122 l=2     n=2      0055
+    2091.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2222 l=2     n=2      1a55
+    2092.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2322 l=2     n=2      0055
+    2093.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2422 l=2     n=2      1a55
+    2093.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2522 l=2     n=2      0055
+    2094.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2622 l=2     n=2      0055
+    2094.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2722 l=2     n=2      0055
+    2095.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2822 l=2     n=2      0055
+    2096.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2922 l=2     n=2      2b55
+    2096.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2a22 l=2     n=2      b555
+    2098.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2b22 l=2     n=2      2055
+    2098.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2c22 l=2     n=2      1255
+    2099.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2d22 l=2     n=2      c055
+    2100.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2e22 l=2     n=2      0555
+    2100.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2f22 l=2     n=2      0055
+    2101.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3022 l=2     n=2      6f55
+    2102.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3122 l=2     n=2      7e55
+    2102.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fe55
+    2103.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3322 l=2     n=2      1e55
+    2104.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3422 l=2     n=2      8055
+    2104.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3522 l=2     n=2      0f55
+    2105.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3622 l=2     n=2      0c55
+    2106.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3722 l=2     n=2      3455
+    2106.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3822 l=2     n=2      c055
+    2107.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3922 l=2     n=2      0055
+    2108.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3a22 l=2     n=2      0055
+    2108.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3b22 l=2     n=2      ff55
+    2109.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3c22 l=2     n=2      ff55
+    2110.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3d22 l=2     n=2      0055
+    2110.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3e22 l=2     n=2      0055
+    2111.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3f22 l=2     n=2      0155
+    2112.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4022 l=2     n=2      0055
+    2112.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4122 l=2     n=2      0055
+    2113.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4222 l=2     n=2      0055
+    2114.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4322 l=2     n=2      0055
+    2114.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4422 l=2     n=2      0055
+    2115.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4522 l=2     n=2      0055
+    2116.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4622 l=2     n=2      0055
+    2116.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4722 l=2     n=2      0055
+    2117.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4822 l=2     n=2      0055
+    2118.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4922 l=2     n=2      0055
+    2118.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4a22 l=2     n=2      0055
+    2119.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4b22 l=2     n=2      0055
+    2120.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4c22 l=2     n=2      0055
+    2121.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4d22 l=2     n=2      0055
+    2121.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4e22 l=2     n=2      0055
+    2122.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4f22 l=2     n=2      0355
+    2123.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5022 l=2     n=2      0055
+    2123.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5122 l=2     n=2      0755
+    2124.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5222 l=2     n=2      0755
+    2125.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5322 l=2     n=2      0955
+    2126.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5422 l=2     n=2      0b55
+    2127.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5522 l=2     n=2      0155
+    2127.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5622 l=2     n=2      0355
+    2128.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5722 l=2     n=2      0555
+    2129.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5822 l=2     n=2      0055
+    2129.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5922 l=2     n=2      0055
+    2130.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5a22 l=2     n=2      1255
+    2131.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5b22 l=2     n=2      0055
+    2131.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5c22 l=2     n=2      0055
+    2132.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5d22 l=2     n=2      0055
+    2133.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5e22 l=2     n=2      0055
+    2133.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5f22 l=2     n=2      0555
+    2134.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6022 l=2     n=2      0055
+    2135.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6122 l=2     n=2      0055
+    2136.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6222 l=2     n=2      0055
+    2136.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6322 l=2     n=2      2055
+    2137.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6422 l=2     n=2      0055
+    2138.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6522 l=2     n=2      0055
+    2138.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6622 l=2     n=2      0055
+    2139.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6722 l=2     n=2      7f55
+    2140.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6822 l=2     n=2      7f55
+    2140.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6922 l=2     n=2      0155
+    2141.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6a22 l=2     n=2      0055
+    2142.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6b22 l=2     n=2      0055
+    2142.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6c22 l=2     n=2      0055
+    2143.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6d22 l=2     n=2      0055
+    2144.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6e22 l=2     n=2      0055
+    2144.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6f22 l=2     n=2      0055
+    2145.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7022 l=2     n=2      0655
+    2146.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7122 l=2     n=2      0955
+    2147.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7222 l=2     n=2      0855
+    2147.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7322 l=2     n=2      0955
+    2148.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7422 l=2     n=2      0055
+    2148.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7522 l=2     n=2      0055
+    2149.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7622 l=2     n=2      0055
+    2150.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7722 l=2     n=2      0055
+    2150.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7822 l=2     n=2      0055
+    2151.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7922 l=2     n=2      0055
+    2152.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7a22 l=2     n=2      0055
+    2152.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7b22 l=2     n=2      0055
+    2153.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7c22 l=2     n=2      0055
+    2154.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7d22 l=2     n=2      0055
+    2154.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7e22 l=2     n=2      2e55
+    2155.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7f22 l=2     n=2      e055
+    2156.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8022 l=2     n=2      0055
+    2156.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8122 l=2     n=2      2255
+    2157.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8222 l=2     n=2      0055
+    2158.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8322 l=2     n=2      0155
+    2158.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8422 l=2     n=2      1855
+    2159.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8522 l=2     n=2      0055
+    2160.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8622 l=2     n=2      0055
+    2160.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8722 l=2     n=2      0055
+    2161.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8822 l=2     n=2      0055
+    2162.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8922 l=2     n=2      0555
+    2162.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8a22 l=2     n=2      0055
+    2163.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8b22 l=2     n=2      0055
+    2163.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8c22 l=2     n=2      0055
+    2164.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8d22 l=2     n=2      0055
+    2165.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8e22 l=2     n=2      0055
+    2166.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8f22 l=2     n=2      0055
+    2166.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9022 l=2     n=2      0055
+    2167.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9122 l=2     n=2      0055
+    2167.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9222 l=2     n=2      0055
+    2168.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9322 l=2     n=2      0055
+    2169.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9422 l=2     n=2      0055
+    2169.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9522 l=2     n=2      0055
+    2170.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9622 l=2     n=2      0055
+    2170.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9722 l=2     n=2      0055
+    2171.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9822 l=2     n=2      0055
+    2172.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9922 l=2     n=2      c055
+    2172.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9a22 l=2     n=2      0055
+    2173.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9b22 l=2     n=2      3f55
+    2174.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9c22 l=2     n=2      3f55
+    2174.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9d22 l=2     n=2      0855
+    2175.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9e22 l=2     n=2      0055
+    2176.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9f22 l=2     n=2      0055
+    2176.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a022 l=2     n=2      0955
+    2177.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a122 l=2     n=2      b055
+    2177.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a222 l=2     n=2      0055
+    2178.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a322 l=2     n=2      0055
+    2179.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a422 l=2     n=2      0055
+    2179.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a522 l=2     n=2      2055
+    2180.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a622 l=2     n=2      1f55
+    2181.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a722 l=2     n=2      ff55
+    2181.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a822 l=2     n=2      1f55
+    2182.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a922 l=2     n=2      ff55
+    2182.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=aa22 l=2     n=2      0055
+    2183.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ab22 l=2     n=2      3055
+    2184.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ac22 l=2     n=2      0055
+    2185.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ad22 l=2     n=2      0155
+    2186.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ae22 l=2     n=2      0055
+    2186.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=af22 l=2     n=2      ff55
+    2187.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b022 l=2     n=2      0055
+    2188.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b122 l=2     n=2      0055
+    2188.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b222 l=2     n=2      0055
+    2189.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b322 l=2     n=2      0055
+    2190.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b422 l=2     n=2      0055
+    2190.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b522 l=2     n=2      0055
+    2191.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b622 l=2     n=2      0055
+    2191.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b722 l=2     n=2      0055
+    2192.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b822 l=2     n=2      0055
+    2193.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b922 l=2     n=2      3855
+    2193.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ba22 l=2     n=2      0055
+    2194.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=bb22 l=2     n=2      0055
+    2195.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=bc22 l=2     n=2      ff55
+    2195.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=bd22 l=2     n=2      0055
+    2196.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=be22 l=2     n=2      0055
+    2197.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=bf22 l=2     n=2      0055
+    2197.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c022 l=2     n=2      0055
+    2198.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c122 l=2     n=2      0055
+    2200.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c222 l=2     n=2      0055
+    2200.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c322 l=2     n=2      0055
+    2201.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c422 l=2     n=2      0055
+    2202.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c522 l=2     n=2      0055
+    2203.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c622 l=2     n=2      0055
+    2203.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c722 l=2     n=2      0055
+    2204.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c822 l=2     n=2      0055
+    2205.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c922 l=2     n=2      0055
+    2205.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ca22 l=2     n=2      0055
+    2206.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=cb22 l=2     n=2      0055
+    2207.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=cc22 l=2     n=2      0055
+    2207.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=cd22 l=2     n=2      0055
+    2208.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ce22 l=2     n=2      0055
+    2209.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=cf22 l=2     n=2      0055
+    2209.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d022 l=2     n=2      0a55
+    2210.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d122 l=2     n=2      0a55
+    2211.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d222 l=2     n=2      0a55
+    2211.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d322 l=2     n=2      0055
+    2212.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d422 l=2     n=2      0055
+    2213.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d522 l=2     n=2      0055
+    2213.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d622 l=2     n=2      0055
+    2214.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d722 l=2     n=2      0055
+    2215.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d822 l=2     n=2      0055
+    2215.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d922 l=2     n=2      0055
+    2216.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=da22 l=2     n=2      0055
+    2217.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=db22 l=2     n=2      8255
+    2217.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=dc22 l=2     n=2      0055
+    2218.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=dd22 l=2     n=2      0055
+    2219.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=de22 l=2     n=2      0055
+    2219.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=df22 l=2     n=2      0055
+    2220.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e022 l=2     n=2      0055
+    2220.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e122 l=2     n=2      4855
+    2221.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e222 l=2     n=2      0a55
+    2222.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e322 l=2     n=2      e555
+    2222.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e422 l=2     n=2      0a55
+    2223.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e522 l=2     n=2      e655
+    2224.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e622 l=2     n=2      1555
+    2224.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e722 l=2     n=2      8355
+    2225.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e822 l=2     n=2      1555
+    2225.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e922 l=2     n=2      8455
+    2226.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ea22 l=2     n=2      2055
+    2227.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=eb22 l=2     n=2      2155
+    2227.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ec22 l=2     n=2      2055
+    2228.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ed22 l=2     n=2      2255
+    2229.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ee22 l=2     n=2      2a55
+    2229.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ef22 l=2     n=2      bf55
+    2230.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f022 l=2     n=2      2a55
+    2230.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f122 l=2     n=2      c055
+    2231.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f222 l=2     n=2      3555
+    2232.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f322 l=2     n=2      5d55
+    2233.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f422 l=2     n=2      3555
+    2233.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f522 l=2     n=2      5e55
+    2234.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f622 l=2     n=2      3f55
+    2234.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f722 l=2     n=2      fb55
+    2235.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f822 l=2     n=2      0555
+    2236.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f922 l=2     n=2      0055
+    2236.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fa22 l=2     n=2      0055
+    2237.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fb22 l=2     n=2      0055
+    2238.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fc22 l=2     n=2      0055
+    2238.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fd22 l=2     n=2      1055
+    2239.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fe22 l=2     n=2      0055
+    2240.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ff22 l=2     n=2      0055
+    2240.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f055
+    2241.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    2242.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0222 l=2     n=2      0055
+    2242.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0322 l=2     n=2      0055
+    2243.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0422 l=2     n=2      0055
+    2244.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0522 l=2     n=2      0055
+    2244.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0622 l=2     n=2      0055
+    2245.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0722 l=2     n=2      0055
+    2245.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0822 l=2     n=2      0055
+    2246.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0922 l=2     n=2      2555
+    2247.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0a22 l=2     n=2      fe55
+    2247.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0b22 l=2     n=2      0055
+    2248.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0c22 l=2     n=2      0955
+    2249.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0d22 l=2     n=2      7355
+    2249.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0e22 l=2     n=2      0455
+    2250.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0f22 l=2     n=2      0055
+    2251.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1022 l=2     n=2      0055
+    2251.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1122 l=2     n=2      0055
+    2252.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1222 l=2     n=2      0055
+    2252.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1322 l=2     n=2      0055
+    2253.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1422 l=2     n=2      0055
+    2254.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1522 l=2     n=2      0055
+    2254.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1622 l=2     n=2      0055
+    2255.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1722 l=2     n=2      0055
+    2256.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1822 l=2     n=2      0055
+    2256.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1922 l=2     n=2      0055
+    2257.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1a22 l=2     n=2      0055
+    2257.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1b22 l=2     n=2      0055
+    2258.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1c22 l=2     n=2      0055
+    2259.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1d22 l=2     n=2      0055
+    2259.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1e22 l=2     n=2      0055
+    2260.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1f22 l=2     n=2      0055
+    2261.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=2022 l=2     n=2      0c55
+    2262.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0000 l=1     n=1      00
+    2263.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3322 l=2     n=2      1e55
+    2263.4 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      3316
+    2264.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2295.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3322 l=2     n=2      1655
+    2295.4 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      331e
+    2296.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    2297.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fe55
+    2298.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    2406.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fe55
+    2407.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    2515.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fe55
+    2516.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    2624.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fe55
+    2626.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    2735.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fe55
+    2736.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    2843.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fe55
+    2845.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    2955.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fe55
+    2955.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    3080.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fe55
+    3081.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    3204.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fe55
+    3206.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    3329.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fe55
+    3330.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    3439.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fe55
+    3440.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    3440.2 z300 insert the photo (waiting up to 120 s)
+    3441.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    3552.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    3664.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    3775.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    3887.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    3998.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    4110.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    4221.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    4332.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    4443.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    4554.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    4665.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    4776.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    4888.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    5000.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    5111.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    5222.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    5332.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    5443.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    5555.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    5666.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    5777.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    5889.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    6001.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    6113.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    6224.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    6336.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    6448.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    6560.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    6672.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    6784.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    6897.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    7008.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    7119.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    7230.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    7342.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    7453.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    7563.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    7676.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    7787.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    7897.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    8009.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    8120.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    8231.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    8342.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    8453.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    8565.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    8677.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    8788.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    8899.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    9010.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    9122.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    9234.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+    9345.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d055
+    9345.7 z300 paper detected
+    9345.9 z300 segment scan_600: 1515 steps
+    9346.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      5f05
+    9348.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9348.3 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      350f
+    9350.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9351.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      3a04
+    9353.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9410.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fe55
+    9411.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d055
+    9411.6 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      5f05
+    9413.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9414.1 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      350f
+    9415.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9416.3 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      3a04
+    9417.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9418.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d055
+    9419.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0000 l=1     n=1      00
+    9420.2 z300.usb CTRL OUT rt=40 rq=0c v=008c i=0010 l=1     n=1      0d
+    9421.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9422.1 z300.usb CTRL OUT rt=40 rq=0c v=008c i=0013 l=1     n=1      0d
+    9423.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9424.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d055
+    9424.6 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0300
+    9426.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9426.4 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0310
+    9427.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9428.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0300
+    9429.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9429.8 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0310
+    9431.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9434.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3322 l=2     n=2      1e55
+    9434.7 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      331e
+    9436.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9504.4 z300.usb CTRL OUT rt=40 rq=0c v=008c i=0010 l=1     n=1      0e
+    9506.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9506.9 z300.usb CTRL OUT rt=40 rq=0c v=008c i=0013 l=1     n=1      0e
+    9509.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9509.6 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    n=64     012202780402054806180700080009000a480b8c0c000d00110012041308140115801633170c180019021a001b001c00
+    9511.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9511.8 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    n=64     2500260027002b202c122dc0306f318032023480360c370038c039003bff3cff3d003e003f014f035208530a54005502
+    9514.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9514.9 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    n=64     6320677f687f690170067107720773087400750076007700780079007a007b007c007d007e157f7c8000812282008301
+    9517.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9517.4 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=46    n=46     a009a400a520a6ffa7ffa8ffa9ffaa00ab30b800b938ba00bd00be00bf0099c0350f3a045f050320330c88008905
+    9519.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9520.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51005d005e78
+    9522.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9522.4 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51015d005e80
+    9524.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9524.8 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51025d005e1c
+    9528.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9528.2 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51035d005e1c
+    9531.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9531.3 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51045d005e1c
+    9533.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9533.9 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51055d005e80
+    9536.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9536.7 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51065d005e80
+    9538.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9538.9 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51075d005e80
+    9541.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9543.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0122 l=2     n=2      2255
+    9544.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0222 l=2     n=2      7855
+    9545.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0322 l=2     n=2      2055
+    9546.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0422 l=2     n=2      0255
+    9547.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0522 l=2     n=2      4855
+    9549.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     n=2      1855
+    9549.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0722 l=2     n=2      0055
+    9551.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0822 l=2     n=2      0055
+    9552.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0922 l=2     n=2      0055
+    9554.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0a22 l=2     n=2      4855
+    9554.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0b22 l=2     n=2      8c55
+    9556.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0c22 l=2     n=2      0055
+    9557.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0d22 l=2     n=2      0055
+    9558.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0e22 l=2     n=2      0055
+    9559.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0f22 l=2     n=2      0055
+    9559.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1022 l=2     n=2      0055
+    9560.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1122 l=2     n=2      0055
+    9561.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1222 l=2     n=2      0455
+    9562.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1322 l=2     n=2      0855
+    9562.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1422 l=2     n=2      0155
+    9563.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1522 l=2     n=2      8055
+    9564.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1622 l=2     n=2      3355
+    9566.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1722 l=2     n=2      0c55
+    9566.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1822 l=2     n=2      0055
+    9567.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1922 l=2     n=2      0255
+    9568.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1a22 l=2     n=2      0055
+    9570.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1b22 l=2     n=2      0055
+    9570.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1c22 l=2     n=2      0055
+    9572.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1d22 l=2     n=2      0055
+    9573.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1e22 l=2     n=2      1055
+    9573.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1f22 l=2     n=2      0055
+    9575.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2022 l=2     n=2      1955
+    9575.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2122 l=2     n=2      0055
+    9577.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2222 l=2     n=2      0555
+    9577.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2322 l=2     n=2      0055
+    9579.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2422 l=2     n=2      1a55
+    9579.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2522 l=2     n=2      0055
+    9581.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2622 l=2     n=2      0055
+    9582.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2722 l=2     n=2      0055
+    9583.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2822 l=2     n=2      0055
+    9585.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2922 l=2     n=2      2b55
+    9585.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2a22 l=2     n=2      b555
+    9587.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2b22 l=2     n=2      2055
+    9588.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2c22 l=2     n=2      1255
+    9589.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2d22 l=2     n=2      c055
+    9591.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2e22 l=2     n=2      0555
+    9592.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2f22 l=2     n=2      0055
+    9593.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3022 l=2     n=2      6f55
+    9594.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3122 l=2     n=2      fe55
+    9595.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fc55
+    9596.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3322 l=2     n=2      1e55
+    9597.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3422 l=2     n=2      8055
+    9599.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3522 l=2     n=2      0f55
+    9599.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3622 l=2     n=2      0c55
+    9600.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3722 l=2     n=2      3055
+    9601.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3822 l=2     n=2      c055
+    9602.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3922 l=2     n=2      0055
+    9603.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3a22 l=2     n=2      0455
+    9604.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3b22 l=2     n=2      ff55
+    9606.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3c22 l=2     n=2      ff55
+    9606.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3d22 l=2     n=2      0055
+    9607.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3e22 l=2     n=2      0055
+    9609.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3f22 l=2     n=2      0155
+    9610.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4022 l=2     n=2      0055
+    9610.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4122 l=2     n=2      0055
+    9612.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4222 l=2     n=2      0055
+    9613.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4322 l=2     n=2      0055
+    9613.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4422 l=2     n=2      0055
+    9614.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4522 l=2     n=2      0055
+    9616.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4622 l=2     n=2      0055
+    9616.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4722 l=2     n=2      0055
+    9617.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4822 l=2     n=2      0055
+    9618.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4922 l=2     n=2      0055
+    9619.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4a22 l=2     n=2      0055
+    9620.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4b22 l=2     n=2      0055
+    9622.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4c22 l=2     n=2      0055
+    9623.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4d22 l=2     n=2      0055
+    9625.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4e22 l=2     n=2      0055
+    9626.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4f22 l=2     n=2      0355
+    9626.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5022 l=2     n=2      0055
+    9627.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5122 l=2     n=2      0755
+    9628.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5222 l=2     n=2      0855
+    9629.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5322 l=2     n=2      0a55
+    9630.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5422 l=2     n=2      0055
+    9632.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5522 l=2     n=2      0255
+    9633.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5622 l=2     n=2      0455
+    9635.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5722 l=2     n=2      0655
+    9636.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5822 l=2     n=2      0055
+    9638.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5922 l=2     n=2      0055
+    9640.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5a22 l=2     n=2      2255
+    9641.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5b22 l=2     n=2      5255
+    9642.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5c22 l=2     n=2      0055
+    9643.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5d22 l=2     n=2      0055
+    9643.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5e22 l=2     n=2      8055
+    9644.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5f22 l=2     n=2      0555
+    9645.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6022 l=2     n=2      0055
+    9646.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6122 l=2     n=2      0055
+    9647.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6222 l=2     n=2      0055
+    9647.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6322 l=2     n=2      2055
+    9648.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6422 l=2     n=2      0055
+    9649.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6522 l=2     n=2      0055
+    9650.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6622 l=2     n=2      0055
+    9650.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6722 l=2     n=2      7f55
+    9651.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6822 l=2     n=2      7f55
+    9652.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6922 l=2     n=2      0155
+    9652.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6a22 l=2     n=2      0055
+    9653.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6b22 l=2     n=2      0055
+    9654.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6c22 l=2     n=2      0055
+    9655.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6d22 l=2     n=2      0055
+    9655.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6e22 l=2     n=2      0055
+    9656.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6f22 l=2     n=2      0055
+    9658.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7022 l=2     n=2      0655
+    9659.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7122 l=2     n=2      0755
+    9659.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7222 l=2     n=2      0755
+    9660.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7322 l=2     n=2      0855
+    9661.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7422 l=2     n=2      0055
+    9662.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7522 l=2     n=2      0055
+    9662.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7622 l=2     n=2      0055
+    9663.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7722 l=2     n=2      0055
+    9664.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7822 l=2     n=2      0055
+    9664.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7922 l=2     n=2      0055
+    9665.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7a22 l=2     n=2      0055
+    9666.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7b22 l=2     n=2      0055
+    9667.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7c22 l=2     n=2      0055
+    9667.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7d22 l=2     n=2      0055
+    9668.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7e22 l=2     n=2      1555
+    9669.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7f22 l=2     n=2      7c55
+    9670.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8022 l=2     n=2      0055
+    9670.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8122 l=2     n=2      2255
+    9671.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8222 l=2     n=2      0055
+    9672.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8322 l=2     n=2      0155
+    9673.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8422 l=2     n=2      1855
+    9674.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8522 l=2     n=2      0055
+    9674.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8622 l=2     n=2      0055
+    9675.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8722 l=2     n=2      0055
+    9676.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8822 l=2     n=2      0055
+    9677.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8922 l=2     n=2      0555
+    9677.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8a22 l=2     n=2      0055
+    9678.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8b22 l=2     n=2      0055
+    9679.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8c22 l=2     n=2      0055
+    9680.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8d22 l=2     n=2      0055
+    9680.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8e22 l=2     n=2      0055
+    9681.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8f22 l=2     n=2      0055
+    9682.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9022 l=2     n=2      0055
+    9682.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9122 l=2     n=2      0055
+    9683.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9222 l=2     n=2      0055
+    9684.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9322 l=2     n=2      0055
+    9685.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9422 l=2     n=2      0055
+    9686.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9522 l=2     n=2      0055
+    9686.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9622 l=2     n=2      0055
+    9687.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9722 l=2     n=2      0055
+    9688.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9822 l=2     n=2      0055
+    9689.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9922 l=2     n=2      c055
+    9689.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9a22 l=2     n=2      0055
+    9690.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9b22 l=2     n=2      3f55
+    9691.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9c22 l=2     n=2      3f55
+    9692.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9d22 l=2     n=2      0855
+    9692.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9e22 l=2     n=2      0055
+    9693.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9f22 l=2     n=2      0055
+    9694.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a022 l=2     n=2      0955
+    9695.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a122 l=2     n=2      b055
+    9696.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a222 l=2     n=2      0055
+    9697.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a322 l=2     n=2      0055
+    9697.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a422 l=2     n=2      0055
+    9698.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a522 l=2     n=2      2055
+    9699.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a622 l=2     n=2      1f55
+    9700.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a722 l=2     n=2      ff55
+    9701.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a822 l=2     n=2      1f55
+    9702.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a922 l=2     n=2      ff55
+    9702.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=aa22 l=2     n=2      0055
+    9703.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ab22 l=2     n=2      3055
+    9704.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ac22 l=2     n=2      0055
+    9705.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ad22 l=2     n=2      0155
+    9705.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ae22 l=2     n=2      0055
+    9706.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=af22 l=2     n=2      ff55
+    9707.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b022 l=2     n=2      0055
+    9708.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b122 l=2     n=2      0055
+    9708.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b222 l=2     n=2      0055
+    9709.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b322 l=2     n=2      0055
+    9710.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b422 l=2     n=2      0055
+    9711.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b522 l=2     n=2      0055
+    9712.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b622 l=2     n=2      0055
+    9712.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b722 l=2     n=2      0055
+    9713.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b822 l=2     n=2      0055
+    9714.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b922 l=2     n=2      3855
+    9715.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ba22 l=2     n=2      0055
+    9715.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=bb22 l=2     n=2      0055
+    9716.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=bc22 l=2     n=2      ff55
+    9717.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=bd22 l=2     n=2      0055
+    9718.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=be22 l=2     n=2      0055
+    9719.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=bf22 l=2     n=2      0055
+    9719.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c022 l=2     n=2      0055
+    9720.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c122 l=2     n=2      0055
+    9721.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c222 l=2     n=2      0055
+    9722.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c322 l=2     n=2      0055
+    9722.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c422 l=2     n=2      0055
+    9723.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c522 l=2     n=2      0055
+    9724.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c622 l=2     n=2      0055
+    9725.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c722 l=2     n=2      0055
+    9725.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c822 l=2     n=2      0055
+    9726.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c922 l=2     n=2      0055
+    9727.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ca22 l=2     n=2      0055
+    9728.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=cb22 l=2     n=2      0055
+    9729.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=cc22 l=2     n=2      0055
+    9729.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=cd22 l=2     n=2      0055
+    9730.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ce22 l=2     n=2      0055
+    9731.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=cf22 l=2     n=2      0055
+    9732.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d022 l=2     n=2      0a55
+    9732.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d122 l=2     n=2      0a55
+    9733.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d222 l=2     n=2      0a55
+    9734.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d322 l=2     n=2      0055
+    9735.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d422 l=2     n=2      0055
+    9736.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d522 l=2     n=2      0055
+    9737.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d622 l=2     n=2      0055
+    9737.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d722 l=2     n=2      0055
+    9738.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d822 l=2     n=2      0055
+    9739.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d922 l=2     n=2      0055
+    9740.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=da22 l=2     n=2      0055
+    9740.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=db22 l=2     n=2      8255
+    9741.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=dc22 l=2     n=2      0055
+    9742.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=dd22 l=2     n=2      0055
+    9743.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=de22 l=2     n=2      0055
+    9743.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=df22 l=2     n=2      0055
+    9744.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e022 l=2     n=2      0055
+    9745.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e122 l=2     n=2      4855
+    9746.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e222 l=2     n=2      0a55
+    9746.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e322 l=2     n=2      e555
+    9747.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e422 l=2     n=2      0a55
+    9748.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e522 l=2     n=2      e655
+    9749.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e622 l=2     n=2      1555
+    9749.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e722 l=2     n=2      8355
+    9750.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e822 l=2     n=2      1555
+    9751.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e922 l=2     n=2      8455
+    9752.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ea22 l=2     n=2      2055
+    9752.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=eb22 l=2     n=2      2155
+    9753.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ec22 l=2     n=2      2055
+    9754.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ed22 l=2     n=2      2255
+    9755.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ee22 l=2     n=2      2a55
+    9755.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ef22 l=2     n=2      bf55
+    9756.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f022 l=2     n=2      2a55
+    9757.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f122 l=2     n=2      c055
+    9758.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f222 l=2     n=2      3555
+    9758.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f322 l=2     n=2      5d55
+    9759.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f422 l=2     n=2      3555
+    9760.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f522 l=2     n=2      5e55
+    9761.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f622 l=2     n=2      3f55
+    9761.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f722 l=2     n=2      fb55
+    9762.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f822 l=2     n=2      0555
+    9763.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f922 l=2     n=2      0055
+    9764.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fa22 l=2     n=2      0055
+    9764.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fb22 l=2     n=2      0055
+    9765.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fc22 l=2     n=2      0055
+    9766.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fd22 l=2     n=2      1055
+    9767.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fe22 l=2     n=2      0055
+    9767.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ff22 l=2     n=2      0055
+    9768.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3055
+    9769.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d055
+    9770.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0222 l=2     n=2      0055
+    9771.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0322 l=2     n=2      0055
+    9771.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0422 l=2     n=2      0055
+    9772.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0522 l=2     n=2      0055
+    9773.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0622 l=2     n=2      0055
+    9773.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0722 l=2     n=2      0055
+    9774.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0822 l=2     n=2      0055
+    9775.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0922 l=2     n=2      2555
+    9776.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0a22 l=2     n=2      fe55
+    9777.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0b22 l=2     n=2      0055
+    9777.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0c22 l=2     n=2      0955
+    9778.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0d22 l=2     n=2      7355
+    9779.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0e22 l=2     n=2      0455
+    9779.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0f22 l=2     n=2      0055
+    9780.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1022 l=2     n=2      0055
+    9781.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1122 l=2     n=2      0055
+    9782.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1222 l=2     n=2      0055
+    9783.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1322 l=2     n=2      0055
+    9783.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1422 l=2     n=2      0055
+    9784.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1522 l=2     n=2      0055
+    9785.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1622 l=2     n=2      0055
+    9786.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1722 l=2     n=2      0055
+    9786.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1822 l=2     n=2      0055
+    9787.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1922 l=2     n=2      0055
+    9788.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1a22 l=2     n=2      0055
+    9789.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1b22 l=2     n=2      0055
+    9789.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1c22 l=2     n=2      0055
+    9790.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1d22 l=2     n=2      0055
+    9791.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1e22 l=2     n=2      0055
+    9792.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1f22 l=2     n=2      0055
+    9792.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=2022 l=2     n=2      0c55
+    9795.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d055
+    9795.4 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0300
+    9797.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9797.4 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0310
+    9798.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9799.2 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0300
+    9800.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9800.9 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0310
+    9802.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9891.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d455
+    9892.3 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      d00a
+    9894.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9894.4 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      d10a
+    9896.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9897.1 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      d20a
+    9899.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9899.4 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      e000e148
+    9901.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9901.6 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      e20ae3e5
+    9904.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9904.1 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      e40ae5e6
+    9907.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9907.5 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      e615e783
+    9909.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9910.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      e815e984
+    9912.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9912.2 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      ea20eb21
+    9914.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9914.7 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      ec20ed22
+    9917.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9917.1 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      ee2aefbf
+    9919.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9919.3 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      f02af1c0
+    9920.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9921.1 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      f235f35d
+    9922.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9923.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      f435f55e
+    9924.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9924.9 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      f63ff7fb
+    9926.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+    9926.8 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      f805
+    9928.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   10997.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51055d015e09
+   10999.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   10999.5 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51065d015e08
+   11001.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11001.9 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51075d015e0c
+   11004.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11004.5 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51025d005e22
+   11006.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11006.8 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51035d005e06
+   11008.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11008.8 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51045d005e00
+   11010.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11010.5 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0001 l=8     n=8      00400110d8f20000
+   11011.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11012.7 z300.usb BULK OUT ep02 n=61952  6c003996b700129a760064926600bf959100bf986d0094927e001a96de00b1987600a6917f009d94a9007f986f008991
+   11025.6 z300.usb BULK OUT ep02 n=512    51007a9e9100249a8700ee9a9700719eb0000f9c6f00649c82007a9fad00f59a7100fa9b8a0069a09a00029c8c002c9c
+   11026.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     n=1      02
+   11027.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3322 l=2     n=2      1e55
+   11031.5 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      d00a
+   11033.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11033.5 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      d10a
+   11035.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11035.6 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      d20a
+   11037.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11037.6 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      e000e148
+   11039.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11039.2 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      e20ae3e5
+   11040.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11041.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      e40ae5e6
+   11042.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11042.6 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      e615e783
+   11044.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11044.4 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      e815e984
+   11045.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11046.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      ea20eb21
+   11047.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11047.7 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      ec20ed22
+   11049.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11049.5 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      ee2aefbf
+   11051.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11051.2 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      f02af1c0
+   11052.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11052.9 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      f235f35d
+   11054.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11054.6 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      f435f55e
+   11056.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11056.2 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=4     n=4      f63ff7fb
+   11057.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11057.9 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      f805
+   11059.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11073.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d455
+   11073.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0001 l=8     n=8      0000001000020000
+   11075.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11075.3 z300.usb BULK OUT ep02 n=512    3d96f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055
+   11076.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     n=1      02
+   11076.2 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0001 l=8     n=8      0040001000020000
+   11077.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11077.8 z300.usb BULK OUT ep02 n=512    3d96f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055
+   11078.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     n=1      02
+   11078.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0001 l=8     n=8      0080001000020000
+   11080.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11080.4 z300.usb BULK OUT ep02 n=512    3d96f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055f055
+   11081.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     n=1      02
+   11107.3 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0310
+   11109.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11111.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    n=64     7d007e157f7c800081238200830084d78500861487c32c042db004021d031c00a400a502aa00ab02ae00afff0250ac00
+   11113.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11113.5 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=18    n=18     2779c500c600c700c800c900ca00bd00be07
+   11115.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11115.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0001 l=8     n=8      0000000100020000
+   11117.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11117.4 z300.usb BULK OUT ep02 n=512    ff00ff01ff02ff03ff04ff05ff06ff07ff08ff09ff0aff0bff0cff0dff0eff0fff10ff11ff12ff13ff14ff15ff16ff17
+   11118.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     n=1      02
+   11118.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0001 l=8     n=8      0002000100020000
+   11120.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11120.2 z300.usb BULK OUT ep02 n=512    ff00ff01ff02ff03ff04ff05ff06ff07ff08ff09ff0aff0bff0cff0dff0eff0fff10ff11ff12ff13ff14ff15ff16ff17
+   11120.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     n=1      02
+   11121.1 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0001 l=8     n=8      0004000100020000
+   11122.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11122.7 z300.usb BULK OUT ep02 n=512    ff00ff01ff02ff03ff04ff05ff06ff07ff08ff09ff0aff0bff0cff0dff0eff0fff10ff11ff12ff13ff14ff15ff16ff17
+   11123.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     n=1      02
+   11123.7 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0123
+   11125.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11126.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0122 l=2     n=2      2355
+   11127.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0222 l=2     n=2      5055
+   11128.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0322 l=2     n=2      1055
+   11128.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0422 l=2     n=2      0255
+   11129.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0522 l=2     n=2      4855
+   11130.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     n=2      1855
+   11131.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0722 l=2     n=2      0055
+   11131.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0822 l=2     n=2      0055
+   11132.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0922 l=2     n=2      0055
+   11133.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0a22 l=2     n=2      4855
+   11134.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0b22 l=2     n=2      8c55
+   11135.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0c22 l=2     n=2      0055
+   11135.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0d22 l=2     n=2      0055
+   11136.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0e22 l=2     n=2      0055
+   11137.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0f22 l=2     n=2      0055
+   11138.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1022 l=2     n=2      0055
+   11139.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1122 l=2     n=2      0055
+   11139.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1222 l=2     n=2      0455
+   11140.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1322 l=2     n=2      0855
+   11141.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1422 l=2     n=2      0155
+   11142.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1522 l=2     n=2      8055
+   11143.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1622 l=2     n=2      3355
+   11144.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1722 l=2     n=2      0c55
+   11144.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1822 l=2     n=2      0055
+   11145.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1922 l=2     n=2      0255
+   11146.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1a22 l=2     n=2      0055
+   11146.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1b22 l=2     n=2      0055
+   11147.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1c22 l=2     n=2      0055
+   11148.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1d22 l=2     n=2      0355
+   11149.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1e22 l=2     n=2      1055
+   11150.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=1f22 l=2     n=2      0055
+   11150.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2022 l=2     n=2      1955
+   11151.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2122 l=2     n=2      0055
+   11152.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2222 l=2     n=2      0555
+   11152.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2322 l=2     n=2      0055
+   11153.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2422 l=2     n=2      1a55
+   11154.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2522 l=2     n=2      0055
+   11155.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2622 l=2     n=2      5455
+   11156.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2722 l=2     n=2      7955
+   11157.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2822 l=2     n=2      0055
+   11158.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2922 l=2     n=2      2c55
+   11159.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2a22 l=2     n=2      f455
+   11159.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2b22 l=2     n=2      8f55
+   11160.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2c22 l=2     n=2      0455
+   11161.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2d22 l=2     n=2      b055
+   11162.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2e22 l=2     n=2      0555
+   11162.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=2f22 l=2     n=2      0055
+   11163.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3022 l=2     n=2      6f55
+   11164.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3122 l=2     n=2      fe55
+   11165.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fc55
+   11165.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3322 l=2     n=2      1e55
+   11166.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3422 l=2     n=2      8055
+   11167.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3522 l=2     n=2      0f55
+   11168.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3622 l=2     n=2      0c55
+   11168.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3722 l=2     n=2      3055
+   11169.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3822 l=2     n=2      c055
+   11170.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3922 l=2     n=2      0055
+   11171.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3a22 l=2     n=2      0455
+   11171.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3b22 l=2     n=2      ff55
+   11172.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3c22 l=2     n=2      ff55
+   11173.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3d22 l=2     n=2      0055
+   11174.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3e22 l=2     n=2      0055
+   11174.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3f22 l=2     n=2      0155
+   11175.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4022 l=2     n=2      0055
+   11176.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4122 l=2     n=2      0055
+   11177.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4222 l=2     n=2      0055
+   11177.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4322 l=2     n=2      0055
+   11178.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4422 l=2     n=2      0055
+   11179.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4522 l=2     n=2      0055
+   11180.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4622 l=2     n=2      0055
+   11180.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4722 l=2     n=2      0055
+   11181.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4822 l=2     n=2      0055
+   11182.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4922 l=2     n=2      0055
+   11183.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4a22 l=2     n=2      0055
+   11183.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4b22 l=2     n=2      0055
+   11184.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4c22 l=2     n=2      0055
+   11185.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4d22 l=2     n=2      0055
+   11186.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4e22 l=2     n=2      0055
+   11187.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=4f22 l=2     n=2      0355
+   11187.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5022 l=2     n=2      0055
+   11188.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5122 l=2     n=2      0455
+   11189.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5222 l=2     n=2      0855
+   11190.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5322 l=2     n=2      0a55
+   11190.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5422 l=2     n=2      0055
+   11191.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5522 l=2     n=2      0255
+   11192.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5622 l=2     n=2      0455
+   11193.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5722 l=2     n=2      0655
+   11193.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5822 l=2     n=2      0055
+   11194.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5922 l=2     n=2      0055
+   11195.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5a22 l=2     n=2      2255
+   11196.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5b22 l=2     n=2      5255
+   11196.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5c22 l=2     n=2      0055
+   11197.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5d22 l=2     n=2      0055
+   11198.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5e22 l=2     n=2      0055
+   11199.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=5f22 l=2     n=2      0555
+   11199.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6022 l=2     n=2      0055
+   11200.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6122 l=2     n=2      0055
+   11201.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6222 l=2     n=2      0055
+   11202.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6322 l=2     n=2      2055
+   11202.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6422 l=2     n=2      0055
+   11203.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6522 l=2     n=2      0055
+   11204.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6622 l=2     n=2      0055
+   11205.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6722 l=2     n=2      7f55
+   11206.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6822 l=2     n=2      7f55
+   11206.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6922 l=2     n=2      0155
+   11207.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6a22 l=2     n=2      0055
+   11208.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6b22 l=2     n=2      0055
+   11209.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6c22 l=2     n=2      0055
+   11210.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6d22 l=2     n=2      0055
+   11210.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6e22 l=2     n=2      0055
+   11211.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=6f22 l=2     n=2      0055
+   11212.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7022 l=2     n=2      0655
+   11213.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7122 l=2     n=2      0755
+   11213.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7222 l=2     n=2      0755
+   11214.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7322 l=2     n=2      0855
+   11215.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7422 l=2     n=2      0055
+   11216.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7522 l=2     n=2      0055
+   11216.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7622 l=2     n=2      0055
+   11217.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7722 l=2     n=2      0055
+   11218.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7822 l=2     n=2      0055
+   11219.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7922 l=2     n=2      0055
+   11219.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7a22 l=2     n=2      0055
+   11220.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7b22 l=2     n=2      0055
+   11221.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7c22 l=2     n=2      0055
+   11222.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7d22 l=2     n=2      0055
+   11222.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7e22 l=2     n=2      1555
+   11223.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=7f22 l=2     n=2      7c55
+   11224.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8022 l=2     n=2      0055
+   11225.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8122 l=2     n=2      2355
+   11225.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8222 l=2     n=2      0055
+   11226.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8322 l=2     n=2      0055
+   11227.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8422 l=2     n=2      d755
+   11227.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8522 l=2     n=2      0055
+   11228.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8622 l=2     n=2      1455
+   11229.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8722 l=2     n=2      c355
+   11230.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8822 l=2     n=2      0055
+   11230.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8922 l=2     n=2      0555
+   11231.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8a22 l=2     n=2      0055
+   11232.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8b22 l=2     n=2      0055
+   11233.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8c22 l=2     n=2      0055
+   11234.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8d22 l=2     n=2      0055
+   11234.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8e22 l=2     n=2      0055
+   11235.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=8f22 l=2     n=2      0055
+   11236.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9022 l=2     n=2      0055
+   11237.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9122 l=2     n=2      0055
+   11237.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9222 l=2     n=2      0055
+   11238.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9322 l=2     n=2      0055
+   11239.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9422 l=2     n=2      0055
+   11240.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9522 l=2     n=2      0055
+   11240.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9622 l=2     n=2      0055
+   11241.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9722 l=2     n=2      0055
+   11242.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9822 l=2     n=2      0055
+   11243.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9922 l=2     n=2      c055
+   11243.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9a22 l=2     n=2      0055
+   11244.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9b22 l=2     n=2      3f55
+   11245.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9c22 l=2     n=2      3f55
+   11246.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9d22 l=2     n=2      0855
+   11246.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9e22 l=2     n=2      0055
+   11247.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=9f22 l=2     n=2      0055
+   11248.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a022 l=2     n=2      0955
+   11249.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a122 l=2     n=2      b055
+   11249.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a222 l=2     n=2      0055
+   11250.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a322 l=2     n=2      0055
+   11251.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a422 l=2     n=2      0055
+   11252.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a522 l=2     n=2      0255
+   11253.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a622 l=2     n=2      1f55
+   11254.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a722 l=2     n=2      ff55
+   11255.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a822 l=2     n=2      1f55
+   11256.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=a922 l=2     n=2      ff55
+   11257.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=aa22 l=2     n=2      0055
+   11258.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ab22 l=2     n=2      0255
+   11259.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ac22 l=2     n=2      0055
+   11260.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ad22 l=2     n=2      0155
+   11261.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ae22 l=2     n=2      0055
+   11262.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=af22 l=2     n=2      ff55
+   11262.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b022 l=2     n=2      0055
+   11264.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b122 l=2     n=2      0055
+   11264.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b222 l=2     n=2      0055
+   11265.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b322 l=2     n=2      0055
+   11266.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b422 l=2     n=2      0055
+   11267.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b522 l=2     n=2      0055
+   11268.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b622 l=2     n=2      0055
+   11268.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b722 l=2     n=2      0055
+   11269.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b822 l=2     n=2      0055
+   11270.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=b922 l=2     n=2      3855
+   11270.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ba22 l=2     n=2      0055
+   11271.8 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=bb22 l=2     n=2      0055
+   11272.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=bc22 l=2     n=2      ff55
+   11273.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=bd22 l=2     n=2      0055
+   11273.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=be22 l=2     n=2      0755
+   11274.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=bf22 l=2     n=2      0055
+   11275.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c022 l=2     n=2      0055
+   11276.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c122 l=2     n=2      0055
+   11276.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c222 l=2     n=2      0055
+   11277.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c322 l=2     n=2      0055
+   11278.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c422 l=2     n=2      0055
+   11279.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c522 l=2     n=2      0055
+   11279.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c622 l=2     n=2      0055
+   11280.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c722 l=2     n=2      0055
+   11281.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c822 l=2     n=2      0055
+   11282.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=c922 l=2     n=2      0055
+   11282.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ca22 l=2     n=2      0055
+   11283.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=cb22 l=2     n=2      0055
+   11284.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=cc22 l=2     n=2      0055
+   11285.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=cd22 l=2     n=2      0055
+   11285.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ce22 l=2     n=2      0055
+   11286.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=cf22 l=2     n=2      0055
+   11287.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d022 l=2     n=2      0a55
+   11288.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d122 l=2     n=2      0a55
+   11289.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d222 l=2     n=2      0a55
+   11289.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d322 l=2     n=2      0055
+   11290.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d422 l=2     n=2      0055
+   11291.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d522 l=2     n=2      0055
+   11292.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d622 l=2     n=2      0055
+   11292.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d722 l=2     n=2      0055
+   11293.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d822 l=2     n=2      0055
+   11294.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=d922 l=2     n=2      0055
+   11295.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=da22 l=2     n=2      0055
+   11295.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=db22 l=2     n=2      8255
+   11296.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=dc22 l=2     n=2      0055
+   11297.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=dd22 l=2     n=2      0055
+   11298.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=de22 l=2     n=2      0055
+   11298.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=df22 l=2     n=2      0055
+   11299.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e022 l=2     n=2      0055
+   11300.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e122 l=2     n=2      4855
+   11301.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e222 l=2     n=2      0a55
+   11301.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e322 l=2     n=2      e555
+   11302.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e422 l=2     n=2      0a55
+   11303.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e522 l=2     n=2      e655
+   11304.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e622 l=2     n=2      1555
+   11304.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e722 l=2     n=2      8355
+   11305.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e822 l=2     n=2      1555
+   11306.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=e922 l=2     n=2      8455
+   11307.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ea22 l=2     n=2      2055
+   11307.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=eb22 l=2     n=2      2155
+   11308.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ec22 l=2     n=2      2055
+   11309.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ed22 l=2     n=2      2255
+   11310.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ee22 l=2     n=2      2a55
+   11311.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ef22 l=2     n=2      bf55
+   11312.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f022 l=2     n=2      2a55
+   11313.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f122 l=2     n=2      c055
+   11314.2 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f222 l=2     n=2      3555
+   11315.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f322 l=2     n=2      5d55
+   11315.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f422 l=2     n=2      3555
+   11316.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f522 l=2     n=2      5e55
+   11317.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f622 l=2     n=2      3f55
+   11318.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f722 l=2     n=2      fb55
+   11318.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f822 l=2     n=2      0555
+   11319.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=f922 l=2     n=2      0055
+   11320.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fa22 l=2     n=2      0055
+   11321.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fb22 l=2     n=2      0055
+   11321.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fc22 l=2     n=2      0055
+   11322.6 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fd22 l=2     n=2      1055
+   11323.4 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=fe22 l=2     n=2      0055
+   11324.1 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=ff22 l=2     n=2      0055
+   11325.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3055
+   11325.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      c455
+   11326.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0222 l=2     n=2      0055
+   11327.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0322 l=2     n=2      0055
+   11328.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0422 l=2     n=2      0055
+   11328.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0522 l=2     n=2      0055
+   11329.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0622 l=2     n=2      0055
+   11330.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0722 l=2     n=2      0055
+   11331.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0822 l=2     n=2      0055
+   11331.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0922 l=2     n=2      0055
+   11332.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0a22 l=2     n=2      0055
+   11333.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0b22 l=2     n=2      0055
+   11334.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0c22 l=2     n=2      0055
+   11335.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0d22 l=2     n=2      0055
+   11336.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0e22 l=2     n=2      0455
+   11336.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0f22 l=2     n=2      0055
+   11337.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1022 l=2     n=2      0055
+   11338.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1122 l=2     n=2      0055
+   11339.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1222 l=2     n=2      0055
+   11340.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1322 l=2     n=2      0055
+   11340.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1422 l=2     n=2      0055
+   11341.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1522 l=2     n=2      0055
+   11342.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1622 l=2     n=2      0055
+   11343.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1722 l=2     n=2      0055
+   11344.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1822 l=2     n=2      0055
+   11345.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1922 l=2     n=2      0055
+   11345.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1a22 l=2     n=2      0055
+   11346.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1b22 l=2     n=2      0055
+   11347.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1c22 l=2     n=2      0055
+   11348.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1d22 l=2     n=2      0055
+   11348.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1e22 l=2     n=2      0055
+   11349.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=1f22 l=2     n=2      0055
+   11350.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=2022 l=2     n=2      0c55
+   11354.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0f01
+   11355.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11358.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     n=2      1855
+   11359.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      c555
+   11360.3 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     n=2      1855
+   11361.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      c555
+   11361.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     n=2      1855
+   11362.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      c555
+   11363.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     n=2      1855
+   11364.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      c555
+   11365.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     n=2      1855
+   11365.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      c555
+   11366.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     n=2      1855
+   11367.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      c555
+   11367.9 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     n=2      1855
+   11368.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      a555
+   11369.5 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     n=2      1855
+   11370.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      a555
+   11371.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     n=2      1855
+   11371.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0222 l=2     n=2      0055
+   11372.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0322 l=2     n=2      0055
+   11373.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0422 l=2     n=2      0655
+   11374.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0522 l=2     n=2      e155
+   11374.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0008 l=8     n=8      0000001008f00700
+   11375.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11518.3 z300.usb BULK IN  ep81 n=520192 030403030303040202020204030304040203020304020303020303030305030304030303030402040303020404040304
+   11522.0 z300.usb BULK IN  ep81 n=8      0303020202010304
+   11523.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   11524.5 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   11526.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11667.6 z300.usb BULK IN  ep81 n=520192 000202040203000202020203020202020203000303020302020303040203030202030303030303020203030203030203
+   11670.6 z300.usb BULK IN  ep81 n=8      0304030203000202
+   11671.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   11672.8 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   11675.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11813.8 z300.usb BULK IN  ep81 n=520192 030203030303020303030203040303000202040303020303000203020204010202020202010201030302020203010304
+   11817.5 z300.usb BULK IN  ep81 n=8      0303030303010303
+   11819.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   11820.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   11822.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   11966.8 z300.usb BULK IN  ep81 n=520192 030303020303030203040303010403010303020303020303010403040303010203020204030102030302010102030302
+   11971.1 z300.usb BULK IN  ep81 n=8      0202030302020203
+   11971.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   11973.5 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   11976.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   12117.4 z300.usb BULK IN  ep81 n=520192 030303020202030303020203020303030303030203020203020203020204040303030302030302020303040203030303
+   12121.1 z300.usb BULK IN  ep81 n=8      0402030203020303
+   12122.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   12123.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   12125.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   12263.1 z300.usb BULK IN  ep81 n=520192 000204020203010103030203030302000203030302020403020203020102030203010204040303040303010203050203
+   12269.3 z300.usb BULK IN  ep81 n=8      0202040203030204
+   12271.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   12271.5 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   12274.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   12415.7 z300.usb BULK IN  ep81 n=520192 020402020303020202030304020203020203020302030403020202030201030203020303030302010102030303030302
+   12422.5 z300.usb BULK IN  ep81 n=8      0303030303020403
+   12423.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   12424.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   12426.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   12565.3 z300.usb BULK IN  ep81 n=520192 040203030203020203030303030202030303020403020202010302020204040304000203030302020302030302030302
+   12572.5 z300.usb BULK IN  ep81 n=8      0203040202020303
+   12574.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   12575.0 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   12576.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   12711.6 z300.usb BULK IN  ep81 n=520192 010202010303010203010204030302030303010302020202030203040203010203040203020302030203030302020203
+   12718.8 z300.usb BULK IN  ep81 n=8      0303000304010304
+   12721.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   12722.0 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   12724.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   12864.5 z300.usb BULK IN  ep81 n=520192 010303030303030302020304020303000303010202020302020102030303030303030204030302030303030303020203
+   12872.5 z300.usb BULK IN  ep81 n=8      0303050304020304
+   12873.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   12875.8 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   12877.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   13014.2 z300.usb BULK IN  ep81 n=520192 030303020203040203040103050303020404010303000303030202010203020304030303030202020303020203020202
+   13023.4 z300.usb BULK IN  ep81 n=8      0303010303020203
+   13024.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   13025.5 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   13027.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   13160.4 z300.usb BULK IN  ep81 n=520192 030303030303030302030303020302030204020403020302040303010303040202020303010303020202010203030203
+   13170.6 z300.usb BULK IN  ep81 n=8      0402020303040304
+   13172.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   13173.8 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   13175.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   13313.5 z300.usb BULK IN  ep81 n=520192 020203020304020203020203030202030303020203030202010104010302040103020302020203030302030301020303
+   13323.3 z300.usb BULK IN  ep81 n=8      0204050302020304
+   13324.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   13325.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   13327.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   13463.1 z300.usb BULK IN  ep81 n=520192 020303030303030303040303030203040204020302020303020202020202020203030302040203020303010303040203
+   13474.6 z300.usb BULK IN  ep81 n=8      0303040302040303
+   13475.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   13476.8 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   13478.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   13609.4 z300.usb BULK IN  ep81 n=520192 020202020203020303010304030203020203020202020203030302020303030203030202020302030303020202030202
+   13621.3 z300.usb BULK IN  ep81 n=8      0302030203040303
+   13623.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   13624.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   13626.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   13762.5 z300.usb BULK IN  ep81 n=520192 020303040203020101020303030203030302020303030302020204020203020302040203040202040303020303010203
+   13775.4 z300.usb BULK IN  ep81 n=8      0404030303020304
+   13776.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   13777.5 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   13779.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   13911.5 z300.usb BULK IN  ep81 n=520192 020302000303020204030303030203000203020303030303020203040303020104030303010302030204020302020303
+   13925.5 z300.usb BULK IN  ep81 n=8      0303030303030203
+   13926.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   13927.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   13929.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   14058.0 z300.usb BULK IN  ep81 n=520192 030203030303020203010203010303040303020303030303020203020202040202020203020303030302020303020202
+   14073.5 z300.usb BULK IN  ep81 n=8      0302020402030104
+   14075.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   14076.2 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   14077.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   14210.6 z300.usb BULK IN  ep81 n=520192 030303040303040203040203030203020203020303010304000202030203030403030203030302040204020203030303
+   14225.7 z300.usb BULK IN  ep81 n=8      0302030404040404
+   14226.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   14227.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   14229.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   14360.3 z300.usb BULK IN  ep81 n=520192 030303030403030302020204050303010203020203030303010303040302030202040303020304030304030303040303
+   14375.7 z300.usb BULK IN  ep81 n=8      0302040302040303
+   14376.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   14377.8 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   14379.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   14506.9 z300.usb BULK IN  ep81 n=520192 020303020302010002020303020203020203020304040302020303010202020202030203030303030302030303040302
+   14521.7 z300.usb BULK IN  ep81 n=8      0302040302040204
+   14523.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   14525.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   14527.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   14659.6 z300.usb BULK IN  ep81 n=520192 050203040303010203010303030203040203010204040202030303040203050202020204030302030303050402030303
+   14675.7 z300.usb BULK IN  ep81 n=8      0303040302030203
+   14676.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   14677.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   14679.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   14809.1 z300.usb BULK IN  ep81 n=520192 010302030303020203020303040203030203030302010303020203030203030303020203030303020302040204030302
+   14826.0 z300.usb BULK IN  ep81 n=8      0403030303020203
+   14826.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   14828.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   14831.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   14956.2 z300.usb BULK IN  ep81 n=520192 040203040303010302020303040104020203030203030203020403020202050303030203020303030203040202020203
+   14973.9 z300.usb BULK IN  ep81 n=8      0404050503030204
+   14976.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   14977.0 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   14978.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   15108.3 z300.usb BULK IN  ep81 n=520192 030104010304000203020204050302020203030303030403030104030303020203030303040202030204030304020201
+   15127.2 z300.usb BULK IN  ep81 n=8      0302040304030302
+   15128.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   15129.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   15131.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   15258.4 z300.usb BULK IN  ep81 n=520192 060303030303020203030302040204020203010203030302030302030203040304040302020203040303010203030203
+   15276.1 z300.usb BULK IN  ep81 n=8      0302030203040303
+   15277.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   15278.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   15280.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   15404.2 z300.usb BULK IN  ep81 n=520192 030303040204000203010102030303010203020202030303030202020202020303020303020303030202030303040303
+   15423.4 z300.usb BULK IN  ep81 n=8      0203040304020204
+   15426.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   15427.0 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   15428.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   15557.4 z300.usb BULK IN  ep81 n=520192 020303030403020104020303040203020303020303030303010302030202020202020303030203020303040203030203
+   15576.5 z300.usb BULK IN  ep81 n=8      0303050303020305
+   15577.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   15579.0 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   15581.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   15707.2 z300.usb BULK IN  ep81 n=520192 030202030303030303020302030304020203030303030403020303040302040203030304030303040303020303040203
+   15727.6 z300.usb BULK IN  ep81 n=8      0303040302040202
+   15729.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   15729.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   15731.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   15853.3 z300.usb BULK IN  ep81 n=520192 030202030303010202030304040302020303030302030303040303030403030302020303030202010304040302030303
+   15874.8 z300.usb BULK IN  ep81 n=8      0303060302030203
+   15877.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   15877.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   15879.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   16006.4 z300.usb BULK IN  ep81 n=520192 030302030403000202030303040302010302010303020303020204020203030303020303030404040203040302030303
+   16027.5 z300.usb BULK IN  ep81 n=8      0302050303040303
+   16028.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   16029.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   16031.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   16155.9 z300.usb BULK IN  ep81 n=520192 030203040403040103010303050302030203020303030203030203050302040202030203040202040302030203030201
+   16178.3 z300.usb BULK IN  ep81 n=8      0402020302020204
+   16179.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   16181.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   16184.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   16301.7 z300.usb BULK IN  ep81 n=520192 030304040403020203030303050302020303020303030304030204030303030203030304030204030303020203030303
+   16325.5 z300.usb BULK IN  ep81 n=8      0303030303030303
+   16327.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   16329.0 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   16331.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   16455.0 z300.usb BULK IN  ep81 n=520192 010403010303030102040202010302030204010203010302040303020302020203020203030302020203020303050403
+   16479.0 z300.usb BULK IN  ep81 n=8      0202050303030303
+   16480.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   16480.8 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   16483.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   16604.3 z300.usb BULK IN  ep81 n=520192 020302020302020304010403030403020303030304020402020202020302030303020203030403020202020302030303
+   16629.6 z300.usb BULK IN  ep81 n=8      0303030304020202
+   16630.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   16631.5 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   16633.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   16750.8 z300.usb BULK IN  ep81 n=520192 020203020304040103020203020204020304030203020303040203030403040203020303030303020304030303020303
+   16777.3 z300.usb BULK IN  ep81 n=8      0303020203050203
+   16780.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   16780.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   16783.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   16903.9 z300.usb BULK IN  ep81 n=520192 030202010203000304020203030304020304030203020202030203030302030303020303020203020203030303050204
+   16931.4 z300.usb BULK IN  ep81 n=8      0203030203030203
+   16933.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   16933.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   16936.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   17053.5 z300.usb BULK IN  ep81 n=520192 020303050304030203040103030204010203010303020302020103010203030203040204030201030202030403030204
+   17084.6 z300.usb BULK IN  ep81 n=8      0203030303030303
+   17086.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   17086.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   17089.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   17199.7 z300.usb BULK IN  ep81 n=520192 030304030202020202050304030203020203030203030402030203050303030204020302020202020303030304030202
+   17230.7 z300.usb BULK IN  ep81 n=8      0303030103010303
+   17233.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   17233.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   17235.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   17352.7 z300.usb BULK IN  ep81 n=520192 020203030303030303020404020203030204030203020303030403010303020404030303050202030302040303020103
+   17385.9 z300.usb BULK IN  ep81 n=8      0403030303030303
+   17386.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   17388.1 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   17390.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   17501.9 z300.usb BULK IN  ep81 n=520192 030202020303030202030202040403040303010203030403010104040303050303030303030403040302020203040303
+   17535.5 z300.usb BULK IN  ep81 n=8      0203050203020403
+   17536.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   17537.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   17540.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   17648.9 z300.usb BULK IN  ep81 n=520192 030304010203050204050303030303020303020303030202020303010203030303020303010302040302030203030302
+   17683.8 z300.usb BULK IN  ep81 n=8      0302040302030303
+   17686.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   17687.0 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   17689.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   17801.3 z300.usb BULK IN  ep81 n=520192 030302030303030103030403020203010203040202040303010202030303040303020303030304040203030303030203
+   17837.3 z300.usb BULK IN  ep81 n=8      0302020202030203
+   17838.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   17839.3 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   17842.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   17951.6 z300.usb BULK IN  ep81 n=520192 020202030303030202010403040303030302030304030302010204040303030204020303030304030203020203040302
+   17989.4 z300.usb BULK IN  ep81 n=8      0303040203050405
+   17990.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   17991.3 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   17993.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   18097.1 z300.usb BULK IN  ep81 n=520192 020204040302020203030203020203010102030302020303030203010303030303030204020304040203030302030203
+   18137.2 z300.usb BULK IN  ep81 n=8      0203040302020203
+   18139.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   18140.1 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   18142.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   18250.4 z300.usb BULK IN  ep81 n=520192 020203030203040303020203040303000203020303030303020302030303020202030303030302020302040203020203
+   18291.1 z300.usb BULK IN  ep81 n=8      0202040303030303
+   18292.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   18294.1 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   18295.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   18400.1 z300.usb BULK IN  ep81 n=520192 030203020202030103030203020203030203020304040303020302010303040203020203030302040203030203030302
+   18440.9 z300.usb BULK IN  ep81 n=8      0303050303010102
+   18441.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   18442.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   18444.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   18545.8 z300.usb BULK IN  ep81 n=520192 030303040303030203010203020302040303020202030303010303010303020202020203030303040403030302020304
+   18586.9 z300.usb BULK IN  ep81 n=8      0203040302040303
+   18588.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   18590.1 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   18591.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   18698.9 z300.usb BULK IN  ep81 n=520192 030304010303030303020403030302020202020203010303020203010203030202010303030303040303030202030302
+   18740.2 z300.usb BULK IN  ep81 n=8      0304050203040203
+   18741.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   18742.5 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   18744.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   18848.5 z300.usb BULK IN  ep81 n=520192 030203030304040203030304030304020303020303030303030303040103040303030304030303040303020303030302
+   18891.1 z300.usb BULK IN  ep81 n=8      0403030402050304
+   18892.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   18894.1 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   18895.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   18994.3 z300.usb BULK IN  ep81 n=520192 030303030302040204020303020303020203040303010203030404040203040302020303030303030203020303030302
+   19039.7 z300.usb BULK IN  ep81 n=8      0203040303030204
+   19041.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   19042.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   19045.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   19147.9 z300.usb BULK IN  ep81 n=520192 030303050303030300030302040303020203040302030303030203020202030303020203030303020204030203040303
+   19193.8 z300.usb BULK IN  ep81 n=8      0202020204050403
+   19194.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   19196.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   19198.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   19297.0 z300.usb BULK IN  ep81 n=520192 040303010302040202040504040203030303010204030303010203010103030103020303030303020102030302020202
+   19345.2 z300.usb BULK IN  ep81 n=8      0305050403020202
+   19346.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   19347.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   19349.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   19443.3 z300.usb BULK IN  ep81 n=520192 020304010203030304030202010302030203040303020402020202040303020303010402030303020302020303030303
+   19492.5 z300.usb BULK IN  ep81 n=8      0303020302020103
+   19494.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   19495.2 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   19496.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   19596.3 z300.usb BULK IN  ep81 n=520192 030304010303020203030202030202020203020303030303030104040303030402020202030304050203020202030302
+   19645.2 z300.usb BULK IN  ep81 n=8      0403040202010403
+   19646.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   19648.0 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   19650.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   19745.9 z300.usb BULK IN  ep81 n=520192 020203030203030103030403040203010203020303020302010102040303030203020302020303020203030303030202
+   19796.3 z300.usb BULK IN  ep81 n=8      0303050303030404
+   19797.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   19798.1 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   19800.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   19892.2 z300.usb BULK IN  ep81 n=520192 010203030304040203020204020302030203030303040403020304030204040203040304040203040303020202040302
+   19943.8 z300.usb BULK IN  ep81 n=8      0404030202040204
+   19946.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   19946.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   19948.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   20045.0 z300.usb BULK IN  ep81 n=520192 030303030203030203020303020303030203030303030302040203020303040303030303030303030204010203030402
+   20097.3 z300.usb BULK IN  ep81 n=8      0302050302040203
+   20098.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   20099.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   20101.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   20194.9 z300.usb BULK IN  ep81 n=520192 040303030203030202030303040303020203030203040204030303030204030203020203020203030303050303030304
+   20247.6 z300.usb BULK IN  ep81 n=8      0304040303040204
+   20248.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   20250.0 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   20251.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   20341.0 z300.usb BULK IN  ep81 n=520192 020303020204020204030303030102020203030303020303020202040203030303010304040203020303040303040303
+   20394.7 z300.usb BULK IN  ep81 n=8      0303030303050303
+   20396.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   20397.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   20400.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   20493.7 z300.usb BULK IN  ep81 n=520192 020202050303050203030303040203000203020303020303030304030403040203020303030303030303040204050303
+   20549.3 z300.usb BULK IN  ep81 n=8      0302030301020303
+   20550.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   20551.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   20554.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   20643.6 z300.usb BULK IN  ep81 n=520192 020202030204030203010404020304030304030202020303040203030203030203040203030303010403030302040204
+   20700.9 z300.usb BULK IN  ep81 n=8      0302040302030203
+   20702.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   20703.8 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   20706.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   20789.9 z300.usb BULK IN  ep81 n=520192 030203020303040203040203040303010203020303040403020203040302020202010303040202020303040303040303
+   20849.1 z300.usb BULK IN  ep81 n=8      0302030203040303
+   20850.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   20851.1 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   20854.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   20942.8 z300.usb BULK IN  ep81 n=520192 040202050203020303040303040202010303020302020303040403040303040204040303040303050203030403030302
+   21002.7 z300.usb BULK IN  ep81 n=8      0302030202030302
+   21004.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   21004.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   21006.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   21092.6 z300.usb BULK IN  ep81 n=520192 040303030402030302030304040304030203020303030302030202030302040302020203040303040303030304030302
+   21153.8 z300.usb BULK IN  ep81 n=8      0304040202040303
+   21154.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   21155.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   21157.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   21238.7 z300.usb BULK IN  ep81 n=520192 030403030303030203030303030203000203040302020402030402040203050303020303050303030302050303020202
+   21300.4 z300.usb BULK IN  ep81 n=8      0303020303030303
+   21302.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   21303.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   21305.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   21391.7 z300.usb BULK IN  ep81 n=520192 030303040303020303020302030302000203020304020203030302030303040303020203030203020201020303020303
+   21453.9 z300.usb BULK IN  ep81 n=8      0303030302020202
+   21455.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   21456.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   21459.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   21541.5 z300.usb BULK IN  ep81 n=520192 010203030203020303040302040204030203020303030302030202030303040103030303050302040203020201040303
+   21606.3 z300.usb BULK IN  ep81 n=8      0303030203010203
+   21607.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   21608.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   21610.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   21687.7 z300.usb BULK IN  ep81 n=520192 030302010302020202030103030202030304030203010303020203040302040203030202040204020303040303040203
+   21753.8 z300.usb BULK IN  ep81 n=8      0303030202020303
+   21755.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   21756.2 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   21758.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   21840.1 z300.usb BULK IN  ep81 n=520192 020204040303020203010304030302020203040303040403020203020104020202020203020203030303010103020402
+   21906.9 z300.usb BULK IN  ep81 n=8      0302030202030404
+   21907.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   21908.8 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   21910.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   21989.7 z300.usb BULK IN  ep81 n=520192 040304030203040303010303020303020203040203020303030303040304040302030303020302030203040403050302
+   22056.8 z300.usb BULK IN  ep81 n=8      0403030302020203
+   22058.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   22058.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   22060.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   22136.2 z300.usb BULK IN  ep81 n=520192 010103030303040204020203030202030303040201030304030303020203030203020104020202030303040201030303
+   22204.9 z300.usb BULK IN  ep81 n=8      0204040202040302
+   22206.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   22207.1 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   22209.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   22289.6 z300.usb BULK IN  ep81 n=520192 040303030303020303010202040302020303020302030302030203030203050303020302020402040203030304040203
+   22358.0 z300.usb BULK IN  ep81 n=8      0203030403030304
+   22358.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   22360.0 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   22361.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   22439.0 z300.usb BULK IN  ep81 n=520192 030203020303050303020303040303040303030404040303020202030203060203020203040303010203040203030203
+   22507.9 z300.usb BULK IN  ep81 n=8      0302050303020202
+   22509.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   22509.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   22511.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   22584.8 z300.usb BULK IN  ep81 n=520192 030302030302030203030304030302020302030302030302040203040304030204050302040204040303040303040304
+   22654.7 z300.usb BULK IN  ep81 n=8      0304020303020203
+   22656.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   22657.2 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   22659.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   22738.0 z300.usb BULK IN  ep81 n=520192 030202020402030203020302020303050303030303030303030204040303030203020204030301030304040203020304
+   22808.2 z300.usb BULK IN  ep81 n=8      0302040303020403
+   22809.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   22810.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   22813.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   22887.9 z300.usb BULK IN  ep81 n=520192 030303020303020103020303020203000303030202030402010304020303020202030203040202030202020303030403
+   22959.3 z300.usb BULK IN  ep81 n=8      0203050303030303
+   22960.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   22961.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   22964.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   23033.9 z300.usb BULK IN  ep81 n=520192 040203040303030303040202030203020204010402040302030203060303020303010303020202040202030204010303
+   23107.1 z300.usb BULK IN  ep81 n=8      0203030302040405
+   23109.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   23110.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   23112.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   23186.5 z300.usb BULK IN  ep81 n=520192 020304040303020203020303030204030203020203020303020303030402040203040303040403040203030203020403
+   23260.5 z300.usb BULK IN  ep81 n=8      0403030303050303
+   23261.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   23262.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   23265.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   23336.1 z300.usb BULK IN  ep81 n=520192 040103030203040303020303030302020203020403030404030403030402030303020303020303040302020303040202
+   23411.1 z300.usb BULK IN  ep81 n=8      0303030402020303
+   23412.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   23413.0 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   23415.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   23482.7 z300.usb BULK IN  ep81 n=520192 040303040303030203030304020301020304010303010403020303020204040303040204020302000102020402020203
+   23559.3 z300.usb BULK IN  ep81 n=8      0304040303040303
+   23561.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   23561.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   23563.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   23635.6 z300.usb BULK IN  ep81 n=520192 020203040302030203020304030303030204040303020302020304040303030202030304040202030303040203030303
+   23712.3 z300.usb BULK IN  ep81 n=8      0203030302030103
+   23713.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   23714.3 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   23716.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   23785.1 z300.usb BULK IN  ep81 n=520192 040202040303030202020303030302020303030302030404040303030303010203030103020203030303020204040302
+   23863.0 z300.usb BULK IN  ep81 n=8      0402050303050204
+   23864.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   23865.0 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   23867.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   23931.6 z300.usb BULK IN  ep81 n=520192 030303020303030304020403040203020303040303020202020103030203020302020304030303030203030203040303
+   24010.2 z300.usb BULK IN  ep81 n=8      0302050303020204
+   24012.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   24012.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   24015.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   24084.4 z300.usb BULK IN  ep81 n=520192 030304020204020103040304030203040202030403020402030404030403020202030303020202020302040303030202
+   24163.9 z300.usb BULK IN  ep81 n=8      0202030403020304
+   24164.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   24166.1 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   24167.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   24233.5 z300.usb BULK IN  ep81 n=520192 030302040302040202030303020302010303040303030304030303030403030203020303030303020203030203020303
+   24313.5 z300.usb BULK IN  ep81 n=8      0303020303020403
+   24314.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   24315.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   24318.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   24379.8 z300.usb BULK IN  ep81 n=520192 040202050302030203010302050204020303020203030303010204020303030302030303030203030203020303020103
+   24460.5 z300.usb BULK IN  ep81 n=8      0202040203040204
+   24462.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   24464.1 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   24465.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   24533.0 z300.usb BULK IN  ep81 n=520192 020304030304030303030302020303000204020202030303040201030203030303030203010403040303020303040204
+   24613.9 z300.usb BULK IN  ep81 n=8      0303020302020204
+   24615.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   24616.0 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   24618.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   24682.7 z300.usb BULK IN  ep81 n=520192 040303020403030303020303030203040104040203030402020303050203030203030203030303020203020202040203
+   24764.7 z300.usb BULK IN  ep81 n=8      0303030202040303
+   24765.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   24766.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   24768.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   24828.9 z300.usb BULK IN  ep81 n=520192 010102040303020101040303040304020304030304020304010203020202030203040303030303030303040202050305
+   24911.9 z300.usb BULK IN  ep81 n=8      0403020203030103
+   24914.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   24915.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   24918.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   24981.9 z300.usb BULK IN  ep81 n=520192 040203020304030002040303020203000203020303020403030302020103010203020304030302040303020302030402
+   25067.2 z300.usb BULK IN  ep81 n=8      0303030403000303
+   25068.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   25069.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   25071.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   25131.3 z300.usb BULK IN  ep81 n=520192 020302020303020303040302020303000203020304030202040203040302030402020203010302030303020303010303
+   25217.8 z300.usb BULK IN  ep81 n=8      0202050304040202
+   25219.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   25219.8 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   25221.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   25277.5 z300.usb BULK IN  ep81 n=520192 020304020202010203030303040203040303030203020302040303010203030303020304030303030302030203020302
+   25364.5 z300.usb BULK IN  ep81 n=8      0303020302020203
+   25366.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   25367.5 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   25369.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   25430.4 z300.usb BULK IN  ep81 n=520192 030202020403020103010202010203040303010302030303020302020303040304030303030203020102030302030302
+   25517.8 z300.usb BULK IN  ep81 n=8      0302030204030404
+   25519.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   25519.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   25521.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   25579.9 z300.usb BULK IN  ep81 n=520192 030203030303030203010203020304020204020302030303010202020303010203040204010102030202020303030303
+   25667.8 z300.usb BULK IN  ep81 n=8      0203030203020303
+   25669.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   25669.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   25672.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   25726.5 z300.usb BULK IN  ep81 n=520192 020302030303040203030203020202040303030302040303030203030204020203020103010303030203010103040304
+   25816.1 z300.usb BULK IN  ep81 n=8      0304030102030203
+   25818.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   25818.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   25821.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   25879.3 z300.usb BULK IN  ep81 n=520192 010202020304030103020303040203030203040303030301010303020303010302010303020302050303010203020303
+   25970.1 z300.usb BULK IN  ep81 n=8      0203020204020402
+   25971.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   25972.7 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   25975.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   26029.1 z300.usb BULK IN  ep81 n=520192 020203020303010102010103030303000203010202030304010202020202030203020203020203020303040203030304
+   26121.5 z300.usb BULK IN  ep81 n=8      0403050201040303
+   26122.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   26123.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   26124.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   26174.9 z300.usb BULK IN  ep81 n=520192 030203020303020202010302020403030203030403020403010304030304030303030103020303030302040303010203
+   26269.0 z300.usb BULK IN  ep81 n=8      0303040303030202
+   26270.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   26271.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   26274.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   26327.9 z300.usb BULK IN  ep81 n=520192 040403030402020203030303030302010304040203030303020304030303020303030203030303030303040303020302
+   26423.5 z300.usb BULK IN  ep81 n=8      0303030503060203
+   26424.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   26425.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   26427.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   26477.5 z300.usb BULK IN  ep81 n=520192 030303030204030204020102050303020203010202040303020204030202020203030204030203030203030303030303
+   26574.4 z300.usb BULK IN  ep81 n=8      0303030302030302
+   26575.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   26576.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   26578.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   26624.1 z300.usb BULK IN  ep81 n=520192 000202030303030203000302040203030303020302030303020202030304030103030304020302030201030302020203
+   26721.8 z300.usb BULK IN  ep81 n=8      0203040304030203
+   26724.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   26725.2 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   26727.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   26776.7 z300.usb BULK IN  ep81 n=520192 020204030202020103030203010303020203030203030302020204020304010302020202040304030302030202000203
+   26875.4 z300.usb BULK IN  ep81 n=8      0204030403030203
+   26876.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      3355
+   26877.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   26879.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   26926.7 z300.usb BULK IN  ep81 n=520192 010203030202030103020303020303020304030403030202030304030403030203020302030303020302030303020304
+   27026.2 z300.usb BULK IN  ep81 n=8      0203040302000303
+   27027.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   27028.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   27031.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   27073.0 z300.usb BULK IN  ep81 n=520192 010203040302020102010202010303020203010304030403010203030302010303020303030204020303010202030202
+   27174.9 z300.usb BULK IN  ep81 n=8      0304020203030304
+   27176.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   27178.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0b22 l=2     n=2      0055
+   27179.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0c22 l=2     n=2      0e55
+   27180.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0d22 l=2     n=2      0a55
+   27180.2 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   27181.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   27225.8 z300.usb BULK IN  ep81 n=520192 040303040103020203010203030202020302020303020303030302040203020304020303010303030202030203030203
+   27327.9 z300.usb BULK IN  ep81 n=8      0202030303020303
+   27329.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   27329.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   27332.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   27375.0 z300.usb BULK IN  ep81 n=520192 030203030203030203020303020203030203010303030304020203020303020303030303030203030203030103020303
+   27479.0 z300.usb BULK IN  ep81 n=8      0302020303020202
+   27480.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   27480.3 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   27481.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   27521.5 z300.usb BULK IN  ep81 n=520192 040302010202030204010303020302020303040403020302020203040302020203030203050202030203020203030304
+   27625.7 z300.usb BULK IN  ep81 n=8      0202040302030303
+   27628.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   27628.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   27630.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   27674.4 z300.usb BULK IN  ep81 n=520192 020203030404030303040304030204010303030203010102020203050303040303030304030203030204030303030202
+   27780.5 z300.usb BULK IN  ep81 n=8      0303050303030303
+   27781.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   27781.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   27784.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   27824.1 z300.usb BULK IN  ep81 n=520192 020202050304010302040203030303020204020303030303030303030204020202040203040302020303030303010102
+   27930.9 z300.usb BULK IN  ep81 n=8      0403040302010202
+   27932.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   27932.5 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   27934.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   27970.4 z300.usb BULK IN  ep81 n=520192 020303030302020202030304020202020303020303020302030303040203030203030303010302040203020203030302
+   28078.7 z300.usb BULK IN  ep81 n=8      0303040304040103
+   28081.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   28081.8 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   28084.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   28123.4 z300.usb BULK IN  ep81 n=520192 010203050203030203020303010202020203040302020302040202050304040203010204020303040203040203010203
+   28233.6 z300.usb BULK IN  ep81 n=8      0202030202040304
+   28234.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   28234.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   28236.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   28272.8 z300.usb BULK IN  ep81 n=520192 020203020303020303030203010202030302000303040303020202030303040203030103030403010402030303030203
+   28383.1 z300.usb BULK IN  ep81 n=8      0403040103030303
+   28384.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   28384.3 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   28386.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   28419.1 z300.usb BULK IN  ep81 n=520192 030203030302030102030203030302010303020302020303020203030203030303010204040203030202010303030303
+   28530.7 z300.usb BULK IN  ep81 n=8      0204040203030404
+   28532.7 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   28532.8 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   28535.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   28572.3 z300.usb BULK IN  ep81 n=520192 040303030304020302030304030303010303030303030303030303030304030303040304040203020403020303030203
+   28685.4 z300.usb BULK IN  ep81 n=8      0202050403020203
+   28686.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   28686.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   28689.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   28721.6 z300.usb BULK IN  ep81 n=520192 030303020203030203020201020203030202030204000202010303030203030302010202040304020203030303040302
+   28837.0 z300.usb BULK IN  ep81 n=8      0204040403030303
+   28839.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   28839.2 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   28841.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   28868.0 z300.usb BULK IN  ep81 n=520192 010201030204030202020302030202020204010303020303020203050303030203020302020303030203020202020303
+   28984.1 z300.usb BULK IN  ep81 n=8      0203010404030203
+   28986.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   28986.3 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   28987.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   29020.6 z300.usb BULK IN  ep81 n=520192 040302020303020203010203030403030303010403030203040104020203020303020303010404020402020203040303
+   29136.9 z300.usb BULK IN  ep81 n=8      0302030303030303
+   29137.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   29137.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   29139.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   29170.1 z300.usb BULK IN  ep81 n=520192 020203020204020103020203030303020203020203040303030203030202030303020203020303030303020303040303
+   29287.0 z300.usb BULK IN  ep81 n=8      0303040304030103
+   29287.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   29288.1 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   29289.5 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   29316.5 z300.usb BULK IN  ep81 n=520192 030303020303030203030203030202020303020304030303020102040303020202000203020203030204020203030302
+   29433.4 z300.usb BULK IN  ep81 n=8      0403020303030303
+   29435.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   29435.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   29437.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   29469.5 z300.usb BULK IN  ep81 n=520192 020202030303020203020303040203030203010203030302030203030303030203020203030303030202020201030303
+   29586.7 z300.usb BULK IN  ep81 n=8      0304020102040202
+   29588.2 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   29588.4 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   29591.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   29619.4 z300.usb BULK IN  ep81 n=520192 020202020204030202020303040303030203030302030302020202040302020302010202010303040302010303020303
+   29739.4 z300.usb BULK IN  ep81 n=8      0303030302030403
+   29740.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   29741.1 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   29743.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   29765.5 z300.usb BULK IN  ep81 n=520192 020203030303020203030303010202030101020303030102010302030201020402030203040203030303010203020202
+   29888.0 z300.usb BULK IN  ep81 n=8      0302040303030204
+   29890.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   29890.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   29893.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   29918.5 z300.usb BULK IN  ep81 n=520192 020203040303020203030303020202020204030303020303030203040304020203030304030303030403000302020202
+   30042.6 z300.usb BULK IN  ep81 n=8      0202020202030303
+   30043.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   30043.8 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   30045.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   30067.8 z300.usb BULK IN  ep81 n=520192 020203030203050303030302020203020304020203020403020203030304040203010303020303030301030303040202
+   30193.6 z300.usb BULK IN  ep81 n=8      0304060303020303
+   30194.6 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   30194.8 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   30196.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   30218.7 z300.usb BULK IN  ep81 n=520192 030202020203020203040302030302020203030303000203020203050303020303020203020403030202020203030203
+   30340.4 z300.usb BULK IN  ep81 n=8      0202020202020203
+   30342.4 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   30342.5 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   30344.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   30367.1 z300.usb BULK IN  ep81 n=520192 040202030303030104010302010203030203030302020303020203050304030203010203030303020203010203020302
+   30494.1 z300.usb BULK IN  ep81 n=8      0404030403030304
+   30495.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   30495.6 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   30497.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   30519.9 z300.usb BULK IN  ep81 n=520192 040304030303030102020203030203020304020303030403010302020102010202020204030302010003020203010203
+   30644.5 z300.usb BULK IN  ep81 n=8      0403030202030303
+   30645.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   30645.5 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   30647.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   30669.1 z300.usb BULK IN  ep81 n=520192 040302020502030203040203040302030303030305020203000304020203010302040203020202010203020302000202
+   30791.1 z300.usb BULK IN  ep81 n=8      0303030303030304
+   30793.3 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   30793.5 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   30795.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   30817.5 z300.usb BULK IN  ep81 n=520192 030104010203030203030303020303020203020302030303030303040303030203030202020403030202020302020303
+   30944.4 z300.usb BULK IN  ep81 n=8      0302040303010302
+   30946.1 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   30946.3 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   30948.9 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   30971.0 z300.usb BULK IN  ep81 n=520192 030203030202010303030202030204010303010203030302020303030203020203020103020302040303020301030303
+   31096.0 z300.usb BULK IN  ep81 n=8      0402040304010303
+   31096.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   31097.2 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   31099.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   31121.0 z300.usb BULK IN  ep81 n=520192 010303040202030203030302030202010103040304030302020303020202030303030301030202020303030203020304
+   31242.8 z300.usb BULK IN  ep81 n=8      0202030303040302
+   31244.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   31244.9 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   31246.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   31268.5 z300.usb BULK IN  ep81 n=520192 030202040302030202020302020202010303020303030203040303050203010303020203020202020202020203030402
+   31396.2 z300.usb BULK IN  ep81 n=8      0303040303020303
+   31397.0 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   31397.3 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      0000001008f00700
+   31398.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   31421.4 z300.usb BULK IN  ep81 n=520192 020304030303020203030303030403010202030203020203020303040302050302020303020302030202030203040203
+   31546.1 z300.usb BULK IN  ep81 n=8      0203030303020204
+   31546.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   31547.2 z300.usb CTRL OUT rt=40 rq=04 v=0082 i=0000 l=8     n=8      000000107c800300
+   31549.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   31559.1 z300.usb BULK IN  ep81 n=229376 030103020303010202030202030102030203010302020403040204030303030202020204030201020303020302010304
+   31608.8 z300.usb BULK IN  ep81 n=124    040102030302040303020301020203020202020202020202040103030402020203030203020202030203030202030103
+   31612.5 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f355
+   31623.1 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0240
+   31625.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   31625.9 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      250026002700
+   31628.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   31628.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0022 l=2     n=2      f155
+   32169.5 z300.usb CTRL OUT rt=40 rq=0c v=008d i=0000 l=1     n=1      00
+   32171.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32172.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0018 l=1     n=1      02
+   32172.3 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0122
+   32173.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32177.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=0622 l=2     n=2      1855
+   32185.5 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0250
+   32187.3 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32188.0 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3122 l=2     n=2      fe55
+   32188.8 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      dc55
+   32189.8 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      350f
+   32192.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32192.4 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      3a00
+   32194.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32194.8 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      350f
+   32197.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32197.2 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      350f
+   32199.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32200.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    n=64     2500260027000122027803200402054806180700080009000a480b6c0c000d00110012041308140115801601170c1814
+   32203.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32203.2 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    n=64     2100221a2300241a2b202c122dc0306f3100320233083480360c370038c039003bff3cff3d003e003f014f0352075309
+   32206.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32206.4 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=64    n=64     5f05600061006320677f687f690170067109720873097400750076007700780079007a007b007c007d007e2e7fe08000
+   32209.2 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32209.3 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=38    n=38     940095009d08a009a400a520a6ffa7ffa8ffa9ffaa00ab30b800b938ba00bd00be00bf0099c0
+   32212.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32212.6 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51005d005e68
+   32215.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32215.3 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51015d005e80
+   32217.7 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32217.8 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51025d005e00
+   32221.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32221.3 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51035d005e00
+   32223.8 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32224.0 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51045d005e00
+   32226.6 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32226.9 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51055d005e00
+   32228.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32228.6 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51065d005e00
+   32230.1 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32230.5 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=6     n=6      51075d005e00
+   32232.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32232.9 z300.usb CTRL IN  rt=c0 rq=04 v=018e i=0122 l=2     n=2      d855
+   32233.8 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0310
+   32235.4 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32235.6 z300.usb CTRL OUT rt=40 rq=04 v=0083 i=0000 l=2     n=2      0300
+   32237.0 z300.usb CTRL IN  rt=c0 rq=0c v=008e i=0020 l=1     n=1      55
+   32237.7 z300.usb CTRL IN  rt=c0 rq=04 v=008e i=3222 l=2     n=2      fe55
+   32283.6 z300.usb released scanner
+   32283.7 z300 received 69936300 image bytes
+   38214.1 z300 saved runs/scan_600.png (5100 x 4547)

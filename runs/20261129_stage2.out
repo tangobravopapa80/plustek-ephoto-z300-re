@@ -1,0 +1,10 @@
+opened scanner on bus 1 address 11
+segment init: 365 steps
+insert the photo (waiting up to 120 s)
+paper detected
+segment scan_300: 1179 steps
+scan aborted (frame 3393: reg 0x100 stayed 0xf3, waited 2.0 s for 0x33); running stop/idle-restore sequence
+segment stop_300: 53 steps (cleanup)
+released scanner
+aborted: frame 3393: reg 0x100 stayed 0xf3, waited 2.0 s for 0x33
+exit code 2

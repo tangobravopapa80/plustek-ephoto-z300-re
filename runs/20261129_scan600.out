@@ -1,0 +1,9 @@
+opened scanner on bus 1 address 11
+segment init: 365 steps
+insert the photo (waiting up to 120 s)
+paper detected
+segment scan_600: 1515 steps
+released scanner
+received 69936300 image bytes
+saved runs/scan_600.png (5100 x 4547)
+exit code 0

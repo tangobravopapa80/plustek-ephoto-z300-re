@@ -1,0 +1,2 @@
+scanimage: sane_start: Document feeder out of documents
+exit 7

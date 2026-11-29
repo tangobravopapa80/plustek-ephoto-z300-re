@@ -1,0 +1,1 @@
+AFE gain/offset are per-unit values from the shading flash header — currently hard-coded from one unit

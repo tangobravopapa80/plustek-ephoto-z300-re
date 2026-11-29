@@ -1,0 +1,8 @@
+opened scanner on bus 1 address 11
+segment init: 365 steps
+insert the photo (waiting up to 120 s)
+paper detected
+stage 1 done: paper sensor works; no scan started. Remove the photo.
+released scanner
+received 0 image bytes
+exit code 0

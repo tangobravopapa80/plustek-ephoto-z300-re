@@ -1,0 +1,89 @@
+[ephoto       1 ms] scan start: 300 dpi, status 0xd0
+[ephoto     424 ms] sequence: 31908150 bytes = 4171 lines max, stop 930 lines after the sensor clears
+[ephoto     585 ms] block 107: 34 lines, status 0xa5
+[ephoto     615 ms] block 108: 68 lines, status 0xa5
+[ephoto     646 ms] block 109: 102 lines, status 0xa5
+[ephoto     677 ms] block 110: 136 lines, status 0xa5
+[ephoto     707 ms] block 111: 170 lines, status 0xa5
+[ephoto     737 ms] block 112: 204 lines, status 0xa5
+[ephoto     768 ms] block 113: 238 lines, status 0xa5
+[ephoto     799 ms] block 114: 272 lines, status 0xa5
+[ephoto     829 ms] block 115: 306 lines, status 0xa5
+[ephoto     861 ms] block 116: 340 lines, status 0xa5
+[ephoto     891 ms] block 117: 374 lines, status 0xa5
+[ephoto     921 ms] block 118: 408 lines, status 0xa5
+[ephoto     952 ms] block 119: 442 lines, status 0xa5
+[ephoto     983 ms] block 120: 476 lines, status 0xa5
+[ephoto    1013 ms] block 121: 510 lines, status 0xa5
+[ephoto    1043 ms] block 122: 544 lines, status 0xa5
+[ephoto    1074 ms] block 123: 578 lines, status 0xa5
+[ephoto    1105 ms] block 124: 612 lines, status 0xa5
+[ephoto    1135 ms] block 125: 646 lines, status 0xa5
+[ephoto    1166 ms] block 126: 680 lines, status 0xa5
+[ephoto    1197 ms] block 127: 714 lines, status 0xa5
+[ephoto    1228 ms] block 128: 748 lines, status 0xa5
+[ephoto    1258 ms] block 129: 782 lines, status 0xa5
+[ephoto    1288 ms] block 130: 816 lines, status 0xa5
+[ephoto    1319 ms] block 131: 850 lines, status 0xa5
+[ephoto    1350 ms] block 132: 884 lines, status 0xa5
+[ephoto    1380 ms] block 133: 918 lines, status 0xa5
+[ephoto    1411 ms] block 134: 952 lines, status 0xa5
+[ephoto    1441 ms] block 135: 986 lines, status 0xa5
+[ephoto    1472 ms] block 136: 1020 lines, status 0xa5
+[ephoto    1503 ms] block 137: 1054 lines, status 0xa5
+[ephoto    1533 ms] block 138: 1088 lines, status 0xa5
+[ephoto    1564 ms] block 139: 1122 lines, status 0xa5
+[ephoto    1595 ms] block 140: 1156 lines, status 0xa5
+[ephoto    1625 ms] block 141: 1190 lines, status 0xa5
+[ephoto    1656 ms] block 142: 1224 lines, status 0xa5
+[ephoto    1686 ms] block 143: 1258 lines, status 0xa5
+[ephoto    1717 ms] block 144: 1292 lines, status 0xa5
+[ephoto    1747 ms] block 145: 1326 lines, status 0xa5
+[ephoto    1778 ms] block 146: 1360 lines, status 0xa5
+[ephoto    1809 ms] block 147: 1394 lines, status 0xa5
+[ephoto    1839 ms] block 148: 1428 lines, status 0xa5
+[ephoto    1870 ms] block 149: 1462 lines, status 0xa5
+[ephoto    1900 ms] block 150: 1496 lines, status 0xa5
+[ephoto    1931 ms] block 151: 1530 lines, status 0xa5
+[ephoto    1961 ms] block 152: 1564 lines, status 0xa5
+[ephoto    1992 ms] block 153: 1598 lines, status 0xa5
+[ephoto    2024 ms] block 154: 1632 lines, status 0xa5
+[ephoto    2053 ms] block 155: 1666 lines, status 0xa5
+[ephoto    2084 ms] block 156: 1700 lines, status 0xa5
+[ephoto    2114 ms] block 157: 1734 lines, status 0xa5
+[ephoto    2145 ms] block 158: 1768 lines, status 0xad
+[ephoto    2145 ms] paper sensor clear at line 1768
+[ephoto    2175 ms] block 159: 1802 lines
+[ephoto    2206 ms] block 160: 1836 lines
+[ephoto    2236 ms] block 161: 1870 lines
+[ephoto    2267 ms] block 162: 1904 lines
+[ephoto    2298 ms] block 163: 1938 lines
+[ephoto    2328 ms] block 164: 1972 lines
+[ephoto    2359 ms] block 165: 2006 lines
+[ephoto    2389 ms] block 166: 2040 lines
+[ephoto    2420 ms] block 167: 2074 lines
+[ephoto    2450 ms] block 168: 2108 lines
+[ephoto    2481 ms] block 169: 2142 lines
+[ephoto    2512 ms] block 170: 2176 lines
+[ephoto    2542 ms] block 171: 2210 lines
+[ephoto    2573 ms] block 172: 2244 lines
+[ephoto    2603 ms] block 173: 2278 lines
+[ephoto    2634 ms] block 174: 2312 lines
+[ephoto    2665 ms] block 175: 2346 lines
+[ephoto    2695 ms] block 176: 2380 lines
+[ephoto    2726 ms] block 177: 2414 lines
+[ephoto    2757 ms] block 178: 2448 lines
+[ephoto    2787 ms] block 179: 2482 lines
+[ephoto    2818 ms] block 180: 2516 lines
+[ephoto    2848 ms] block 181: 2550 lines
+[ephoto    2879 ms] block 182: 2584 lines
+[ephoto    2910 ms] block 183: 2618 lines
+[ephoto    2940 ms] block 184: 2652 lines
+[ephoto    2971 ms] block 185: 2686 lines
+[ephoto    3001 ms] block 186: 2720 lines
+[ephoto    3001 ms] stop reading at line 2720
+[ephoto    3002 ms] read 20808000 bytes = 2720 lines, 43 blocks skipped; status 0xad, paper gone -> eject off
+[ephoto    3020 ms] motor stopped by itself after 0 ms (status 0xd8)
+[ephoto    3021 ms] scan done, status 0xd8
+[ephoto    3083 ms] trim on: rows 241..2058 of 2720
+exit 0
