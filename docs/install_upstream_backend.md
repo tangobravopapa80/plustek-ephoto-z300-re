@@ -51,3 +51,11 @@ sudo rm /usr/lib/x86_64-linux-gnu/sane/libsane-ephoto.so.1 /usr/lib/x86_64-linux
   manual; the choice is remembered in `~/.config/ephoto-scan/settings.json`.
 - Uninstall: `rm ~/.local/share/applications/io.github.bosstschopp_star.EphotoScan.desktop` and
   `rm -r build/upstream-ephoto/app/.venv` (settings: `rm -r ~/.config/ephoto-scan`).
+- **Local fix for libadwaita 1.5** (2026-11-29): the app crashed on start with
+  `AttributeError: 'gi.repository.Adw' object has no attribute 'Spinner'`. This system (Ubuntu 24.04
+  base) has libadwaita 1.5.0 / GTK 4.14; the app uses `Adw.Spinner` and `Adw.ButtonRow`, which exist only
+  from libadwaita 1.6. A small shim right after the imports in `build/upstream-ephoto/app/ephoto_scan.py`
+  falls back to `Gtk.Spinner` and an activatable `Adw.ActionRow` when they are missing (all other
+  widgets used exist in 1.5). Verified: the app starts, and `--selftest runs/upstream_B.png` renders
+  the window with auto-crop working. Possible upstream contribution (support for Ubuntu 24.04 LTS).
+- The resolution menu defaults to **600 dpi**; use 300 dpi first (600 dpi untested with this backend).
