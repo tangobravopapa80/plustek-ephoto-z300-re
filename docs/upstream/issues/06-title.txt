@@ -1,0 +1,1 @@
+Feature request: automatic straightening (deskew) in ePhoto Scan — measurements and a working implementation
