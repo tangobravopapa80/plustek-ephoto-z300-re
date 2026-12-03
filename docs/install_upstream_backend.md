@@ -18,7 +18,7 @@ Installed on Torben's system on request (2026-11-29) so the scanner works with S
   `3455dbb` (private repo `plustek-ephoto-z300-local`): the AFE values are no longer hard-coded but
   read per scan from the unit's own flash header (`EPHOTO_DEBUG=1` logs `AFE from flash: …`);
   `ephoto_sequence.h` is back to upstream's values, used only as a fallback. Tested on this unit at
-  300 dpi (`docs/plans/afe_from_flash_test.md`). Installed by replacing only the library file
+  300 and 600 dpi (`docs/plans/afe_from_flash_test.md`; 600 dpi geometry and tone correct). Installed by replacing only the library file
   (symlink and `dll.d/ephoto` unchanged).
 
 ## Install (three files)
