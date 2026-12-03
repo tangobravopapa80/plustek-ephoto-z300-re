@@ -14,6 +14,13 @@ Installed on Torben's system on request (2026-11-29) so the scanner works with S
   upstream backend has not been tested on this unit** (upstream uses a different motor timing at
   600 dpi than the Windows driver).
 
+- **Update 2026-12-03:** the installed library is now built from `build/upstream-ephoto` commit
+  `3455dbb` (private repo `plustek-ephoto-z300-local`): the AFE values are no longer hard-coded but
+  read per scan from the unit's own flash header (`EPHOTO_DEBUG=1` logs `AFE from flash: …`);
+  `ephoto_sequence.h` is back to upstream's values, used only as a fallback. Tested on this unit at
+  300 dpi (`docs/plans/afe_from_flash_test.md`). Installed by replacing only the library file
+  (symlink and `dll.d/ephoto` unchanged).
+
 ## Install (three files)
 ```bash
 cd ~/Projekter/Plustek\ Driver
