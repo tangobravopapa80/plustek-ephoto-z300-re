@@ -1,0 +1,17 @@
+00:29:18 before reg 0x032 -> fe55
+00:29:18 before reg 0x033 -> 1a55
+00:29:18 before reg 0x101 -> d855
+00:29:18 WRITE 32=02 -> 2 bytes sent
+00:29:18 after  reg 0x032 -> fe55
+00:29:18 after  reg 0x033 -> 1a55
+00:29:18 after  reg 0x101 -> d855
+RESULT: inconclusive - LED was already blue before the write (scanner initialised by an earlier scan, 0x101=D8). Redo after power cycle.
+--- rerun after power cycle
+00:30:24 before reg 0x032 -> f155
+00:30:24 before reg 0x033 -> 1b55
+00:30:24 before reg 0x101 -> 4855
+00:30:24 WRITE 32=02 -> 2 bytes sent
+00:30:24 after  reg 0x032 -> f155
+00:30:24 after  reg 0x033 -> 1b55
+00:30:24 after  reg 0x101 -> 4855
+RESULT (rerun): LED stayed YELLOW (Torben). Write 32=02 alone does not turn the ready LED on from the power-on state.

@@ -1,0 +1,27 @@
+00:31:33 before reg 0x031 -> fe55
+00:31:33 before reg 0x032 -> f155
+00:31:33 before reg 0x033 -> 1b55
+00:31:33 before reg 0x034 -> 0055
+00:31:33 before reg 0x035 -> 0055
+00:31:33 before reg 0x036 -> 0055
+00:31:33 before reg 0x037 -> 7455
+00:31:33 before reg 0x038 -> 0055
+00:31:33 before reg 0x101 -> 4855
+00:31:33 WRITE 31=00 -> 2 bytes
+00:31:33 WRITE 32=02 -> 2 bytes
+00:31:33 WRITE 33=0c -> 2 bytes
+00:31:33 WRITE 34=80 -> 2 bytes
+00:31:33 WRITE 35=0f -> 2 bytes
+00:31:33 WRITE 36=0c -> 2 bytes
+00:31:33 WRITE 37=00 -> 2 bytes
+00:31:33 WRITE 38=c0 -> 2 bytes
+00:31:34 after  reg 0x031 -> 7e55
+00:31:34 after  reg 0x032 -> f255
+00:31:34 after  reg 0x033 -> 1f55
+00:31:34 after  reg 0x034 -> 8055
+00:31:34 after  reg 0x035 -> 0f55
+00:31:34 after  reg 0x036 -> 0c55
+00:31:34 after  reg 0x037 -> 3455
+00:31:34 after  reg 0x038 -> c055
+00:31:34 after  reg 0x101 -> 4855
+RESULT: LED turned CONSTANT BLUE after the eight writes (Torben, 2026-12-24 00:31).

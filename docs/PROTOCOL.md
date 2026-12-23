@@ -355,9 +355,35 @@ Details and evidence: `docs/upstream/comparison.md`.
   off); not at 300 dpi. **confirmed** (spectral test). Cause: one motor step (22 000) per 4 line
   periods (5500)? **hypothesis**.
 
+## 8e. Status LED (yellow / blue) (2026-12-24)
+
+Evidence: Torben watching the LED during `runs/20261224_led_step_a.log` and
+`runs/20261224_led_step_b2.log` (approved hardware tests, app closed, no paper).
+- After power-on the LED is **yellow**; it turns **blue** once a driver has initialised the
+  scanner (Windows: when the software is opened; upstream backend: at the first scan, and it stays
+  blue afterwards). **confirmed** (observed by Torben on both systems).
+- Power-on state reads `0x101 = 48`, `0x32 = F1`, `0x34`/`0x35`/`0x36 = 00`. **confirmed** (B2 log).
+- Writing **`0x32 = 02` alone** in the power-on state does **not** turn the LED blue; `0x32` still
+  reads `F1`. **confirmed** (A log, rerun at 00:30:24).
+- Writing the init's GPIO block **`31=00 32=02 33=0C 34=80 35=0F 36=0C 37=00 38=C0`** (same values
+  and order as the register init table, one single-register write each) turns the LED **constant
+  blue**. Afterwards `0x34..0x36` hold the written values and `0x32` reads `F2` (bit 0x02 set);
+  `0x101` stays `48`. **confirmed** (B2 log, 00:31:33).
+- Interpretation: `0x32` bit 0x02 drives the ready LED (model file `LedReadyID = "10,1"`, GPIO10),
+  but only once `0x34..0x36` enable the GPIO outputs; they are zero after power-on. **hypothesis**
+  (matches the GPIO layout of the related Genesys chips; not tested register by register).
+- A scan after only the GPIO block was written works normally (the backend rewrites the whole
+  table at scan start). **confirmed** (Torben, scan with ePhoto Scan right after B2).
+- The upstream app on the fork (`app/paper.py`) now writes this block once per connected scanner
+  if `0x101` reads `48`: LED blue within ~2 s of opening the app, and again after a power-adapter
+  replug with the app open; scanning works afterwards. **confirmed** (Torben, 2026-12-24).
+- Unplugging only the USB cable leaves the LED blue: the LED and register state are powered by the
+  adapter, so the LED means "initialised", not "connected". **confirmed** (observed by Torben).
+
 ## 9. Open questions
 - Exact ASIC (GL124/125/126/128); the upstream driver argues for CGL126 (`docs/upstream/comparison.md`): look for a chip-ID register or compare register map with
   sane `gl124.cpp`.
 - Remaining bits of 0x32/0x100/0x101 (see 8a); button: needs a capture with a button press.
+- Which of `0x34..0x36` enables the LED output, and what the `0x31`/`0x33`/`0x37` changes in 8e mean.
 - Register differences 300 vs 600 dpi: needs control-transfer support for VirtualBox captures in
   `decode.py`, or a usbmon capture of the 600 dpi scan (control part is complete there).
